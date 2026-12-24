@@ -152,7 +152,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 </div></div>
 <script>
 var FRESH_HOURS=3;
-var DATA=null,src="All",mode="All",cat="All",mwCat="All";
+var LIMIT=200,DATA=null,src="All",mode="All",cat="All",mwCat="All";
 var MWCATS=["মৃত্যু","বিচ্ছেদ","বিয়ে","অসুস্থতা","দুর্ঘটনা","আলোচিত"];
 function $(i){return document.getElementById(i)}
 var DONE={},IDX={},STORE_OK=true,pressing=false;
@@ -231,7 +231,7 @@ function statRender(){var s=$("stat");s.textContent="";
   function row(a,b,cls){var d=document.createElement("div");d.className=cls||"srow";var x=document.createElement("span");x.textContent=a;d.appendChild(x);if(b!=null){var y=document.createElement("b");y.textContent=b;d.appendChild(y)}s.appendChild(d)}
   if(!STORE_OK)row("⚠ Browser storage blocked: read marks will not be saved",null,"sup");
   row("হালনাগাদ: "+ago(DATA.generated_at),null,"sup");
-  Object.keys(DATA.per_site).forEach(function(k){row(k,DATA.per_site[k])})}
+  siteKeys().forEach(function(k){row(k,DATA.per_site[k])})}
 $("statbtn").onclick=function(e){e.stopPropagation();$("stat").hidden=!$("stat").hidden};
 $("stat").onclick=function(e){e.stopPropagation()};
 document.addEventListener("click",function(){$("stat").hidden=true});
@@ -272,7 +272,7 @@ function render(){
   $("n24").textContent="("+all.length+")";$("nfresh").textContent="গত ৩ ঘণ্টা ("+fresh.length+")";
   var g=$("grid");g.textContent="";
   if(!all.length){g.className="";var e=document.createElement("div");e.className="empty";e.textContent=(mode==="Work"&&!readKw().length)?"No keywords yet. Click Keyword and add names, separated by commas.":"কোনো খবর পাওয়া যায়নি।";g.appendChild(e)}
-  else{g.className="grid";all.forEach(function(i){
+  else{g.className="grid";all.slice(0,LIMIT).forEach(function(i){
     var a=document.createElement("a");a.className="card";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
     a.appendChild(img(i.image,"im",i.source));a.appendChild(tickBtn(i));
     var b=document.createElement("div");b.className="bd";
@@ -281,7 +281,8 @@ function render(){
     var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+ago(i.published);b.appendChild(m);
     if(i.trending){var x=document.createElement("div");x.className="hot";x.textContent="🔥 ট্রেন্ডিং: "+i.trend_term;b.appendChild(x)}
     if(isMW(i)){var y=document.createElement("div");y.className="mw";y.textContent="⭐ গুরুত্বপূর্ণ: "+i.mw.join(", ");b.appendChild(y)}
-    a.appendChild(b);g.appendChild(a)})}
+    a.appendChild(b);g.appendChild(a)});
+    if(all.length>LIMIT){var mo=document.createElement("button");mo.className="mainbtn";mo.textContent="আরও খবর দেখুন ("+(all.length-LIMIT)+")";mo.onclick=function(){LIMIT+=200;render()};g.appendChild(mo)}}
   var fl=$("fresh");fl.textContent="";
   if(!fresh.length){var e2=document.createElement("div");e2.className="empty";e2.textContent="গত ৩ ঘণ্টায় নতুন কিছু নেই।";fl.appendChild(e2)}
   fresh.forEach(function(i){
@@ -318,6 +319,7 @@ $("okclose").onclick=function(){$("okpanel").hidden=true};
 $("okpanel").onclick=function(e){if(e.target===this)this.hidden=true};
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("okpanel").hidden=true;$("lostpanel").hidden=true;$("addpanel").hidden=true;if(ddOpen){ddOpen=false;if(DATA)render()}}});
 var ddOpen=false;
+function siteKeys(){return Object.keys(DATA.per_site).sort(function(a,b){return DATA.per_site[b]-DATA.per_site[a]})}
 function srcCounts(){var c={};DATA.items.forEach(function(i){c[i.source]=(c[i.source]||0)+1});return c}
 function pendSites(){try{return JSON.parse(localStorage.getItem("bn_pendsites")||"[]")||[]}catch(e){return[]}}
 function dropdown(){
@@ -330,7 +332,7 @@ function dropdown(){
     if(count!=null){var n=document.createElement("b");n.textContent=count;x.appendChild(n)}
     x.onclick=function(e){e.stopPropagation();fn()};m.appendChild(x)}
   item("সব উৎস",DATA.items.length,src==="All",function(){src="All";ddOpen=false;render()});
-  Object.keys(DATA.per_site).forEach(function(s){item(s,c[s]||0,src===s,function(){src=s;ddOpen=false;render()})});
+  siteKeys().forEach(function(s){item(s,c[s]||0,src===s,function(){src=s;ddOpen=false;render()})});
   pendSites().filter(function(h){return !(h in DATA.per_site)}).forEach(function(h){item(h+" (waiting for update)",null,false,function(){},"pend")});
   item("＋ নতুন ওয়েবসাইট",null,false,function(){ddOpen=false;render();openAdd()},"add");
   w.appendChild(m);return w}

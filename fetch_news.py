@@ -1,5 +1,7 @@
 """বাংলা সাইটগুলোর বিনোদন/শোবিজ পাতা থেকে খবরের শিরোনাম, ছবি ও লিংক এনে news.json লেখে।"""
-import json, re, time, sys, subprocess, datetime as dt
+import json, re, time, datetime as dt
+from functools import lru_cache
+from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlparse, unquote, quote
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
@@ -10,9 +12,11 @@ from bs4 import BeautifulSoup
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
       "Accept-Language": "bn-BD,bn;q=0.9,en;q=0.8"}
 BD = ZoneInfo("Asia/Dhaka")
-MAX_ARTICLES = 40
+MAX_ARTICLES = 25
+SITE_SECONDS = 240                 # একটি সাইটে সর্বোচ্চ সময়
+WORKERS = 12                       # একসাথে কয়টি সাইট
 KEEP_HOURS = 48
-ENT_URL = re.compile(r"entertainment|showbiz|binodon|glitz|বিনোদন|শোবিজ", re.I)
+ENT_URL = re.compile(r"entertainment|showbiz|binodon|glitz|tara-?jhilmil|বিনোদন|শোবিজ", re.I)
 ENT_WORD = re.compile(r"বিনোদন|শোবিজ|তারাঝিলমিল|ঢালিউড|ঢালিউড|বলিউড|হলিউড|টলিউড|টেলিভিশন|নাটক|চলচ্চিত্র|সিনেমা|সংগীত|সঙ্গীত|ওটিটি|entertainment|showbiz|glitz", re.I)
 
 def words(w):
@@ -36,6 +40,15 @@ MOST_WORK = [(n, words(p)) for n, p in [
     ("আলোচিত", "গ্রেপ্তার|গ্রেফতার|মামলা|বিতর্ক|তোলপাড়|হঠাৎ|অভিযোগ"),
 ]]
 
+EN = {"ওটিটি": "ott|web series|web film|netflix", "বলিউড": "bollywood|shah ?rukh|salman khan|deepika",
+      "হলিউড": "hollywood|oscars?|marvel", "টেলিভিশন": "television|tv|drama serial", "গান": "songs?|singer|concert|album|band",
+      "ঢালিউড": "dhallywood|cinema|films?|movies?|shakib", "মৃত্যু": "dies|died|death|passes away|passed away|funeral",
+      "বিচ্ছেদ": "divorce[sd]?|split|breakup|separation", "বিয়ে": "wedding|marriage|married|engagement",
+      "অসুস্থতা": "hospitali[sz]ed|hospital|cancer|surgery|icu", "দুর্ঘটনা": "accident|injured|fire breaks",
+      "আলোচিত": "arrested|lawsuit|controversy|allegations?"}
+for _L in (CATEGORIES, MOST_WORK):
+    _L[:] = [(n, p + r"|\b(?:" + EN[n] + r")\b") for n, p in _L]
+
 def most_work(text):
     return [name for name, pat in MOST_WORK if re.search(pat, text, re.I)]
 
@@ -57,8 +70,8 @@ def parse_dt(s):
 
 # ---------- বিনোদন পাতা খোঁজা ও পড়া ----------
 def soup_of(url):
-    r = get(url)
-    return (r, BeautifulSoup(r.content, "html.parser")) if r else (None, None)
+    content = via_direct(url) or via_browser(url)
+    return (content, BeautifulSoup(content, "html.parser")) if content else (None, None)
 
 def host_of(u):
     return urlparse(u).netloc.lower().replace("www.", "")
@@ -68,7 +81,7 @@ def section_pages(site):
         return [site]                       # সরাসরি বিভাগের লিংক দেওয়া হয়েছে
     r, soup = soup_of(site)
     if not soup:
-        return []
+        return [site.rstrip("/") + "/entertainment"]
     found = []
     for a in soup.find_all("a", href=True):
         u = urljoin(site, a["href"]).split("#")[0].split("?")[0]
@@ -77,7 +90,7 @@ def section_pages(site):
         if host_of(u).endswith(host_of(site)) and path.count("/") <= 1 and not re.search(r"\d{4,}", path) \
            and (label in ("বিনোদন", "শোবিজ", "তারাঝিলমিল", "গ্লিটজ") or ENT_URL.search(path)) and u not in found:
             found.append(u)
-    return found[:3]
+    return found[:3] or [site.rstrip("/") + "/entertainment"]
 
 def listing_links(pages):
     links = []
@@ -99,6 +112,12 @@ def listing_links(pages):
                 links.append(u)
     return links[:MAX_ARTICLES]
 
+def crumbs(soup):
+    parts = [t.get_text(" ") for t in soup.select('[class*=breadcrumb]')]
+    parts += [t.string for t in soup.find_all("script", type="application/ld+json")
+              if t.string and "BreadcrumbList" in t.string]
+    return " ".join(parts)[:3000]
+
 def article_info(url):
     r, soup = soup_of(url)
     if not soup:
@@ -108,7 +127,7 @@ def article_info(url):
             t = soup.find("meta", attrs={"property": n}) or soup.find("meta", attrs={"name": n}) or soup.find("meta", attrs={"itemprop": n})
             if t and t.get("content"):
                 return t["content"]
-    html = r.content.decode("utf-8", "replace")
+    html = r.decode("utf-8", "replace")
     raw = meta("article:published_time", "og:article:published_time", "datePublished", "pubdate")
     if not raw:
         m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
@@ -118,8 +137,8 @@ def article_info(url):
     if not section:
         m = re.search(r'"articleSection"\s*:\s*\[?\s*"([^"]+)"', html)
         section = m.group(1) if m else ""
-    # অন্য বিভাগের খবর (সাইডবারের লিংক) বাদ
-    if not ENT_URL.search(unquote(url)) and section and not ENT_WORD.search(section):
+    # শুধু বিনোদন: লিংক, বিভাগ বা breadcrumb-এ প্রমাণ না থাকলে বাদ
+    if not (ENT_URL.search(unquote(urlparse(url).path)) or ENT_WORD.search(section) or ENT_WORD.search(crumbs(soup))):
         return None
     return {"title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").strip(),
             "url": url, "when": parse_dt(raw) if raw else None, "image": meta("og:image", "twitter:image"),
@@ -131,8 +150,11 @@ STOP = set("এবং কিন্তু থেকে জন্য নিয়�
 def norm(text):
     return re.sub(r"[^a-z0-9\u0980-\u09FF]+", " ", (text or "").lower()).strip()
 
+STOP |= set("the a an and or of to in on for with from at by is are was were be new his her its as after before says said film actor actress".split())
+
+@lru_cache(maxsize=50000)
 def toks(text):
-    return {w for w in norm(text).split() if len(w) >= 2 and w not in STOP}
+    return frozenset(w for w in norm(text).split() if len(w) >= 2 and w not in STOP)
 
 def overlap(a, b):
     """Two headlines are about the same story if they share 3+ key words (and half of the shorter one)."""
@@ -240,7 +262,7 @@ def norm_url(u):
 
 def classify(text):
     for name, pat in CATEGORIES:
-        if re.search(pat, text):
+        if re.search(pat, text, re.I):
             return name
     return "অন্যান্য"
 
@@ -273,7 +295,10 @@ def sitemap_entries(site):
 
 def gnews_entries(site):
     p = urlparse(site)
-    q = f"site:{host_of(site)}{p.path.rstrip('/')} when:2d"
+    path = p.path.rstrip('/')
+    if not ENT_URL.search(unquote(path)):      # শুধু বিনোদন অংশেই খোঁজা
+        path = "/entertainment"
+    q = f"site:{host_of(site)}{path} when:2d"
     r = get("https://news.google.com/rss/search?q=" + quote(q) + "&hl=bn&gl=BD&ceid=BD:bn")
     out = []
     if not r:
@@ -324,29 +349,9 @@ def pick_image(html, url):
     m = re.search(r'"(?:image|thumbnailUrl)"\s*:\s*(?:\[\s*)?(?:\{[^{}]*?"url"\s*:\s*)?"(https?:[^"]+)"', str(soup))
     return m.group(1).replace("\\/", "/") if m else None
 
-IMG_LOG = {}                        # কোন সাইটে কোন পথে কী হলো, news.json-এ লেখা হয়
-
-def note(url, way, result):
-    d = IMG_LOG.setdefault(host_of(url), {})
-    key = f"{way}: {str(result)[:110]}" if result != "ok" else f"{way}: ok"
-    key = re.sub(r"https?://\S+", "", key)
-    d[key] = d.get(key, 0) + 1
-
-def ensure_curl_cffi():
-    """workflow ফাইল না বদলালেও চলবে: না থাকলে নিজেই ইনস্টল করে।"""
-    try:
-        import curl_cffi  # noqa
-    except ImportError:
-        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "curl_cffi"], check=False)
-
 def via_direct(url):
-    try:
-        r = requests.get(url, headers=UA, timeout=20)
-        r.raise_for_status()
-        return r.content
-    except Exception as e:
-        note(url, "direct", e)
-        return None
+    r = get(url)
+    return r.content if r else None
 
 def via_browser(url):
     """আসল Chrome-এর মতো সংযোগ (curl_cffi) — কিছু সাইট সাধারণ Python অনুরোধ আটকে দেয়।"""
@@ -356,7 +361,7 @@ def via_browser(url):
         r.raise_for_status()
         return r.content
     except Exception as e:
-        note(url, "browser", e)
+        print("   browser fail:", url, str(e)[:80])
         return None
 
 def via_reader(url):
@@ -367,48 +372,61 @@ def via_reader(url):
         r.raise_for_status()
         return r.content
     except Exception as e:
-        note(url, "reader", e)
+        print("   reader fail:", url, str(e)[:80])
         return None
 
 READER_LIMIT = 60                   # প্রতি রানে সর্বোচ্চ; বাকিগুলো পরের ঘণ্টায়
-reader_used = 0
-
-def og_image(url):
-    global reader_used
-    for way in (via_direct, via_browser, via_reader):
-        if way is via_reader:
-            if reader_used >= READER_LIMIT:
-                return None
-            reader_used += 1
+def quick_image(url):
+    for way in (via_direct, via_browser):
         html = way(url)
         img = pick_image(html, url) if html else None
         if img:
-            note(url, way.__name__.replace("via_", ""), "ok")
             return img
-        if html:
-            note(url, way.__name__.replace("via_", ""), "page loaded, no image found")
     return None
 
 def add_images(items):
-    ensure_curl_cffi()
-    fails = 0
-    newest = sorted(items, key=lambda i: parse_dt(i.get("published", "")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
-    for it in newest:               # নতুন খবরের ছবি আগে
-        if it.get("image"):
-            continue
-        if "news.google.com" in it["url"]:
-            if fails >= 5:          # Google বাধা দিলে আর চেষ্টা নয়
-                continue
+    fails, decoded = 0, 0
+    oldest = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+    newest = sorted(items, key=lambda i: parse_dt(i.get("published", "")) or oldest, reverse=True)
+    todo = [i for i in newest if not i.get("image")][:400]     # নতুন খবরের ছবি আগে
+    for it in todo:
+        if "news.google.com" in it["url"] and fails < 5 and decoded < 200:
             u = real_url(it["url"])
-            if not u:
+            decoded += 1
+            if u:
+                fails, it["url"] = 0, u
+            else:
                 fails += 1
-                continue
-            fails, it["url"] = 0, u
-        it["image"] = og_image(it["url"])
-        time.sleep(0.3)
+    todo = [i for i in todo if "news.google.com" not in i["url"]]
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for it, img in zip(todo, pool.map(lambda i: quick_image(i["url"]), todo)):
+            it["image"] = img
+    for it in [i for i in todo if not i.get("image")][:READER_LIMIT]:
+        html = via_reader(it["url"])
+        it["image"] = pick_image(html, it["url"]) if html else None
     for host in sorted({i["source"] for i in items}):
         g = [i for i in items if i["source"] == host]
         print("images", host, sum(1 for i in g if i.get("image")), "of", len(g))
+
+def collect(site, known, now):
+    """একটি সাইটের গত ৪৮ ঘণ্টার বিনোদন খবর আনে।"""
+    start = time.time()
+    links = listing_links(section_pages(site))
+    old = sum(1 for u in links if norm_url(u) in known)      # আগে আনা খবর আবার পড়া হয় না
+    fresh = [u for u in links if norm_url(u) not in known]
+    out, found = [], {}
+    for way, source in (("page", lambda: page_entries(fresh)), ("sitemap", lambda: sitemap_entries(site)),
+                        ("google", lambda: gnews_entries(site))):
+        if out or old or time.time() - start > SITE_SECONDS:
+            break
+        for e in source():
+            found[way] = found.get(way, 0) + 1
+            w = e["when"]
+            if w and e["title"] and e["url"] and dt.timedelta(hours=-1) <= now - w <= dt.timedelta(hours=KEEP_HOURS):
+                out.append(e)
+            if time.time() - start > SITE_SECONDS:
+                break
+    return host_of(site), out[:MAX_ARTICLES * 2], {"links": len(links), "known": old, "found": found, "kept": len(out)}
 
 def main():
     sites = json.load(open("sites.json"))
@@ -417,35 +435,33 @@ def main():
     today = dt.datetime.now(BD).date()
     now = dt.datetime.now(dt.timezone.utc)
     items, status, seen_urls, debug = [], {}, set(), {}
-    for site in sites:
-        if isinstance(site, dict):
-            site = site["url"]
-        host = host_of(site)
-        links = listing_links(section_pages(site))
-        kept, found = 0, {}
-        for way, source in (("page", lambda: page_entries(links)), ("sitemap", lambda: sitemap_entries(site)),
-                            ("google", lambda: gnews_entries(site))):
-          if kept:
-              break
-          for e in source():
-            found[way] = found.get(way, 0) + 1
-            if not e["when"] or not e["title"] or not e["url"]:
-                continue
-            u = e["url"]
-            when = e["when"]
-            if now - when > dt.timedelta(hours=KEEP_HOURS) or when > now + dt.timedelta(hours=1):
-                continue
-            if norm_url(u) in seen_urls:
-                continue
-            seen_urls.add(norm_url(u))
-            items.append({"title": e["title"], "url": u, "source": host,
-                          "category": classify(f"{e['title']} {e['section']}"),
-                          "image": e["image"], "published": when.isoformat(),
-                          "trending": False, "trend_term": None, "_s": e["summary"]})
-            kept += 1
-        status[host] = status.get(host, 0) + kept
-        debug[host] = {"links": len(links), "found": found, "kept": kept}
-        print(host, debug[host])
+    try:
+        known = {norm_url(o.get("url")) for o in json.load(open("news.json", encoding="utf-8")).get("items", [])}
+    except Exception:
+        known = set()
+    urls = [s["url"] if isinstance(s, dict) else s for s in sites]
+
+    def fetch_site(site):
+        try:
+            return collect(site, known, now)
+        except Exception as e:                  # একটি সাইটের সমস্যায় পুরো কাজ থামবে না
+            print("   site error:", site, str(e)[:100])
+            return host_of(site), [], {"error": str(e)[:100]}
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for host, entries, info in pool.map(fetch_site, urls):
+            status.setdefault(host, 0)
+            debug[host] = info
+            print(host, info)
+            for e in entries:
+                u = e["url"]
+                if norm_url(u) in seen_urls:
+                    continue
+                seen_urls.add(norm_url(u))
+                items.append({"title": e["title"], "url": u, "source": host,
+                              "category": classify(f"{e['title']} {e['section']}"),
+                              "image": e["image"], "published": e["when"].isoformat(),
+                              "trending": False, "trend_term": None, "_s": e["summary"]})
     # Keep stories saved by earlier runs (feeds only show the newest posts), drop anything older than 48h.
     try:
         old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
@@ -494,8 +510,11 @@ def main():
     # Newest first, oldest last (trending stories are no longer pushed to the top).
     items.sort(key=lambda i: parse_dt(i["published"]) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
     print("trending stories:", sum(1 for i in items if i["trending"]))
+    status = {h: 0 for h in status}
+    for i in items:
+        status[i["source"]] = status.get(i["source"], 0) + 1
     out = {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
-           "date_bd": str(today), "per_site": status, "debug": debug, "image_debug": IMG_LOG, "items": items}
+           "date_bd": str(today), "per_site": status, "debug": debug, "items": items}
     json.dump(out, open("news.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("saved", len(items), "stories")
 
