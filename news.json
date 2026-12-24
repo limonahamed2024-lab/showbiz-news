@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:27:47.261398+00:00",
+ "generated_at": "2026-12-24T16:47:03.282451+00:00",
  "date_bd": "2026-12-24",
  "per_site": {
   "prothomalo.com": 37,
@@ -7,8 +7,8 @@
   "somoynews.com.bd": 3,
   "jamuna.tv": 4,
   "atnnewstv.com": 22,
-  "ittefaq.com.bd": 16,
-  "kalerkantho.com": 15,
+  "ittefaq.com.bd": 17,
+  "kalerkantho.com": 16,
   "dailynayadiganta.com": 23,
   "amarsangbad.com": 11,
   "protidinersangbad.com": 1,
@@ -62,11 +62,11 @@
   },
   "somoynews.com.bd": {
    "links": 25,
-   "known": 0,
+   "known": 3,
    "found": {
-    "page": 13
+    "page": 10
    },
-   "kept": 7,
+   "kept": 4,
    "errors": {},
    "rejected": {
     "তারিখ পড়া যায়নি": 1,
@@ -96,11 +96,11 @@
   },
   "jamuna.tv": {
    "links": 14,
-   "known": 0,
+   "known": 4,
    "found": {
-    "page": 10
+    "page": 6
    },
-   "kept": 6,
+   "kept": 2,
    "errors": {},
    "rejected": {
     "৪৮ ঘণ্টার চেয়ে পুরনো": 4,
@@ -170,42 +170,36 @@
    "links": 0,
    "known": 0,
    "found": {
-    "google": 19
+    "google": 18
    },
    "kept": 18,
    "errors": {
     "403": 12
    },
-   "rejected": {
-    "৪৮ ঘণ্টার চেয়ে পুরনো": 1
-   },
-   "samples": {
-    "৪৮ ঘণ্টার চেয়ে পুরনো": [
-     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRjc3ZENUSVV0ZEJxNTFvdy04QjA3RVR0aUhmNWdIeFFnVHJEWmp4czNkVFVfWl80MHdwM3NienF4N2FTb2poVDlwVDV3bVJWb3AwV001b2lTY3M?oc=5  [তারিখ: 2013-10-27T13:23:30+00:00]"
-    ]
-   },
+   "rejected": {},
+   "samples": {},
    "pages": [],
    "no_curl": true,
    "timed_out": false
   },
   "dailynayadiganta.com": {
    "links": 24,
-   "known": 0,
+   "known": 1,
    "found": {
-    "page": 20,
+    "page": 19,
     "google": 25
    },
    "kept": 25,
    "errors": {},
    "rejected": {
-    "তারিখ পড়া যায়নি": 20,
+    "তারিখ পড়া যায়নি": 19,
     "বিনোদন প্রমাণ হয়নি": 4
    },
    "samples": {
     "তারিখ পড়া যায়নি": [
      "https://dailynayadiganta.com/post/entertainment/1081457  [তারিখ: None]",
-     "https://dailynayadiganta.com/post/entertainment/1081384  [তারিখ: None]",
-     "https://dailynayadiganta.com/post/entertainment/1081379  [তারিখ: None]"
+     "https://dailynayadiganta.com/post/entertainment/1081379  [তারিখ: None]",
+     "https://dailynayadiganta.com/post/entertainment/1081165  [তারিখ: None]"
     ],
     "বিনোদন প্রমাণ হয়নি": [
      "https://dailynayadiganta.com/post/op-ed/1081514",
@@ -221,22 +215,22 @@
   },
   "amarsangbad.com": {
    "links": 25,
-   "known": 0,
+   "known": 11,
    "found": {
-    "page": 21,
+    "page": 10,
     "google": 11
    },
    "kept": 11,
    "errors": {},
    "rejected": {
-    "তারিখ পড়া যায়নি": 21,
+    "তারিখ পড়া যায়নি": 10,
     "বিনোদন প্রমাণ হয়নি": 4
    },
    "samples": {
     "তারিখ পড়া যায়নি": [
      "https://www.amarsangbad.com/entertainment/entrainment-others  [তারিখ: None]",
-     "https://www.amarsangbad.com/entertainment/news/368984  [তারিখ: 1798110165]",
-     "https://www.amarsangbad.com/entertainment/news/368960  [তারিখ: 1798102466]"
+     "https://www.amarsangbad.com/entertainment/news/368825  [তারিখ: 1798012316]",
+     "https://www.amarsangbad.com/entertainment/news/368804  [তারিখ: 1797956350]"
     ],
     "বিনোদন প্রমাণ হয়নি": [
      "https://www.amarsangbad.com/politics/politics-others",
@@ -252,33 +246,29 @@
   },
   "protidinersangbad.com": {
    "links": 25,
-   "known": 0,
+   "known": 1,
    "found": {
-    "page": 14,
-    "google": 2
+    "page": 13,
+    "google": 1
    },
    "kept": 1,
    "errors": {
     "403": 1
    },
    "rejected": {
-    "তারিখ পড়া যায়নি": 14,
-    "বিনোদন প্রমাণ হয়নি": 11,
-    "৪৮ ঘণ্টার চেয়ে পুরনো": 1
+    "তারিখ পড়া যায়নি": 13,
+    "বিনোদন প্রমাণ হয়নি": 11
    },
    "samples": {
     "তারিখ পড়া যায়নি": [
-     "https://www.protidinersangbad.com/entertainment/601459  [তারিখ: None]",
      "https://www.protidinersangbad.com/entertainment/601333  [তারিখ: None]",
-     "https://www.protidinersangbad.com/entertainment/601057  [তারিখ: None]"
+     "https://www.protidinersangbad.com/entertainment/601057  [তারিখ: None]",
+     "https://www.protidinersangbad.com/entertainment/600067  [তারিখ: None]"
     ],
     "বিনোদন প্রমাণ হয়নি": [
      "https://www.protidinersangbad.com/todays-newspaper",
      "https://www.protidinersangbad.com/todays-newspaper/first-page",
      "https://www.protidinersangbad.com/todays-newspaper/back-page"
-    ],
-    "৪৮ ঘণ্টার চেয়ে পুরনো": [
-     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSFFYcFI1Qm9xZm12bU1pWGZSdWw4R0dSN0pGYVRqTFMyRU5lV2VQa3RiSDV6RG9sZjBmWXRYa2Q3R1RfSnVRMjRteTNORk9uTmQtZjNwVW54dVRGenEycE5BTQ?oc=5  [তারিখ: 2020-09-15T06:33:26+00:00]"
     ]
    },
    "pages": [
@@ -291,9 +281,9 @@
    "links": 0,
    "known": 0,
    "found": {
-    "sitemap": 24
+    "sitemap": 23
    },
-   "kept": 24,
+   "kept": 23,
    "errors": {
     "403": 6
    },
@@ -337,6 +327,32 @@
   }
  },
  "items": [
+  {
+   "title": "শাকিবের ‘রাজ্য’ সিনেমার লুক ফাঁস, সিনেমা ঘিরে নতুন গুঞ্জন",
+   "url": "https://www.prothomalo.com/video/entertainment/gr4n3vhdbf",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fz9kqonab%2FSHOWBIZ.jpg?rect=0%2C38%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T16:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "স্ত্রীর সঙ্গে ইসরায়েলি ধনকুবেরের আর্থিক সম্পর্কের দাবি নাকচ করলেন হেগসেথ",
+   "url": "https://www.ittefaq.com.bd/828098/%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A6%BF-%E0%A6%A7%E0%A6%A8%E0%A6%95%E0%A7%81%E0%A6%AC%E0%A7%87%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%B0",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T16:13:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "কেউ তৃতীয়বার বিয়ে সারলেন, কেউ দুই সন্তানের পর বিয়ে করলেন",
    "url": "https://www.prothomalo.com/entertainment/bollywood/q3u29onrj1",
@@ -526,10 +542,10 @@
    "category": "অন্যান্য",
    "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798119338_c66b580b1b397eb0f981.webp",
    "published": "2026-12-24T13:35:00+00:00",
-   "trending": true,
-   "trend_term": "বিসিএস পরীক্ষা",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1796,10 +1812,10 @@
    "category": "অন্যান্য",
    "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798041969_15bdfba33cc125fba8ce.webp",
    "published": "2026-12-23T16:06:00+00:00",
-   "trending": true,
-   "trend_term": "সংবাদ",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2712,6 +2728,19 @@
    "mw": []
   },
   {
+   "title": "চুরুট আর কাউবয় হ্যাটে চেনা মুখ, বিদায় নিলেন ক্লিন্ট ইস্টউড",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/23/1783958",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T04:45:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "আড়াইহাজারে সড়কের পাশে পার্কিং করা মিনিবাসে আগুন",
    "url": "https://www.ittefaq.com.bd/827794/%E0%A6%86%E0%A7%9C%E0%A6%BE%E0%A6%87%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%B6%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
    "source": "ittefaq.com.bd",
@@ -2732,13 +2761,12 @@
    "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-Design---2026-12-23T161645215-20261223101710.jpg",
    "published": "2026-12-23T04:17:10+00:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
     "ittefaq.com.bd",
-    "jugantor.com",
-    "kalerkantho.com"
+    "jugantor.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -2952,19 +2980,6 @@
    "category": "টেলিভিশন",
    "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fwfm1cyga%2F98fadc05-2468-4585-b75b-062607bb4e8c.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
    "published": "2026-12-22T16:45:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘মনে হচ্ছিল, রাতভর গান শুনলেও মন ভরবে না!’",
-   "url": "https://www.prothomalo.com/entertainment/song/j624mkrij2",
-   "source": "prothomalo.com",
-   "category": "গান",
-   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2F4w9cwl50%2F8C0A4000_jpg.jpeg?rect=0%2C0%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
-   "published": "2026-12-22T16:32:51.376000+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
