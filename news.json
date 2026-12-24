@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-24T13:25:49.574960+00:00",
+ "generated_at": "2026-12-24T13:36:26.988833+00:00",
  "date_bd": "2026-12-24",
  "per_site": {
-  "prothomalo.com": 36,
-  "kalerkantho.com": 23,
+  "prothomalo.com": 34,
+  "kalerkantho.com": 22,
   "jugantor.com": 25,
-  "samakal.com": 21,
-  "jagonews24.com": 40,
+  "samakal.com": 20,
+  "jagonews24.com": 0,
   "bangla.bdnews24.com": 1
  },
  "debug": {
   "prothomalo.com": {
    "links": 0,
    "found": {
-    "sitemap": 36
+    "sitemap": 35
    },
-   "kept": 36
+   "kept": 34
   },
   "kalerkantho.com": {
    "links": 0,
    "found": {
-    "google": 23
+    "google": 22
    },
-   "kept": 23
+   "kept": 22
   },
   "jugantor.com": {
    "links": 0,
@@ -34,16 +34,14 @@
   "samakal.com": {
    "links": 0,
    "found": {
-    "google": 27
+    "google": 25
    },
-   "kept": 21
+   "kept": 20
   },
   "jagonews24.com": {
    "links": 0,
-   "found": {
-    "google": 40
-   },
-   "kept": 40
+   "found": {},
+   "kept": 0
   },
   "bangla.bdnews24.com": {
    "links": 11,
@@ -87,7 +85,7 @@
    "url": "https://www.jagonews24.com/entertainment/news/1193570",
    "source": "jagonews24.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/24/og_1798102207_6b2cdcbf3b76d.jpeg?w=1200&q=75",
    "published": "2026-12-24T13:01:38+00:00",
    "trending": false,
    "trend_term": null,
@@ -97,7 +95,7 @@
   },
   {
    "title": "‘কিং’-এ আরিয়ানের অভিষেক, আসছে ‘কিং ২’?",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nSTd0Y09ycE9mTHE4cW5Ca1BTQXplU1lnMjdfUjItcXBCcU1lZzg2Mk1DVVJjenc0Vk1BZGFSY0tEOHV0SWozTk1mSnpWcEpaeTJnRXZGOWN1UTBLbHZ0cmpBeEFCeDlZc1RpSF9UZGtIQ25JMnc?oc=5",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784566",
    "source": "kalerkantho.com",
    "category": "অন্যান্য",
    "image": null,
@@ -207,12 +205,11 @@
    "image": null,
    "published": "2026-12-24T10:33:29+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "2টি সাইটে",
    "also": [
-    "jagonews24.com",
     "kalerkantho.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
@@ -1036,7 +1033,7 @@
    "url": "https://www.jagonews24.com/entertainment/news/1193205",
    "source": "jagonews24.com",
    "category": "গান",
-   "image": null,
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/23/og_1798030988_6b2bc68c98d8f.jpeg?w=1200&q=75",
    "published": "2026-12-23T12:56:45+00:00",
    "trending": false,
    "trend_term": null,
@@ -1374,12 +1371,11 @@
    "image": null,
    "published": "2026-12-23T07:36:59+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "2টি সাইটে",
    "also": [
-    "jagonews24.com",
     "jugantor.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1479,7 +1475,7 @@
   },
   {
    "title": "মুক্তির আগে ‘কিং’-এর অগ্রিম টিকিট বিক্রি ছাড়াল ২৬ কোটি রুপি",
-   "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPdF9UTEpqMDBOVkNqaXhnME1pQWZTU1I4SFN2Qzlod29IUEFnc0VpcGtMaGkzUlNJRUZHNG5lU09nbTdQTW03RmR1UWNGRGJZcXdYd2dqd1F6elZjdTV6d0tOQklENWljTE11S1B6eTZxOUpzenVta3VUSlUzckw1QS1rWGJrMENoVUdRQmtEbk45YUZOMXZ6emNMYm5oRHBJRkdIdFhzb09qRk9sZmJMY2NQdVlLcDBzNUsybXlEZ2tJTlRKSkxzTXR1VDV2NFdzLTNXOS11TmFId2xXTVRLVFg0czlYNEdZWENBNm80b3lrek1oYVg0bUlBZ2Y3THVSa3RndzdPTVdYc2RYdWVjblV2WnhMTm9rcVZ1WWhqT1VEeFdqaXNGc2FRaTV2ZGZIQ0tqVW9CT19icGpsOXAwdGIyREUybXZGZjkxVzNFbDRWQkxpdU43UW5QenFueXFxZGlmaFV0NWVIX24xb1ZKWjJBSTVJTjVpZzFLR0ExdVFlYjBaS295Qktod3Y3Ql94dndJVDZNT25VcFgtWHJKdmxweExQalMtaEVUTVJ0UU9ST0dGeTU3NWNxU2YwS1VKeWFNajViQjlUT2tMRnBGc2tqblk4WXZTQURnNjM1RFY4T2dWYzJzQkRjbDhpRjdSSGVmYVhqRmxWeTEwV05Bb0tzU0pMNmh2dHRzMi1BelppaXZHQ1VqVTNjQ3p2S254bmVrZTFUQ1RZMnEzcEsyTmo4dTI2ZFVwS3YtdUpWbnNta3ByVmhEMWNxbzFCdk9qYURMX1RHOWlyUTRoQ2ZQam11UlM1LURZSkJfdFZnaFcxT1RsUXJqN3RZekFkby1WbTYxUjhhVWdSZERmQmRnS052WHJGMjBIaG53b0JkV2VUUTBQM2dibFJYaWh1SV9DM1NCcWRibw?oc=5",
+   "url": "https://samakal.com/entertainment/article/389494/%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%87-%E2%80%98%E0%A6%95%E0%A6%BF%E0%A6%82%E2%80%99-%E0%A6%8F%E0%A6%B0-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AE-%E0%A6%9F%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A6%9F-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A6%B2-%E0%A7%A8%E0%A7%AC-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%B0%E0%A7%81%E0%A6%AA%E0%A6%BF",
    "source": "samakal.com",
    "category": "অন্যান্য",
    "image": null,
@@ -1642,12 +1638,10 @@
    "category": "অন্যান্য",
    "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2F15fiku1b%2FSN.png?rect=0%2C72%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
    "published": "2026-12-22T16:00:00+00:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "jagonews24.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "দুর্ঘটনা"
    ]
@@ -1728,12 +1722,10 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-22T14:12:15+00:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "jagonews24.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1775,62 +1767,6 @@
     "jugantor.com"
    ],
    "trend_score": 2000,
-   "mw": [
-    "অসুস্থতা"
-   ]
-  },
-  {
-   "title": "গুরুতর সংক্রমণ নিয়ে হাসপাতালে অভিনেত্রী দীপিকা",
-   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/22/1783690",
-   "source": "kalerkantho.com",
-   "category": "বলিউড",
-   "image": null,
-   "published": "2026-12-22T13:31:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "অসুস্থতা"
-   ]
-  },
-  {
-   "title": "সোহেল রানার হৃদ্‌রোগ, কিডনিতে সমস্যা, চিকিৎসকের সিরিয়াল পেতে দুই মাসের অপেক্ষা",
-   "url": "https://www.prothomalo.com/entertainment/dhallywood/2ud369k8eg",
-   "source": "prothomalo.com",
-   "category": "অন্যান্য",
-   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fmesqizpp%2FWhatsApp-Image-2026-12-22-at-6.27.53-PM.jpeg?rect=0%2C0%2C1011%2C531&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
-   "published": "2026-12-22T13:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "বিটিএস এবং কাকা এবার একই মাঠে",
-   "url": "https://www.kishoralo.com/entertainment/phacark1xa",
-   "source": "prothomalo.com",
-   "category": "অন্যান্য",
-   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fd37llmpt%2FIMG3835.jpeg?rect=0%2C64%2C973%2C511&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-06%2Fbe2d99ee-c039-4acf-a6fb-2356c69a08a6%2FKIA_OG_watermark_final.png&overlay_position=bottom&overlay_width_pct=1",
-   "published": "2026-12-22T13:26:00.210000+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "ফের হাসপাতালে ক্যান্সারে আক্রান্ত অভিনেত্রী দীপিকা",
-   "url": "https://samakal.com/entertainment/article/389692/%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%A6%E0%A7%80%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%BE",
-   "source": "samakal.com",
-   "category": "বলিউড",
-   "image": null,
-   "published": "2026-12-22T13:25:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
    "mw": [
     "অসুস্থতা"
    ]
