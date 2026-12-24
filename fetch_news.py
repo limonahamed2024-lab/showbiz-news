@@ -1,5 +1,5 @@
 """বাংলা সাইটগুলোর বিনোদন/শোবিজ পাতা থেকে খবরের শিরোনাম, ছবি ও লিংক এনে news.json লেখে।"""
-import json, re, time, datetime as dt
+import json, re, time, os, threading, datetime as dt
 from functools import lru_cache
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlparse, unquote, quote
@@ -52,36 +52,96 @@ for _L in (CATEGORIES, MOST_WORK):
 def most_work(text):
     return [name for name, pat in MOST_WORK if re.search(pat, text, re.I)]
 
+LOCAL = threading.local()      # যে সাইটের কাজ চলছে তার হিসাব
+GLOCK, GLAST = threading.Lock(), [0.0]
+GOOGLE_GAP = 2.0               # Google News-এ দুই অনুরোধের মাঝে ন্যূনতম সেকেন্ড
+
+def diag():
+    return getattr(LOCAL, "diag", None)
+
+def google_wait():
+    """সব থ্রেড মিলে Google-কে ধীরে অনুরোধ পাঠায়, নইলে 429 দেয়।"""
+    with GLOCK:
+        time.sleep(max(0, GLAST[0] + GOOGLE_GAP - time.time()))
+        GLAST[0] = time.time()
+
+def err_kind(e):
+    code = getattr(getattr(e, "response", None), "status_code", None)
+    if code:
+        return str(code)
+    t = f"{type(e).__name__} {e}".lower()
+    for key, name in (("timed out", "timeout"), ("timeout", "timeout"), ("resolve", "DNS"), ("redirect", "redirect-loop"),
+                      ("certificate", "SSL"), ("ssl", "SSL")):
+        if key in t:
+            return name
+    return "connection"
+
 def get(url):
-    try:
-        r = requests.get(url, headers=UA, timeout=20)
-        r.raise_for_status()
-        return r
-    except Exception as e:
-        print("   fail:", url, str(e)[:80])
+    """প্রথমে সাধারণ অনুরোধ, না হলে Chrome-এর মতো সংযোগ (curl_cffi)।"""
+    d = diag()
+    host = host_of(url)
+    if d is not None and d["dead"].get(host, 0) >= 2:      # বন্ধ সার্ভারে বারবার সময় নষ্ট নয়
         return None
+    google = host == "news.google.com"
+    for attempt in (1, 2):
+        if google:
+            google_wait()
+        try:
+            r = requests.get(url, headers=UA, timeout=20)
+            r.raise_for_status()
+            return r
+        except Exception as e:
+            kind, msg = err_kind(e), str(e)[:80]
+        if google and kind == "429" and attempt == 1:
+            time.sleep(20)
+            continue
+        break
+    if not google:
+        try:
+            from curl_cffi import requests as creq
+            r = creq.get(url, impersonate="chrome", timeout=20)
+            r.raise_for_status()
+            return r
+        except ImportError:
+            if d is not None:
+                d["no_curl"] = True
+        except Exception as e:
+            kind, msg = err_kind(e), str(e)[:80]
+    print("   fail:", url, kind, msg)
+    if d is not None:
+        key = ("google " if google else "") + kind
+        d["errors"][key] = d["errors"].get(key, 0) + 1
+        if not kind.isdigit():
+            d["dead"][host] = d["dead"].get(host, 0) + 1
+    return None
 
 def parse_dt(s):
-    try:
-        d = dt.datetime.fromisoformat(s.strip().replace("Z", "+00:00"))
-        return d if d.tzinfo else d.replace(tzinfo=BD)
-    except Exception:
-        return None
+    for read in (lambda t: dt.datetime.fromisoformat(t.replace("Z", "+00:00")), parsedate_to_datetime):
+        try:
+            d = read(s.strip())
+            return d if d.tzinfo else d.replace(tzinfo=BD)
+        except Exception:
+            pass
+    return None
 
 # ---------- বিনোদন পাতা খোঁজা ও পড়া ----------
 def soup_of(url):
-    content = via_direct(url) or via_browser(url)
+    r = get(url)
+    content = r.content if r else None
     return (content, BeautifulSoup(content, "html.parser")) if content else (None, None)
 
 def host_of(u):
     return urlparse(u).netloc.lower().replace("www.", "")
+
+SECTION_GUESSES = ("/entertainment", "/category/entertainment", "/category/বিনোদন", "/bangla/entertainment", "/binodon")
+JUNK_URL = re.compile(r"/(cdn-cgi|tag|tags|topic|topics|author|category|categories|page|about|contact|privacy|terms|advertise|form-gallery|gallery|video|videos|photo|photos|archive)(/|$)", re.I)
 
 def section_pages(site):
     if urlparse(site).path.strip("/"):
         return [site]                       # সরাসরি বিভাগের লিংক দেওয়া হয়েছে
     r, soup = soup_of(site)
     if not soup:
-        return [site.rstrip("/") + "/entertainment"]
+        return []
     found = []
     for a in soup.find_all("a", href=True):
         u = urljoin(site, a["href"]).split("#")[0].split("?")[0]
@@ -90,21 +150,23 @@ def section_pages(site):
         if host_of(u).endswith(host_of(site)) and path.count("/") <= 1 and not re.search(r"\d{4,}", path) \
            and (label in ("বিনোদন", "শোবিজ", "তারাঝিলমিল", "গ্লিটজ") or ENT_URL.search(path)) and u not in found:
             found.append(u)
-    return found[:3] or [site.rstrip("/") + "/entertainment"]
+    return found[:3]
 
 def listing_links(pages):
-    links = []
+    links, d = [], diag()
     for page in pages:
         r, soup = soup_of(page)
         if not soup:
             continue
+        if d is not None:
+            d["pages_ok"].append(page)
         ent, other = [], []
         for a in soup.find_all("a", href=True):
             u = urljoin(page, a["href"]).split("#")[0].split("?")[0]
             path = unquote(urlparse(u).path).rstrip("/")
             last = path.split("/")[-1]
             # খবরের লিংকে সাধারণত আইডি নম্বর বা লম্বা শিরোনাম থাকে
-            if host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
+            if JUNK_URL.search(path) or host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
                 continue
             (ent if ENT_URL.search(path) else other).append(u)
         for u in ent + other:
@@ -118,9 +180,18 @@ def crumbs(soup):
               if t.string and "BreadcrumbList" in t.string]
     return " ".join(parts)[:3000]
 
+def reject(why, sample):
+    d = diag()
+    if d is None:
+        return
+    d["rejected"][why] = d["rejected"].get(why, 0) + 1
+    if len(d["samples"].setdefault(why, [])) < 3:
+        d["samples"][why].append(unquote(sample or ""))
+
 def article_info(url):
     r, soup = soup_of(url)
     if not soup:
+        reject("পাতা খোলেনি", url)
         return None
     def meta(*names):
         for n in names:
@@ -139,8 +210,9 @@ def article_info(url):
         section = m.group(1) if m else ""
     # শুধু বিনোদন: লিংক, বিভাগ বা breadcrumb-এ প্রমাণ না থাকলে বাদ
     if not (ENT_URL.search(unquote(urlparse(url).path)) or ENT_WORD.search(section) or ENT_WORD.search(crumbs(soup))):
+        reject("বিনোদন প্রমাণ হয়নি", url)
         return None
-    return {"title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").strip(),
+    return {"raw_date": raw, "title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").strip(),
             "url": url, "when": parse_dt(raw) if raw else None, "image": meta("og:image", "twitter:image"),
             "section": section, "summary": (meta("og:description", "description") or "")[:300]}
 
@@ -293,27 +365,57 @@ def sitemap_entries(site):
                 out.append({"title": d["title"], "url": u, "when": when, "image": img, "section": "", "summary": ""})
     return out
 
+def feed_entries(site):
+    """RSS ফিড: বিনোদন বিভাগের ফিড, না পেলে পুরো সাইটের ফিড থেকে বিনোদন খবর।"""
+    p = urlparse(site)
+    base = f"{p.scheme}://{p.netloc}"
+    for path, ent_feed in (("/category/entertainment/feed", True), ("/entertainment/feed", True),
+                           ("/feed", False), ("/rss.xml", False)):
+        r = get(base + path)
+        if not r:
+            continue
+        try:
+            root = ET.fromstring(r.content.strip())
+        except Exception:
+            continue
+        out = []
+        for it in root.iter("item"):
+            u = (it.findtext("link") or "").strip()
+            cats = " ".join(c.text or "" for c in it.findall("category"))
+            if not (ent_feed or ENT_URL.search(unquote(u)) or ENT_WORD.search(cats)):
+                continue
+            raw = it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date") or ""
+            out.append({"title": (it.findtext("title") or "").strip(), "url": u, "when": parse_dt(raw),
+                        "raw_date": raw, "image": None, "section": cats, "summary": ""})
+        if out:
+            return out[:MAX_ARTICLES]
+    return []
+
 def gnews_entries(site):
     p = urlparse(site)
     path = p.path.rstrip('/')
     if not ENT_URL.search(unquote(path)):      # শুধু বিনোদন অংশেই খোঁজা
         path = "/entertainment"
-    q = f"site:{host_of(site)}{path} when:2d"
-    r = get("https://news.google.com/rss/search?q=" + quote(q) + "&hl=bn&gl=BD&ceid=BD:bn")
     out = []
-    if not r:
-        return out
-    try:
-        root = ET.fromstring(r.content)
-    except Exception:
-        return out
-    for it in root.iter("item"):
+    # প্রথমে বিনোদন অংশে; কিছু না পেলে পুরো সাইটে বিনোদনের শব্দ দিয়ে
+    for q in (f"site:{host_of(site)}{path} when:2d",
+              f"site:{host_of(site)} (বিনোদন OR অভিনেতা OR অভিনেত্রী OR সিনেমা) when:2d"):
+        r = get("https://news.google.com/rss/search?q=" + quote(q) + "&hl=bn&gl=BD&ceid=BD:bn")
+        if not r:
+            break
         try:
-            when = parsedate_to_datetime(it.findtext("pubDate"))
+            root = ET.fromstring(r.content)
         except Exception:
-            continue
-        title = (it.findtext("title") or "").rsplit(" - ", 1)[0].strip()
-        out.append({"title": title, "url": it.findtext("link"), "when": when, "image": None, "section": "", "summary": ""})
+            break
+        for it in root.iter("item"):
+            try:
+                when = parsedate_to_datetime(it.findtext("pubDate"))
+            except Exception:
+                continue
+            title = (it.findtext("title") or "").rsplit(" - ", 1)[0].strip()
+            out.append({"title": title, "url": it.findtext("link"), "when": when, "image": None, "section": "", "summary": ""})
+        if out:
+            break
     return out[:MAX_ARTICLES]
 
 def page_entries(links):
@@ -329,6 +431,7 @@ def real_url(u):
     try:
         aid = urlparse(u).path.split("/")[-1]
         page = get("https://news.google.com/rss/articles/" + aid)
+        google_wait()
         div = BeautifulSoup(page.text, "html.parser").find(attrs={"data-n-a-sg": True})
         req = ["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
                "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0], aid, int(div["data-n-a-ts"]), div["data-n-a-sg"]]
@@ -411,22 +514,87 @@ def add_images(items):
 def collect(site, known, now):
     """একটি সাইটের গত ৪৮ ঘণ্টার বিনোদন খবর আনে।"""
     start = time.time()
-    links = listing_links(section_pages(site))
+    d = LOCAL.diag = {"errors": {}, "dead": {}, "pages_ok": [], "rejected": {}, "samples": {}, "no_curl": False}
+    pages = section_pages(site)
+    links = listing_links(pages) if pages else []
+    if not links:                                   # বিনোদন পাতার অন্য সম্ভাব্য ঠিকানা
+        p = urlparse(site)
+        for guess in SECTION_GUESSES:
+            page = f"{p.scheme}://{p.netloc}{quote(guess)}"
+            if page not in pages:
+                links = listing_links([page])
+            if links:
+                break
     old = sum(1 for u in links if norm_url(u) in known)      # আগে আনা খবর আবার পড়া হয় না
     fresh = [u for u in links if norm_url(u) not in known]
     out, found = [], {}
     for way, source in (("page", lambda: page_entries(fresh)), ("sitemap", lambda: sitemap_entries(site)),
-                        ("google", lambda: gnews_entries(site))):
-        if out or old or time.time() - start > SITE_SECONDS:
+                        ("feed", lambda: feed_entries(site)), ("google", lambda: gnews_entries(site))):
+        if out or time.time() - start > SITE_SECONDS:
             break
         for e in source():
             found[way] = found.get(way, 0) + 1
             w = e["when"]
-            if w and e["title"] and e["url"] and dt.timedelta(hours=-1) <= now - w <= dt.timedelta(hours=KEEP_HOURS):
+            if not w:
+                reject("তারিখ পড়া যায়নি", f"{e['url']}  [তারিখ: {e.get('raw_date')}]")
+            elif not dt.timedelta(hours=-1) <= now - w <= dt.timedelta(hours=KEEP_HOURS):
+                reject("৪৮ ঘণ্টার চেয়ে পুরনো", f"{e['url']}  [তারিখ: {w.isoformat()}]")
+            elif e["title"] and e["url"]:
                 out.append(e)
+            else:
+                reject("শিরোনাম নেই", e["url"])
             if time.time() - start > SITE_SECONDS:
                 break
-    return host_of(site), out[:MAX_ARTICLES * 2], {"links": len(links), "known": old, "found": found, "kept": len(out)}
+    info = {"links": len(links), "known": old, "found": found, "kept": len(out), "errors": d["errors"],
+            "rejected": d["rejected"], "samples": d["samples"], "pages": d["pages_ok"][:3],
+            "no_curl": d["no_curl"], "timed_out": time.time() - start > SITE_SECONDS}
+    LOCAL.diag = None
+    return host_of(site), out[:MAX_ARTICLES * 2], info
+
+# ---------- কোন সাইট থেকে কেন খবর আসেনি ----------
+def reason_of(i):
+    errs, rej = i.get("errors", {}), i.get("rejected", {})
+    site_errs = [k for k in errs if not k.startswith("google ")]
+    if "error" in i:
+        return "CODE_ERROR", "কোডে ত্রুটি: " + i["error"]
+    if i.get("kept"):
+        return "DUPLICATE", "খবর পাওয়া গেছে, কিন্তু অন্য সাইটে আগে প্রকাশিত হওয়ায় বাদ"
+    if rej.get("তারিখ পড়া যায়নি"):
+        return "NO_DATE", "খবরের তারিখ পড়া যায়নি"
+    if rej.get("৪৮ ঘণ্টার চেয়ে পুরনো"):
+        return "OLD", "যে খবর পাওয়া গেছে সব ৪৮ ঘণ্টার চেয়ে পুরনো"
+    if not i.get("pages") and any(k in ("403", "401", "429", "503") for k in site_errs):
+        return "BLOCKED", "সাইট আমাদের অনুরোধ আটকে দিচ্ছে"
+    if not i.get("pages") and any(k in ("connection", "timeout", "DNS", "SSL", "redirect-loop") for k in site_errs):
+        return "DOWN", "সাইটে সংযোগ করা যায়নি (বন্ধ, ভুল ঠিকানা বা সার্ভার সমস্যা)"
+    if rej.get("বিনোদন প্রমাণ হয়নি"):
+        return "NOT_ENT", "পাতার লিংকগুলো বিনোদন খবর বলে ধরা যায়নি"
+    if i.get("timed_out"):
+        return "TIMEOUT", "সাইটের জন্য বরাদ্দ সময় শেষ"
+    if "google 429" in errs:
+        return "GOOGLE_LIMIT", "বিকল্প পথে Google News বেশি অনুরোধের জন্য ফিরিয়ে দিয়েছে"
+    return "NO_LINKS", "বিনোদন পাতা বা খবরের লিংক পাওয়া যায়নি"
+
+def report(debug, status):
+    bad = sorted((reason_of(debug.get(h, {})) + (h,)) for h, n in status.items() if not n)
+    lines = ["========== সাইট রিপোর্ট ==========",
+             f"মোট {len(status)}টি সাইট | খবর এসেছে {len(status) - len(bad)}টি | আসেনি {len(bad)}টি"]
+    if any(i.get("no_curl") for i in debug.values()):
+        lines.append("সতর্কতা: curl_cffi ইনস্টল নেই! .github/workflows/hourly.yml ফাইলটি আপডেট করুন।")
+    for code, text, host in bad:
+        i = debug.get(host, {})
+        lines.append(f"\n[{code}] {host} — {text}")
+        lines.append(f"    ত্রুটি={i.get('errors')} লিংক={i.get('links')} পাওয়া={i.get('found')} বাদ={i.get('rejected')}")
+        if i.get("pages"):
+            lines.append("    খোলা পাতা: " + ", ".join(unquote(p) for p in i["pages"]))
+        for why, urls in i.get("samples", {}).items():
+            lines += [f"    নমুনা ({why}): {u}" for u in urls]
+    lines.append("========== রিপোর্ট শেষ ==========")
+    text = "\n".join(lines)
+    print(text)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):          # GitHub-এর রান পাতাতেও দেখাবে
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write("```\n" + text + "\n```\n")
 
 def main():
     sites = json.load(open("sites.json"))
@@ -452,7 +620,7 @@ def main():
         for host, entries, info in pool.map(fetch_site, urls):
             status.setdefault(host, 0)
             debug[host] = info
-            print(host, info)
+            print(host, {k: info.get(k) for k in ("links", "known", "found", "kept", "error") if k in info})
             for e in entries:
                 u = e["url"]
                 if norm_url(u) in seen_urls:
@@ -517,6 +685,7 @@ def main():
            "date_bd": str(today), "per_site": status, "debug": debug, "items": items}
     json.dump(out, open("news.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("saved", len(items), "stories")
+    report(debug, status)
 
 if __name__ == "__main__":
     main()
