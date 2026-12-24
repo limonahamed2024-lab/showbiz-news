@@ -314,17 +314,63 @@ def real_url(u):
         print("   decode fail:", str(e)[:80])
         return None
 
-def og_image(url):
+def pick_image(html, url):
+    """HTML থেকে খবরের মূল ছবি বের করে।"""
+    soup = BeautifulSoup(html, "html.parser")
+    for key, val in (("property", "og:image"), ("name", "og:image"), ("name", "twitter:image"), ("property", "twitter:image")):
+        t = soup.find("meta", attrs={key: val})
+        if t and t.get("content", "").strip():
+            return urljoin(url, t["content"].strip())
+    m = re.search(r'"(?:image|thumbnailUrl)"\s*:\s*(?:\[\s*)?(?:\{[^{}]*?"url"\s*:\s*)?"(https?:[^"]+)"', str(soup))
+    return m.group(1).replace("\\/", "/") if m else None
+
+def via_direct(url):
     r = get(url)
-    if not r:
+    return r.content if r else None
+
+def via_browser(url):
+    """আসল Chrome-এর মতো সংযোগ (curl_cffi) — কিছু সাইট সাধারণ Python অনুরোধ আটকে দেয়।"""
+    try:
+        from curl_cffi import requests as creq
+        r = creq.get(url, impersonate="chrome", timeout=20)
+        r.raise_for_status()
+        return r.content
+    except Exception as e:
+        print("   browser fail:", url, str(e)[:80])
         return None
-    soup = BeautifulSoup(r.content, "html.parser")
-    t = soup.find("meta", attrs={"property": "og:image"}) or soup.find("meta", attrs={"name": "twitter:image"})
-    return urljoin(url, t["content"]) if t and t.get("content") else None
+
+def via_reader(url):
+    """শেষ চেষ্টা: r.jina.ai রিডার সার্ভিস পাতাটি এনে দেয়।"""
+    time.sleep(3.5)                 # ফ্রি সীমা: মিনিটে প্রায় ২০টি
+    try:
+        r = requests.get("https://r.jina.ai/" + url, headers={"X-Return-Format": "html"}, timeout=40)
+        r.raise_for_status()
+        return r.content
+    except Exception as e:
+        print("   reader fail:", url, str(e)[:80])
+        return None
+
+READER_LIMIT = 60                   # প্রতি রানে সর্বোচ্চ; বাকিগুলো পরের ঘণ্টায়
+reader_used = 0
+
+def og_image(url):
+    global reader_used
+    for way in (via_direct, via_browser, via_reader):
+        if way is via_reader:
+            if reader_used >= READER_LIMIT:
+                return None
+            reader_used += 1
+        html = way(url)
+        img = pick_image(html, url) if html else None
+        if img:
+            print("   image ok:", way.__name__, url[:80])
+            return img
+    return None
 
 def add_images(items):
     fails = 0
-    for it in items:
+    newest = sorted(items, key=lambda i: parse_dt(i.get("published", "")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
+    for it in newest:               # নতুন খবরের ছবি আগে
         if it.get("image"):
             continue
         if "news.google.com" in it["url"]:
@@ -337,7 +383,9 @@ def add_images(items):
             fails, it["url"] = 0, u
         it["image"] = og_image(it["url"])
         time.sleep(0.3)
-    print("with image:", sum(1 for i in items if i.get("image")), "of", len(items))
+    for host in sorted({i["source"] for i in items}):
+        g = [i for i in items if i["source"] == host]
+        print("images", host, sum(1 for i in g if i.get("image")), "of", len(g))
 
 def main():
     sites = json.load(open("sites.json"))
@@ -386,6 +434,8 @@ def main():
         if twin:                        # আগে পাওয়া ছবি ও আসল লিংক আবার ব্যবহার
             if o.get("image"):
                 twin["image"], twin["url"] = o["image"], o["url"]
+            elif "news.google.com" in twin["url"] and "news.google.com" not in o.get("url", "news.google.com"):
+                twin["url"] = o["url"]   # আগে বের করা আসল লিংক রাখা
             continue
         w = parse_dt(o.get("published", ""))
         if not w or not o.get("url") or norm_url(o["url"]) in seen_urls:

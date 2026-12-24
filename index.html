@@ -195,11 +195,13 @@ function renderLost(list){
 function ago(iso){var m=Math.max(0,Math.round((Date.now()-new Date(iso))/60000));
   var n=function(x){return x.toLocaleString("bn-BD")};if(m<60)return n(m)+" মিনিট আগে";var h=Math.floor(m/60);return n(h)+" ঘণ্টা "+n(m%60)+" মিনিট আগে"}
 function chip(label,cls,on,fn){var b=document.createElement("button");b.className="chip "+cls+(on?" on":"");b.textContent=label;b.onclick=fn;return b}
+function ph(cls,name){
+  var d=document.createElement("div");d.className=cls+" ph im";d.textContent=String(name||"").replace(/^bangla\./,"").replace(/\.com$/,"");
+  d.style.cssText="display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;font-weight:700;color:var(--muted);font-size:"+(cls==="im"?"20px":"11px");return d}
 function img(url,cls,name){
-  if(!url){var d=document.createElement("div");d.className=cls+" ph im";d.textContent=String(name||"").replace(/^bangla\./,"").replace(/\.com$/,"");
-    d.style.cssText="display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;font-weight:700;color:var(--muted);font-size:"+(cls==="im"?"20px":"11px");return d}
+  if(!url)return ph(cls,name);
   var i=document.createElement("img");i.className=cls;i.loading="lazy";i.referrerPolicy="no-referrer";i.src=url;
-  i.onerror=function(){i.style.visibility="hidden"};return i}
+  i.onerror=function(){i.replaceWith(ph(cls,name))};return i}
 function load(){
   $("stat").textContent="Loading…";
   fetch("news.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){DATA=d;if(!pressing)render()})
