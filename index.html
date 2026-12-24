@@ -156,7 +156,7 @@ var LIMIT=200,DATA=null,src="All",mode="All",cat="All",mwCat="All";
 var MWCATS=["মৃত্যু","বিচ্ছেদ","বিয়ে","অসুস্থতা","দুর্ঘটনা","আলোচিত"];
 function $(i){return document.getElementById(i)}
 var DONE={},IDX={},STORE_OK=true,pressing=false;
-function nu(u){try{var p=new URL(u);return "u:"+p.hostname.replace(/^www\./,"").toLowerCase()+p.pathname.replace(/\/+$/,"").toLowerCase()+(/[?&][\w-]*(id|news)[\w-]*=\d+/i.test(p.search)?p.search.toLowerCase():"")}catch(e){return "u:"+String(u||"").toLowerCase()}}
+function nu(u){try{var p=new URL(u);return "u:"+p.hostname.replace(/^www\./,"").toLowerCase()+p.pathname.replace(/\/+$/,"").toLowerCase()+p.search.toLowerCase()}catch(e){return "u:"+String(u||"").toLowerCase()}}
 function nt(t){var s=String(t||"").toLowerCase().replace(/[^a-z0-9\u0980-\u09FF]+/g,"");return s.length>15?"t:"+s:""}
 function readDone(){try{var s=localStorage.getItem("bn_okwork");return s?(JSON.parse(s)||{}):{}}catch(e){STORE_OK=false;return DONE}}
 function writeDone(){try{localStorage.setItem("bn_okwork",JSON.stringify(DONE))}catch(e){STORE_OK=false}}
@@ -224,7 +224,9 @@ async function ghPutKw(L,repo,token){
 function nk(t){return String(t||"").toLowerCase().replace(/[^a-z0-9\u0980-\u09FF]+/g," ").trim()}
 function kwMatch(i){var L=readKw();if(!L.length)return false;var p="";try{p=decodeURIComponent(new URL(i.url).pathname)}catch(e){}
   var t=" "+nk(i.title+" "+p)+" ";return L.some(function(k){var n=nk(k);return n&&t.indexOf(" "+n)>=0})}
-function pass(i){return !isDone(i)&&(src==="All"||i.source===src)&&(mode==="All"||kwMatch(i))&&(cat==="All"||i.category===cat)&&(mwCat==="All"||hasMW(i,mwCat))}
+function bdDay(t){return new Date(new Date(t).getTime()+216e5).toISOString().slice(0,10)}
+function isToday(i){return bdDay(i.published)===bdDay(Date.now())}
+function pass(i){return isToday(i)&&!isDone(i)&&(src==="All"||i.source===src)&&(mode==="All"||kwMatch(i))&&(cat==="All"||i.category===cat)&&(mwCat==="All"||hasMW(i,mwCat))}
 function hasMW(i,c){return !!(i.mw&&i.mw.indexOf(c)>=0)}
 function isMW(i){return !!(i.mw&&i.mw.length)}
 function statRender(){var s=$("stat");s.textContent="";
@@ -240,7 +242,7 @@ function setHH(){document.documentElement.style.setProperty("--hh",document.quer
 window.addEventListener("resize",setHH);
 function mainRender(){
   var box=$("mainbtns");box.textContent="";
-  var wn=DATA.items.filter(function(i){return !isDone(i)&&kwMatch(i)}).length;
+  var wn=DATA.items.filter(function(i){return isToday(i)&&!isDone(i)&&kwMatch(i)}).length;
   [["All","সব খবর"],["Work","কাজ ("+wn+")"]].forEach(function(m){
     var b=document.createElement("button");b.className="mainbtn"+(m[0]==="Work"?" work":"")+(mode===m[0]?" on":"");
     b.textContent=m[1];b.setAttribute("aria-pressed",mode===m[0]);
@@ -254,14 +256,13 @@ function render(){
     f.appendChild(chip(c,"cat",c===cat,function(){cat=(cat===c?"All":c);render()}))});
   var sp2=document.createElement("span");sp2.className="sep";sp2.textContent="|";f.appendChild(sp2);
   MWCATS.forEach(function(c){
-    var n=DATA.items.filter(function(i){return !isDone(i)&&(mode==="All"||kwMatch(i))&&hasMW(i,c)}).length;
+    var n=DATA.items.filter(function(i){return isToday(i)&&!isDone(i)&&(mode==="All"||kwMatch(i))&&hasMW(i,c)}).length;
     f.appendChild(chip(c+" ("+n+")","cat mwc",c===mwCat,function(){mwCat=(mwCat===c?"All":c);render()}))});
   mainRender();
   prune();setHH();$("kwbtn").hidden=(mode!=="Work");$("kwn").textContent=readKw().length;
   var vis=DATA.items.filter(pass);
   var H=3600000,age=function(i){return Date.now()-new Date(i.published)};
-  var bdDay=function(d){return new Date(d).toLocaleDateString("en-CA",{timeZone:"Asia/Dhaka"})},today=bdDay(Date.now());
-  var recent=vis.filter(function(i){return bdDay(i.published)===today});
+  var recent=vis;
   var old=vis.filter(function(i){return age(i)>24*H&&age(i)<=48*H})
     .sort(function(a,b){return new Date(b.published)-new Date(a.published)});
   var all=recent.filter(function(i){return !isFresh(i)})
@@ -321,7 +322,7 @@ $("okpanel").onclick=function(e){if(e.target===this)this.hidden=true};
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("okpanel").hidden=true;$("lostpanel").hidden=true;$("addpanel").hidden=true;if(ddOpen){ddOpen=false;if(DATA)render()}}});
 var ddOpen=false;
 function siteKeys(){return Object.keys(DATA.per_site).sort(function(a,b){return DATA.per_site[b]-DATA.per_site[a]})}
-function srcCounts(){var c={};DATA.items.forEach(function(i){c[i.source]=(c[i.source]||0)+1});return c}
+function srcCounts(){var c={};DATA.items.filter(isToday).forEach(function(i){c[i.source]=(c[i.source]||0)+1});return c}
 function pendSites(){try{return JSON.parse(localStorage.getItem("bn_pendsites")||"[]")||[]}catch(e){return[]}}
 function dropdown(){
   var w=document.createElement("span");w.className="dd";
@@ -347,7 +348,9 @@ function normSite(u){u=u.trim();if(!u)return null;if(!/^https?:\/\//i.test(u))u=
 function b64e(s){return btoa(unescape(encodeURIComponent(s)))}
 function b64d(s){return decodeURIComponent(escape(atob(s.replace(/\n/g,""))))}
 function hostOf(u){return new URL(u).hostname.replace(/^www\./,"")}
-function exists(list,u){return list.some(function(x){return hostOf(typeof x==="string"?x:x.url)===hostOf(u)})}
+function urlOf(x){return typeof x==="string"?x:x.url}
+function exists(list,u){return list.some(function(x){return nu(urlOf(x))===nu(u)})}
+function addSite(list,u){var out=list.filter(function(x){var o=urlOf(x);return !(hostOf(o)===hostOf(u)&&new URL(o).pathname.replace(/\/+$/,"")==="")});out.push(u);return out}
 async function gh(repo,path,token,method,body){
   var o={method:method||"GET",headers:{"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json"}};
   if(body){o.body=JSON.stringify(body);o.headers["Content-Type"]="application/json"}
@@ -362,7 +365,7 @@ async function ghAdd(url,repo,token){
   var f=await gh(repo,"/contents/sites.json?ref="+encodeURIComponent(info.default_branch),token);
   var list=JSON.parse(b64d(f.content));
   if(exists(list,url))return msg("This website is already in the list.",false);
-  list.push(url);
+  list=addSite(list,url);
   await gh(repo,"/contents/sites.json",token,"PUT",{message:"Add site "+hostOf(url),content:b64e(JSON.stringify(list,null,2)+"\n"),sha:f.sha,branch:info.default_branch});
   var ran=true;try{await gh(repo,"/actions/workflows/hourly.yml/dispatches",token,"POST",{ref:info.default_branch})}catch(e){ran=false}
   var P=pendSites();P.push(hostOf(url));try{localStorage.setItem("bn_pendsites",JSON.stringify(P))}catch(e){}
@@ -372,7 +375,7 @@ async function manualAdd(url){
   var r=await fetch("sites.json?t="+Date.now());if(!r.ok)throw new Error("Could not load sites.json from this site.");
   var list=await r.json();
   if(exists(list,url))return msg("This website is already in the list.",false);
-  list.push(url);
+  list=addSite(list,url);
   $("addjson").value=JSON.stringify(list,null,2)+"\n";$("addjson").hidden=false;$("addcopy").hidden=false;
   msg("No GitHub token is set. Copy the text below, open sites.json in your repository, replace its content and commit. Then run the hourly-news workflow.")}
 async function addGo(){

@@ -2,7 +2,7 @@
 import json, re, time, os, threading, unicodedata, datetime as dt
 from functools import lru_cache
 from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urljoin, urlparse, unquote, quote
+from urllib.parse import urljoin, urlparse, unquote
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 import requests
@@ -12,12 +12,14 @@ from bs4 import BeautifulSoup
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
       "Accept-Language": "bn-BD,bn;q=0.9,en;q=0.8"}
 BD = ZoneInfo("Asia/Dhaka")
-TARGET = 25                        # প্রতি সাইটে আজকের অন্তত এতগুলো খবরের চেষ্টা
-MAX_ARTICLES = 60                  # প্রতি সাইটে সর্বোচ্চ কয়টি লিংক দেখা হবে
-SITE_SECONDS = 420                 # একটি সাইটে সর্বোচ্চ সময়
+MAX_LINKS = 80                     # একটি পাতা থেকে সর্বোচ্চ লিংক
+SITE_SECONDS = 240                 # একটি সাইটে সর্বোচ্চ সময়
+VERSION = 2
 WORKERS = 12                       # একসাথে কয়টি সাইট
-ENT_URL = re.compile(r"entertainment|literature-culture/films|showbiz|binodon|glitz|tara-?jhilmil|বিনোদন|শোবিজ", re.I)
-ENT_WORD = re.compile(r"বিনোদন|শোবিজ|তারাঝিলমিল|ঢালিউড|ঢালিউড|বলিউড|হলিউড|টলিউড|টেলিভিশন|নাটক|চলচ্চিত্র|সিনেমা|সংগীত|সঙ্গীত|ওটিটি|entertainment|showbiz|glitz", re.I)
+ENT_PATH = re.compile(r"entertainment|showbiz|binodon|glitz|tara-?jhilmil|বিনোদন|শোবিজ|dhall?ywood|[bht]ollywood|/films?(/|$)|/cinema(/|$)", re.I)
+ENT_WORD = re.compile(r"বিনোদন|শোবিজ|তারাঝিলমিল|ঢালিউড|বলিউড|হলিউড|টলিউড|entertainment|showbiz|glitz|[bdht]h?ollywood", re.I)
+OTHER_SECTIONS = set("national politics sports sport khela cricket football international world country countrywide saradesh whole-country district economy economics business bank crime law law-justice law-and-courts court education campus health technology tech islam religion opinion editorial job jobs probas expatriate capital city metropolis জাতীয় রাজনীতি খেলা আন্তর্জাতিক সারাদেশ অর্থনীতি বাণিজ্য".split())
+OTHER_WORD = re.compile(r"জাতীয়|রাজনীতি|খেলা|ক্রিকেট|ফুটবল|আন্তর্জাতিক|সারাদেশ|সারা দেশ|অর্থনীতি|বাণিজ্য|অপরাধ|আইন|শিক্ষা|স্বাস্থ্য|প্রযুক্তি|national|politics|sports|international|countrywide|economy|business|crime|education|opinion", re.I)
 
 def words(w):
     # শব্দের শুরু মিলতে হবে, শেষে বিভক্তি থাকতে পারে
@@ -53,17 +55,9 @@ def most_work(text):
     return [name for name, pat in MOST_WORK if re.search(pat, text, re.I)]
 
 LOCAL = threading.local()      # যে সাইটের কাজ চলছে তার হিসাব
-GLOCK, GLAST = threading.Lock(), [0.0]
-GOOGLE_GAP = 2.0               # Google News-এ দুই অনুরোধের মাঝে ন্যূনতম সেকেন্ড
 
 def diag():
     return getattr(LOCAL, "diag", None)
-
-def google_wait():
-    """সব থ্রেড মিলে Google-কে ধীরে অনুরোধ পাঠায়, নইলে 429 দেয়।"""
-    with GLOCK:
-        time.sleep(max(0, GLAST[0] + GOOGLE_GAP - time.time()))
-        GLAST[0] = time.time()
 
 def err_kind(e):
     code = getattr(getattr(e, "response", None), "status_code", None)
@@ -82,35 +76,25 @@ def get(url):
     host = host_of(url)
     if d is not None and d["dead"].get(host, 0) >= 2:      # বন্ধ সার্ভারে বারবার সময় নষ্ট নয়
         return None
-    google = host == "news.google.com"
-    for attempt in (1, 2):
-        if google:
-            google_wait()
-        try:
-            r = requests.get(url, headers=UA, timeout=20)
-            r.raise_for_status()
-            return r
-        except Exception as e:
-            kind, msg = err_kind(e), str(e)[:80]
-        if google and kind == "429" and attempt == 1:
-            time.sleep(20)
-            continue
-        break
-    if not google:
-        try:
-            from curl_cffi import requests as creq
-            r = creq.get(url, impersonate="chrome", timeout=20)
-            r.raise_for_status()
-            return r
-        except ImportError:
-            if d is not None:
-                d["no_curl"] = True
-        except Exception as e:
-            kind, msg = err_kind(e), str(e)[:80]
+    try:
+        r = requests.get(url, headers=UA, timeout=20)
+        r.raise_for_status()
+        return r
+    except Exception as e:
+        kind, msg = err_kind(e), str(e)[:80]
+    try:
+        from curl_cffi import requests as creq
+        r = creq.get(url, impersonate="chrome", timeout=20)
+        r.raise_for_status()
+        return r
+    except ImportError:
+        if d is not None:
+            d["no_curl"] = True
+    except Exception as e:
+        kind, msg = err_kind(e), str(e)[:80]
     print("   fail:", url, kind, msg)
     if d is not None:
-        key = ("google " if google else "") + kind
-        d["errors"][key] = d["errors"].get(key, 0) + 1
+        d["errors"][kind] = d["errors"].get(kind, 0) + 1
         if not kind.isdigit():
             d["dead"][host] = d["dead"].get(host, 0) + 1
     return None
@@ -124,96 +108,169 @@ def parse_dt(s):
             pass
     return None
 
-def is_today(when, now):
-    """বাংলাদেশের আজকের তারিখের খবর কি না।"""
-    return bool(when) and when.astimezone(BD).date() == now.astimezone(BD).date()
-
-BN_MONTHS = "জানুয়ারি ফেব্রুয়ারি মার্চ এপ্রিল মে জুন জুলাই আগস্ট সেপ্টেম্বর অক্টোবর নভেম্বর ডিসেম্বর".split()
-
-def bn_date(text):
-    """পাতায় লেখা 'প্রকাশ: ২৪ ডিসেম্বর ২০২৬' ধরনের তারিখ পড়ে।
-    'প্রকাশ' শব্দ ছাড়া তারিখ ধরা হয় না, কারণ অনেক সাইটের মাথায় আজকের তারিখ লেখা থাকে।"""
-    nfc = lambda s: unicodedata.normalize("NFC", s)
-    t = nfc(text).translate(str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789"))
-    bn = [nfc(m) for m in BN_MONTHS]
-    en = "january february march april may june july august september october november december".split()
-    m = re.search(r"(?:প্রকাশ|Published)[^0-9]{0,40}(\d{1,2})\s*(" + "|".join(bn + en) + r")[,\s]*(\d{4})", t, re.I)
-    if not m:
-        return None
-    name = m.group(2).lower()
-    month = (bn.index(name) if name in bn else en.index(name)) + 1
-    try:
-        return dt.datetime(int(m.group(3)), month, int(m.group(1)), tzinfo=BD)
-    except ValueError:
-        return None
-
 # ---------- বিনোদন পাতা খোঁজা ও পড়া ----------
-def soup_of(url):
-    r = get(url)
-    content = r.content if r else None
-    return (content, BeautifulSoup(content, "html.parser")) if content else (None, None)
-
 def host_of(u):
     return urlparse(u).netloc.lower().replace("www.", "")
 
-SECTION_GUESSES = ("/entertainment", "/category/entertainment", "/category/বিনোদন", "/bangla/entertainment", "/binodon")
-JUNK_URL = re.compile(r"/(cdn-cgi|tag|tags|topic|topics|author|category|categories|page|about|contact|privacy|terms|advertise|form-gallery|gallery|video|videos|photo|photos|archive)(/|$)", re.I)
-
-ID_QUERY = re.compile(r"(?:^|&)[\w-]*(?:id|news)[\w-]*=\d+", re.I)
-
 def clean_url(u):
-    """#অংশ ও বাড়তি প্যারামিটার বাদ দেয়, তবে খবরের আইডি (যেমন details.php?id=115550) রাখে।"""
-    u = u.split("#")[0]
-    base, _, query = u.partition("?")
-    return u if ID_QUERY.search(query) else base
+    """# এবং ট্র্যাকিং অংশ বাদ। ?id=123 রাখতে হবে, অনেক সাইটে সেটাই খবরের ঠিকানা।"""
+    p = urlparse(u.strip())
+    q = "&".join(x for x in p.query.split("&") if x and not re.match(r"(utm_|fbclid|ref=)", x))
+    return p._replace(query=q, fragment="").geturl()
 
-# ঠিকানায় বিনোদনের প্রমাণ না থাকলে শিরোনাম ও সারাংশে এই শব্দগুলো খোঁজা হয়
-ENT_TEXT = re.compile(r"ঢালিউড|বলিউড|হলিউড|টলিউড|অভিনেতা|অভিনেত্রী|চিত্রনায়|সিনেমা|চলচ্চিত্র|ওটিটি|ওয়েব সিরিজ|নাটক|কণ্ঠশিল্পী|গায়ক|গায়িকা|কনসার্ট")
-ENT_DESK = re.compile(r"(?:বিনোদন|শোবিজ)\s*(?:ডেস্ক|প্রতিবেদক|রিপোর্ট|প্রতিবেদন)")
+def norm_url(u):
+    q = urlparse(u or "")
+    return (q.netloc.replace("www.", "") + q.path.rstrip("/") + ("?" + q.query if q.query else "")).lower()
 
-def section_pages(site):
-    if urlparse(site).path.strip("/"):
-        return [site]                       # সরাসরি বিভাগের লিংক দেওয়া হয়েছে
-    r, soup = soup_of(site)
+READ_LOCK, READ_USED = threading.Lock(), [0]
+READ_BUDGET = 150                  # সাইট আটকে দিলে রিডার দিয়ে প্রতি রানে সর্বোচ্চ কয়টি পাতা
+
+def fetch(url):
+    """সরাসরি আনে; সাইট আটকে দিলে রিডার সার্ভিস দিয়ে ওই একই পাতা আনে।"""
+    r = get(url)
+    if r is not None and r.content:
+        return r.content
+    with READ_LOCK:
+        if READ_USED[0] >= READ_BUDGET:
+            return None
+        READ_USED[0] += 1
+        return via_reader(url)
+
+def soup_of(url):
+    content = fetch(url)
+    return (content, BeautifulSoup(content, "html.parser")) if content else (None, None)
+
+JUNK_URL = re.compile(r"/(cdn-cgi|tag|tags|topic|topics|author|authors|about|contact|privacy|terms|advertise|archive|search|login|epaper)(/|\.php|$)", re.I)
+LIST_URL = re.compile(r"/(category|categories|menu|page)/|/cat\.php", re.I)
+
+def is_article(u, page):
+    p = urlparse(u)
+    path = unquote(p.path).rstrip("/")
+    last = path.split("/")[-1]
+    if host_of(u) != host_of(page) or not path or JUNK_URL.search(path) or LIST_URL.search(path) \
+            or re.search(r"\.(jpe?g|png|webp|gif|pdf)$", path, re.I):
+        return False
+    if re.search(r"\d{4,}", path) or re.search(r"(?:^|&)(?:id|nid|news_id|p)=\d{3,}", p.query):
+        return True
+    if len(last) >= 8 and ("-" in last or len(last) >= 20):
+        return True
+    # dailysangram-এর মতো: .../films/zDU3gFXIOGd7
+    return len(last) >= 10 and bool(re.search(r"\d", last) and re.search(r"[A-Za-z]", last))
+
+def page_links(page):
+    """একটি তালিকা পাতার (খবরের লিংক, সব লিংক)।"""
+    _, soup = soup_of(page)
     if not soup:
-        return []
-    found = []
+        return None, []
+    arts, every = [], []
     for a in soup.find_all("a", href=True):
-        u = urljoin(site, a["href"]).split("#")[0].split("?")[0]
-        label = a.get_text(strip=True)
-        path = unquote(urlparse(u).path).strip("/")
-        if host_of(u).endswith(host_of(site)) and path.count("/") <= 1 and not re.search(r"\d{4,}", path) \
-           and (label in ("বিনোদন", "শোবিজ", "তারাঝিলমিল", "গ্লিটজ") or ENT_URL.search(path)) and u not in found:
-            found.append(u)
-    return found[:3]
+        u = clean_url(urljoin(page, a["href"]))
+        if u not in every:
+            every.append(u)
+        if is_article(u, page) and u not in arts and norm_url(u) != norm_url(page):
+            arts.append(u)
+    return arts, every
+
+def control_page(page, every):
+    """একই সাইটের অন্য একটি বিভাগ (খেলা/জাতীয় ইত্যাদি)। দুই পাতাতেই যে লিংক থাকে
+    সেগুলো টিকার, 'সর্বশেষ' বা 'সর্বাধিক পঠিত' — বিনোদনের তালিকা নয়।"""
+    me = urlparse(page)
+    same_kind = []
+    for u in every:
+        p = urlparse(u)
+        if host_of(u) != host_of(page) or norm_url(u) == norm_url(page) or ENT_PATH.search(unquote(p.path)):
+            continue
+        segs = [s for s in unquote(p.path).lower().split("/") if s]
+        if any(s in OTHER_SECTIONS for s in segs) and not re.search(r"\d{4,}", p.path):
+            return u
+        if (re.search(r"/menu/\d+$", me.path) and re.search(r"/menu/\d+$", p.path)) or \
+           (me.path.endswith("cat.php") and p.path.endswith("cat.php") and p.query) or \
+           ("/category/" in me.path and "/category/" in p.path):
+            same_kind.append(u)
+    return same_kind[0] if same_kind else None
 
 def listing_links(pages):
-    links, d = [], diag()
+    """আপনার দেওয়া লিংকের পাতা থেকেই খবরের লিংক। ফেরত: [(লিংক, শুধু-বিনোদন-পাতায়-আছে?)]"""
+    out, seen, d = [], set(), diag()
     for page in pages:
-        r, soup = soup_of(page)
-        if not soup:
+        arts, every = page_links(page)
+        if arts is None:
             continue
-        if d is not None:
-            d["pages_ok"].append(page)
-        ent, other = [], []
-        for a in soup.find_all("a", href=True):
-            u = clean_url(urljoin(page, a["href"]))
-            path = unquote(urlparse(u).path).rstrip("/")
-            last = path.split("/")[-1]
-            # খবরের লিংকে সাধারণত আইডি নম্বর বা লম্বা শিরোনাম থাকে
-            if JUNK_URL.search(path) or host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path + "?" + urlparse(u).query) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
-                continue
-            (ent if ENT_URL.search(path) else other).append(u)
-        for u in ent + other:
-            if u not in links and u not in pages:
-                links.append(u)
-    return links[:MAX_ARTICLES]
+        d["pages_ok"].append(page)
+        other = control_page(page, every)
+        common = None
+        if other:
+            o_arts, _ = page_links(other)
+            if o_arts:
+                common = {norm_url(u) for u in o_arts}
+        for u in arts[:MAX_LINKS]:
+            if norm_url(u) not in seen:
+                seen.add(norm_url(u))
+                out.append((u, common is not None and norm_url(u) not in common))
+    return out
 
+# ---------- তারিখ ----------
+BN_DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+MONTHS = {}
+for _i, _names in enumerate(("জানুয়ারি january jan", "ফেব্রুয়ারি february feb", "মার্চ march mar", "এপ্রিল april apr",
+        "মে may", "জুন june jun", "জুলাই july jul", "আগস্ট august aug অগাস্ট", "সেপ্টেম্বর september sep sept",
+        "অক্টোবর october oct", "নভেম্বর november nov", "ডিসেম্বর december dec"), 1):
+    for _n in _names.split():
+        MONTHS[unicodedata.normalize("NFC", _n)] = _i
+TEXT_DATE = re.compile(r"(?<!\d)(\d{1,2})(?:st|nd|rd|th)?\s+(" + "|".join(sorted(MONTHS, key=len, reverse=True)) +
+                       r")(?![a-z])[\s,]*(?:\([^)]{0,20}\))?[\s,]*(20\d\d)(?:[\s,|]*(\d{1,2}):(\d\d)\s*(পিএম|এএম|[ap]\.?m\.?)?)?", re.I)
+
+def text_date(soup):
+    """পাতায় লেখা তারিখ ('প্রকাশ: ... ২৪ ডিসেম্বর, ২০২৬')। শুধু শিরোনামের পরের অংশে খোঁজা হয়,
+    কারণ পাতার মাথায় সব সময় আজকের তারিখ থাকে।"""
+    h1 = soup.find("h1") or soup.find("h2")
+    if not h1:
+        return None
+    parts, size = [], 0
+    for s in h1.find_all_next(string=True):
+        if s.parent.name in ("script", "style"):
+            continue
+        parts.append(s)
+        size += len(s)
+        if size > 800:
+            break
+    text = unicodedata.normalize("NFC", " ".join(parts)).translate(BN_DIGITS)
+    m = TEXT_DATE.search(text)
+    if not m:
+        return None
+    day, mon, year, hh, mm, ap = m.groups()
+    hour, minute = int(hh or 0), int(mm or 0)
+    if ap:
+        hour = hour % 12 + (12 if ap.lower().startswith(("p", "পি")) else 0)
+    try:
+        return dt.datetime(int(year), MONTHS[mon.lower()], int(day), hour, minute, tzinfo=BD), hh is not None
+    except ValueError:
+        return None
+
+# ---------- বিনোদন যাচাই ----------
 def crumbs(soup):
-    parts = [t.get_text(" ") for t in soup.select('[class*=breadcrumb]')]
-    parts += [t.string for t in soup.find_all("script", type="application/ld+json")
-              if t.string and "BreadcrumbList" in t.string]
-    return " ".join(parts)[:3000]
+    """breadcrumb-এর ছোট নামগুলো (লম্বা শিরোনাম বাদ)।"""
+    names = [s.strip() for t in soup.select('[class*=breadcrumb]') for s in t.stripped_strings]
+    for t in soup.find_all("script", type="application/ld+json"):
+        if t.string and "BreadcrumbList" in t.string:
+            names += re.findall(r'"name"\s*:\s*"([^"]{1,30})"', t.string)
+    return " | ".join(n for n in names if len(n) <= 30)
+
+def is_entertainment(url, section, crumb, exclusive):
+    path = unquote(urlparse(url).path).lower()
+    if ENT_PATH.search(path):
+        return True
+    if any(s in OTHER_SECTIONS for s in path.split("/")[:-1]):
+        return False
+    if ENT_WORD.search(section):
+        return True
+    if OTHER_WORD.search(section):
+        return False
+    if ENT_WORD.search(crumb):
+        return True
+    if OTHER_WORD.search(crumb):
+        return False
+    return exclusive      # ঠিকানায় বিভাগ নেই: শুধু বিনোদন পাতার নিজস্ব খবর হলে নেওয়া হয়
 
 def reject(why, sample):
     d = diag()
@@ -223,8 +280,8 @@ def reject(why, sample):
     if len(d["samples"].setdefault(why, [])) < 3:
         d["samples"][why].append(unquote(sample or ""))
 
-def article_info(url):
-    r, soup = soup_of(url)
+def article_info(url, exclusive, now):
+    content, soup = soup_of(url)
     if not soup:
         reject("পাতা খোলেনি", url)
         return None
@@ -233,25 +290,93 @@ def article_info(url):
             t = soup.find("meta", attrs={"property": n}) or soup.find("meta", attrs={"name": n}) or soup.find("meta", attrs={"itemprop": n})
             if t and t.get("content"):
                 return t["content"]
-    html = r.decode("utf-8", "replace")
-    raw = meta("article:published_time", "og:article:published_time", "datePublished", "pubdate")
-    if not raw:
-        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
-        t = soup.find("time", attrs={"datetime": True})
-        raw = m.group(1) if m else (t["datetime"] if t else None)
+    html = content.decode("utf-8", "replace")
     section = meta("article:section", "og:article:section", "articleSection") or ""
     if not section:
         m = re.search(r'"articleSection"\s*:\s*\[?\s*"([^"]+)"', html)
         section = m.group(1) if m else ""
-    # শুধু বিনোদন: লিংক, বিভাগ বা breadcrumb-এ প্রমাণ না থাকলে বাদ
-    if not (ENT_URL.search(unquote(urlparse(url).path)) or ENT_WORD.search(section) or ENT_WORD.search(crumbs(soup))
-            or ENT_DESK.search(soup.get_text(" ", strip=True))
-            or ENT_TEXT.search(f"{meta('og:title') or (soup.title.string if soup.title else '') or ''} {meta('og:description', 'description') or ''}")):
-        reject("বিনোদন প্রমাণ হয়নি", url)
+    if not is_entertainment(url, section, crumbs(soup), exclusive):
+        reject("বিনোদন নয়", url)
         return None
-    return {"raw_date": raw, "title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").strip(),
-            "url": url, "when": (parse_dt(raw) if raw else None) or bn_date(soup.get_text(" ", strip=True)), "image": meta("og:image", "twitter:image"),
+    raw = meta("article:published_time", "og:article:published_time", "datePublished", "pubdate")
+    if not raw:
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
+        raw = m.group(1) if m else None
+    when, has_time = (parse_dt(raw) if raw else None), bool(raw and ":" in raw)
+    if not when:
+        found = text_date(soup)
+        if found:
+            when, has_time = found
+    if not when:
+        t = soup.find("time", attrs={"datetime": True})
+        when = parse_dt(t["datetime"]) if t else None
+        has_time = bool(t and ":" in t["datetime"])
+    title = (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").strip()
+    return {"url": url, "title": title, "when": when, "has_time": has_time, "image": meta("og:image", "twitter:image"),
             "section": section, "summary": (meta("og:description", "description") or "")[:300]}
+
+def fix_when(when, has_time, now):
+    """আজকের (বাংলাদেশ সময়) খবর হলে সঠিক সময় ফেরত দেয়, নইলে None।"""
+    if when > now + dt.timedelta(hours=1):          # কিছু সাইট দেশি সময়কে UTC বলে লেখে
+        when = when.replace(tzinfo=BD)
+    today = now.astimezone(BD).date()
+    if when.astimezone(BD).date() != today or when > now + dt.timedelta(hours=1):
+        return None
+    return when if has_time else now                # সময় না থাকলে: যখন প্রথম পাওয়া গেল
+
+def collect(host, pages, known, old_urls, now):
+    """একটি সাইটের আজকের বিনোদন খবর আনে।"""
+    start = time.time()
+    d = LOCAL.diag = {"errors": {}, "dead": {}, "pages_ok": [], "rejected": {}, "samples": {}, "no_curl": False}
+    links = listing_links(pages)
+    out, stale = [], []
+    for url, exclusive in links:
+        if time.time() - start > SITE_SECONDS:
+            break
+        key = norm_url(url)
+        if key in known or key in old_urls:          # আগে পড়া পাতা আবার পড়া হয় না
+            continue
+        e = article_info(url, exclusive, now)
+        time.sleep(0.3)
+        if not e:
+            continue
+        if not e["when"]:
+            reject("তারিখ পড়া যায়নি", url)
+            continue
+        when = fix_when(e["when"], e["has_time"], now)
+        if not when:
+            reject("আজকের নয়", url)
+            stale.append(key)
+        elif e["title"]:
+            out.append({**e, "when": when})
+        else:
+            reject("শিরোনাম নেই", url)
+    info = {"links": len(links), "kept": len(out), "errors": d["errors"], "rejected": d["rejected"],
+            "samples": d["samples"], "pages": d["pages_ok"], "no_curl": d["no_curl"],
+            "timed_out": time.time() - start > SITE_SECONDS, "old": stale}
+    LOCAL.diag = None
+    return out, info
+
+# ---------- কোন সাইট থেকে কেন খবর আসেনি ----------
+def reason_of(i):
+    errs, rej = i.get("errors", {}), i.get("rejected", {})
+    if "error" in i:
+        return "CODE_ERROR", "কোডে ত্রুটি: " + i["error"]
+    if i.get("kept"):
+        return "DUPLICATE", "খবর পাওয়া গেছে, কিন্তু অন্য সাইটে আগে প্রকাশিত হওয়ায় বাদ"
+    if not i.get("pages"):
+        if any(k in ("403", "401", "429", "503") for k in errs):
+            return "BLOCKED", "সাইট আমাদের অনুরোধ আটকে দিচ্ছে"
+        return "DOWN", "বিনোদন পাতা খোলা যায়নি (বন্ধ, ভুল ঠিকানা বা সার্ভার সমস্যা)"
+    if not i.get("links"):
+        return "NO_LINKS", "পাতা খুলেছে, কিন্তু খবরের লিংক পাওয়া যায়নি"
+    if rej.get("তারিখ পড়া যায়নি"):
+        return "NO_DATE", "খবরের তারিখ পড়া যায়নি"
+    if i.get("timed_out"):
+        return "TIMEOUT", "সাইটের জন্য বরাদ্দ সময় শেষ"
+    if rej.get("আজকের নয়") or not rej:
+        return "NONE_TODAY", "বিনোদন পাতায় আজকের তারিখের কোনো খবর পাওয়া যায়নি"
+    return "NOT_ENT", "পাতার লিংকগুলো বিনোদন খবর বলে ধরা যায়নি"
 
 # ---------- Shared ----------
 STOP = set("এবং কিন্তু থেকে জন্য নিয়ে করে করা করলেন করেছেন হয়ে হলো হলেন হবে ছিল আছে তার তিনি এই সেই যে যা কী কেন কবে আর না নতুন এবার যখন সঙ্গে সাথে পর আগে বলে বললেন জানালেন অভিনেতা অভিনেত্রী তারকা".split())
@@ -365,123 +490,13 @@ def dedupe(items):
     print("duplicates removed:", dropped)
     return kept
 
-def norm_url(u):
-    q = urlparse(u or "")
-    query = "?" + q.query if ID_QUERY.search(q.query) else ""
-    return (q.netloc.lower().replace("www.", "") + q.path.rstrip("/") + query).lower()
-
 def classify(text):
     for name, pat in CATEGORIES:
         if re.search(pat, text, re.I):
             return name
     return "অন্যান্য"
 
-# ---------- বিকল্প পথ: পাতা থেকে কিছু না পেলে ----------
-def sitemap_entries(site):
-    p = urlparse(site)
-    base = f"{p.scheme}://{p.netloc}"
-    r = get(base + "/robots.txt")
-    maps = re.findall(r"(?im)^sitemap:\s*(\S+)", r.text) if r else []
-    maps = sorted(maps + [base + "/news-sitemap.xml"], key=lambda m: "news" not in m.lower())
-    out = []
-    for m in list(dict.fromkeys(maps))[:4]:
-        r = get(m)
-        if not r:
-            continue
-        try:
-            root = ET.fromstring(r.content)
-        except Exception:
-            continue
-        for node in root:
-            d = {}
-            for ch in node.iter():
-                d.setdefault(ch.tag.split("}")[-1], (ch.text or "").strip())
-            u = d.get("loc", "")
-            when = parse_dt(d.get("publication_date", ""))
-            if d.get("title") and ENT_URL.search(unquote(u)):
-                img = next((c.text.strip() for c in node.iter() if c.tag.endswith("image}loc") and c.text), None)
-                out.append({"title": d["title"], "url": u, "when": when, "image": img, "section": "", "summary": ""})
-    oldest = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
-    out.sort(key=lambda e: e["when"] or oldest, reverse=True)
-    return out
-
-def feed_entries(site):
-    """RSS ফিড: বিনোদন বিভাগের ফিড, না পেলে পুরো সাইটের ফিড থেকে বিনোদন খবর।"""
-    p = urlparse(site)
-    base = f"{p.scheme}://{p.netloc}"
-    for path, ent_feed in (("/category/entertainment/feed", True), ("/entertainment/feed", True),
-                           ("/feed", False), ("/rss.xml", False)):
-        r = get(base + path)
-        if not r:
-            continue
-        try:
-            root = ET.fromstring(r.content.strip())
-        except Exception:
-            continue
-        out = []
-        for it in root.iter("item"):
-            u = (it.findtext("link") or "").strip()
-            cats = " ".join(c.text or "" for c in it.findall("category"))
-            if not (ent_feed or ENT_URL.search(unquote(u)) or ENT_WORD.search(cats)):
-                continue
-            raw = it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date") or ""
-            out.append({"title": (it.findtext("title") or "").strip(), "url": u, "when": parse_dt(raw),
-                        "raw_date": raw, "image": None, "section": cats, "summary": ""})
-        if out:
-            return out[:MAX_ARTICLES]
-    return []
-
-def gnews_entries(site):
-    p = urlparse(site)
-    path = p.path.rstrip('/')
-    if not ENT_URL.search(unquote(path)):      # শুধু বিনোদন অংশেই খোঁজা
-        path = "/entertainment"
-    out = []
-    # প্রথমে বিনোদন অংশে; কিছু না পেলে পুরো সাইটে বিনোদনের শব্দ দিয়ে
-    for q in (f"site:{host_of(site)}{path} when:1d",
-              f"site:{host_of(site)} (বিনোদন OR অভিনেতা OR অভিনেত্রী OR সিনেমা) when:1d"):
-        r = get("https://news.google.com/rss/search?q=" + quote(q) + "&hl=bn&gl=BD&ceid=BD:bn")
-        if not r:
-            break
-        try:
-            root = ET.fromstring(r.content)
-        except Exception:
-            break
-        for it in root.iter("item"):
-            try:
-                when = parsedate_to_datetime(it.findtext("pubDate"))
-            except Exception:
-                continue
-            title = (it.findtext("title") or "").rsplit(" - ", 1)[0].strip()
-            out.append({"title": title, "url": it.findtext("link"), "when": when, "image": None, "section": "", "summary": ""})
-        if out:
-            break
-    return out[:MAX_ARTICLES]
-
-def page_entries(links):
-    for u in links:
-        e = article_info(u)
-        time.sleep(0.3)
-        if e:
-            yield e
-
 # ---------- থাম্বনেইল ----------
-def real_url(u):
-    """Google News লিংক থেকে মূল খবরের লিংক বের করে (না পারলে None)।"""
-    try:
-        aid = urlparse(u).path.split("/")[-1]
-        page = get("https://news.google.com/rss/articles/" + aid)
-        google_wait()
-        div = BeautifulSoup(page.text, "html.parser").find(attrs={"data-n-a-sg": True})
-        req = ["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
-               "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0], aid, int(div["data-n-a-ts"]), div["data-n-a-sg"]]
-        r = requests.post("https://news.google.com/_/DotsSplashUi/data/batchexecute", headers=UA, timeout=20,
-                          data={"f.req": json.dumps([[["Fbv4je", json.dumps(req)]]])})
-        return json.loads(json.loads(r.text.split("\n\n")[1])[0][2])[1]
-    except Exception as e:
-        print("   decode fail:", str(e)[:80])
-        return None
-
 def pick_image(html, url):
     """HTML থেকে খবরের মূল ছবি বের করে।"""
     soup = BeautifulSoup(html, "html.parser")
@@ -528,19 +543,9 @@ def quick_image(url):
     return None
 
 def add_images(items):
-    fails, decoded = 0, 0
     oldest = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
     newest = sorted(items, key=lambda i: parse_dt(i.get("published", "")) or oldest, reverse=True)
     todo = [i for i in newest if not i.get("image")][:400]     # নতুন খবরের ছবি আগে
-    for it in todo:
-        if "news.google.com" in it["url"] and fails < 5 and decoded < 200:
-            u = real_url(it["url"])
-            decoded += 1
-            if u:
-                fails, it["url"] = 0, u
-            else:
-                fails += 1
-    todo = [i for i in todo if "news.google.com" not in i["url"]]
     with ThreadPoolExecutor(WORKERS) as pool:
         for it, img in zip(todo, pool.map(lambda i: quick_image(i["url"]), todo)):
             it["image"] = img
@@ -551,82 +556,6 @@ def add_images(items):
         g = [i for i in items if i["source"] == host]
         print("images", host, sum(1 for i in g if i.get("image")), "of", len(g))
 
-def collect(site, known, now, skip=frozenset(), have=frozenset()):
-    """একটি সাইটের আজকের বিনোদন খবর আনে।
-    known = আগে আনা আজকের লিংক, skip = আগে দেখা পুরনো লিংক, have = এই সাইটের আগে আনা আজকের শিরোনাম।"""
-    start = time.time()
-    d = LOCAL.diag = {"errors": {}, "dead": {}, "pages_ok": [], "rejected": {}, "samples": {}, "no_curl": False}
-    direct = bool(urlparse(site).path.strip("/"))   # বিনোদন পাতার সরাসরি লিংক
-    pages = section_pages(site)
-    links = listing_links(pages) if pages else []
-    if not links and not direct:                    # শুধু মূল ঠিকানা দিলে অন্য সম্ভাব্য ঠিকানা খোঁজা
-        p = urlparse(site)
-        for guess in SECTION_GUESSES:
-            page = f"{p.scheme}://{p.netloc}{quote(guess)}"
-            if page not in pages:
-                links = listing_links([page])
-            if links:
-                break
-    old = sum(1 for u in links if norm_url(u) in known)      # আগে আনা খবর আবার পড়া হয় না
-    fresh = [u for u in links if norm_url(u) not in known and norm_url(u) not in skip]
-    out, found, stale, titles, lookups = [], {}, [], set(have), 0
-    for way, source in (("page", lambda: page_entries(fresh)), ("sitemap", lambda: sitemap_entries(site)),
-                        ("feed", lambda: feed_entries(site)), ("google", lambda: gnews_entries(site))):
-        # আজকের খবর যথেষ্ট না হলে পরের উৎস থেকেও নেওয়া হয়
-        if (way != "page" and len(titles) >= TARGET) or time.time() - start > SITE_SECONDS:
-            break
-        for e in source():
-            if time.time() - start > SITE_SECONDS or len(out) >= MAX_ARTICLES:
-                break
-            u = e["url"]
-            if not u or norm_url(u) in known or (way != "page" and norm_url(u) in skip):
-                continue
-            found[way] = found.get(way, 0) + 1
-            w = e["when"]
-            if not w and way in ("sitemap", "feed") and lookups < 40:   # খবরটি খুলে তারিখ দেখা
-                lookups += 1
-                info = article_info(u)
-                w = e["when"] = info and info["when"]
-            if not w:
-                reject("তারিখ পড়া যায়নি", f"{u}  [তারিখ: {e.get('raw_date')}]")
-            elif not is_today(w, now):
-                stale.append(norm_url(u))
-                reject("আজকের নয়", f"{u}  [তারিখ: {w.isoformat()}]")
-            elif not e["title"]:
-                reject("শিরোনাম নেই", u)
-            elif norm(e["title"]) not in titles:
-                titles.add(norm(e["title"]))
-                out.append(e)
-    info = {"links": len(links), "known": old, "found": found, "kept": len(out), "today": len(titles),
-            "errors": d["errors"], "rejected": d["rejected"], "samples": d["samples"], "pages": d["pages_ok"][:3],
-            "no_curl": d["no_curl"], "timed_out": time.time() - start > SITE_SECONDS, "stale": stale}
-    LOCAL.diag = None
-    return host_of(site), out, info
-
-# ---------- কোন সাইট থেকে কেন খবর আসেনি ----------
-def reason_of(i):
-    errs, rej = i.get("errors", {}), i.get("rejected", {})
-    site_errs = [k for k in errs if not k.startswith("google ")]
-    if "error" in i:
-        return "CODE_ERROR", "কোডে ত্রুটি: " + i["error"]
-    if i.get("kept"):
-        return "DUPLICATE", "খবর পাওয়া গেছে, কিন্তু অন্য সাইটে আগে প্রকাশিত হওয়ায় বাদ"
-    if rej.get("তারিখ পড়া যায়নি"):
-        return "NO_DATE", "খবরের তারিখ পড়া যায়নি"
-    if rej.get("আজকের নয়"):
-        return "OLD", "আজকের তারিখের কোনো খবর পাওয়া যায়নি"
-    if not i.get("pages") and any(k in ("403", "401", "429", "503") for k in site_errs):
-        return "BLOCKED", "সাইট আমাদের অনুরোধ আটকে দিচ্ছে"
-    if not i.get("pages") and any(k in ("connection", "timeout", "DNS", "SSL", "redirect-loop") for k in site_errs):
-        return "DOWN", "সাইটে সংযোগ করা যায়নি (বন্ধ, ভুল ঠিকানা বা সার্ভার সমস্যা)"
-    if rej.get("বিনোদন প্রমাণ হয়নি"):
-        return "NOT_ENT", "পাতার লিংকগুলো বিনোদন খবর বলে ধরা যায়নি"
-    if i.get("timed_out"):
-        return "TIMEOUT", "সাইটের জন্য বরাদ্দ সময় শেষ"
-    if "google 429" in errs:
-        return "GOOGLE_LIMIT", "বিকল্প পথে Google News বেশি অনুরোধের জন্য ফিরিয়ে দিয়েছে"
-    return "NO_LINKS", "বিনোদন পাতা বা খবরের লিংক পাওয়া যায়নি"
-
 def report(debug, status):
     bad = sorted((reason_of(debug.get(h, {})) + (h,)) for h, n in status.items() if not n)
     lines = ["========== সাইট রিপোর্ট ==========",
@@ -636,7 +565,7 @@ def report(debug, status):
     for code, text, host in bad:
         i = debug.get(host, {})
         lines.append(f"\n[{code}] {host} — {text}")
-        lines.append(f"    ত্রুটি={i.get('errors')} লিংক={i.get('links')} পাওয়া={i.get('found')} বাদ={i.get('rejected')}")
+        lines.append(f"    ত্রুটি={i.get('errors')} লিংক={i.get('links')} বাদ={i.get('rejected')}")
         if i.get("pages"):
             lines.append("    খোলা পাতা: " + ", ".join(unquote(p) for p in i["pages"]))
         for why, urls in i.get("samples", {}).items():
@@ -655,30 +584,40 @@ def main():
     today = dt.datetime.now(BD).date()
     now = dt.datetime.now(dt.timezone.utc)
     items, status, seen_urls, debug = [], {}, set(), {}
+    # একই সাইটের একাধিক লিংক (যেমন dailyinqilab-এর তিনটি) একসাথে
+    by_host = {}
+    for s in sites:
+        u = (s["url"] if isinstance(s, dict) else s).strip()
+        if not u.lower().startswith("http"):
+            u = "https://" + u
+        by_host.setdefault(host_of(u), []).append(u)
     try:
-        saved = json.load(open("news.json", encoding="utf-8"))
+        prev = json.load(open("news.json", encoding="utf-8"))
     except Exception:
-        saved = {}
-    # আগের দিনের খবর রাখা হয় না
-    old_items = [o for o in saved.get("items", []) if is_today(parse_dt(o.get("published", "")), now)]
-    known = {norm_url(o.get("url")) for o in old_items}
-    skip = dict.fromkeys(saved.get("skip", []))
-    urls = [s["url"] if isinstance(s, dict) else s for s in sites]
+        prev = {}
+    # শুধু এই সংস্করণে যাচাই করা, আজকের তারিখের, এখনকার তালিকার সাইটের খবর রাখা হয়
+    old_items = []
+    for o in prev.get("items", []) if prev.get("version") == VERSION else []:
+        w = parse_dt(o.get("published", ""))
+        if w and w.astimezone(BD).date() == today and o.get("source") in by_host:
+            old_items.append(o)
+    same_day = prev.get("version") == VERSION and prev.get("date_bd") == str(today)
+    old_urls = set(prev.get("old_urls", []) if same_day else [])
+    known = {norm_url(o["url"]) for o in old_items} | set(prev.get("dup_urls", []) if same_day else [])
 
-    def fetch_site(site):
+    def fetch_site(host):
         try:
-            have = {norm(o.get("title")) for o in old_items if o.get("source") == host_of(site)}
-            return collect(site, known, now, frozenset(skip), have)
+            return (host,) + collect(host, by_host[host], known, old_urls, now)
         except Exception as e:                  # একটি সাইটের সমস্যায় পুরো কাজ থামবে না
-            print("   site error:", site, str(e)[:100])
-            return host_of(site), [], {"error": str(e)[:100]}
+            print("   site error:", host, str(e)[:100])
+            return host, [], {"error": str(e)[:100]}
 
     with ThreadPoolExecutor(WORKERS) as pool:
-        for host, entries, info in pool.map(fetch_site, urls):
+        for host, entries, info in pool.map(fetch_site, list(by_host)):
             status.setdefault(host, 0)
-            skip.update(dict.fromkeys(info.pop("stale", [])))
+            old_urls.update(info.pop("old", []))
             debug[host] = info
-            print(host, {k: info.get(k) for k in ("links", "known", "found", "kept", "today", "error") if k in info})
+            print(host, {k: info.get(k) for k in ("links", "kept", "rejected", "error") if k in info})
             for e in entries:
                 u = e["url"]
                 if norm_url(u) in seen_urls:
@@ -688,22 +627,14 @@ def main():
                               "category": classify(f"{e['title']} {e['section']}"),
                               "image": e["image"], "published": e["when"].isoformat(),
                               "trending": False, "trend_term": None, "_s": e["summary"]})
-    # আজ আগের রানে পাওয়া খবরও রাখা হয়
-    by_title = {(i["source"], i["title"]): i for i in items}
     for o in old_items:
-        twin = by_title.get((o.get("source"), o.get("title")))
-        if twin:                        # আগে পাওয়া ছবি ও আসল লিংক আবার ব্যবহার
-            if o.get("image"):
-                twin["image"], twin["url"] = o["image"], o["url"]
-            elif "news.google.com" in twin["url"] and "news.google.com" not in o.get("url", "news.google.com"):
-                twin["url"] = o["url"]   # আগে বের করা আসল লিংক রাখা
-            continue
-        if not o.get("url") or norm_url(o["url"]) in seen_urls:
-            continue
-        seen_urls.add(norm_url(o["url"]))
-        items.append(o)
+        if norm_url(o["url"]) not in seen_urls:
+            seen_urls.add(norm_url(o["url"]))
+            items.append(o)
     add_images(items)
+    before = {norm_url(i["url"]) for i in items}
     items = dedupe(items)   # same story on 2 sites: only the earliest-published copy stays
+    dup_urls = set(prev.get("dup_urls", []) if same_day else []) | (before - {norm_url(i["url"]) for i in items})
     # Trending = matches a Google Trends (US) topic, OR the same story is covered by 2+ of our sites.
     for it in items:
         was = (it.get("trending"), it.get("trend_term"))
@@ -729,11 +660,12 @@ def main():
     # Newest first, oldest last (trending stories are no longer pushed to the top).
     items.sort(key=lambda i: parse_dt(i["published"]) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
     print("trending stories:", sum(1 for i in items if i["trending"]))
-    status = {h: 0 for h in status}
+    status = {h: 0 for h in by_host}
     for i in items:
         status[i["source"]] = status.get(i["source"], 0) + 1
     out = {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
-           "date_bd": str(today), "per_site": status, "debug": debug, "skip": list(skip)[-5000:], "items": items}
+           "date_bd": str(today), "version": VERSION, "per_site": status,
+           "old_urls": sorted(old_urls), "dup_urls": sorted(dup_urls), "debug": debug, "items": items}
     json.dump(out, open("news.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("saved", len(items), "stories")
     report(debug, status)
