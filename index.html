@@ -105,7 +105,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 <div class="wrap">
   <nav class="side" id="mainbtns" aria-label="Main views"></nav>
   <main>
-    <h2><button class="btn kwbtn" id="kwbtn" hidden>🔑 কিওয়ার্ড <b id="kwn">0</b></button>গত ২৪ ঘণ্টা <span class="count" id="n24"></span></h2>
+    <h2><button class="btn kwbtn" id="kwbtn" hidden>🔑 কিওয়ার্ড <b id="kwn">0</b></button>গত ৪৮ ঘণ্টা <span class="count" id="n24"></span></h2>
     <div class="grid" id="grid"></div>
   </main>
   <aside>
@@ -257,14 +257,14 @@ function render(){
   prune();setHH();$("kwbtn").hidden=(mode!=="Work");$("kwn").textContent=readKw().length;
   var vis=DATA.items.filter(pass);
   var H=3600000,age=function(i){return Date.now()-new Date(i.published)};
-  var recent=vis.filter(function(i){return age(i)<=24*H});
+  var recent=vis.filter(function(i){return age(i)<=48*H});
   var old=vis.filter(function(i){return age(i)>24*H&&age(i)<=48*H})
     .sort(function(a,b){return new Date(b.published)-new Date(a.published)});
   var all=recent.filter(function(i){return !isFresh(i)})
     .sort(function(a,b){return new Date(b.published)-new Date(a.published)});
   var fresh=recent.filter(isFresh)
     .sort(function(a,b){return new Date(b.published)-new Date(a.published)});
-  renderLost(old);
+  renderLost([]);$("lostbtn").style.display="none";
   statRender();
   $("n24").textContent="("+all.length+")";$("nfresh").textContent="গত ৩ ঘণ্টা ("+fresh.length+")";
   var g=$("grid");g.textContent="";

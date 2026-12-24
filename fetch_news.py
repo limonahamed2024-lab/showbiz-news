@@ -277,6 +277,30 @@ def google_news(site):
             out.append((link, {"title": title, "when": when, "image": None, "section": "", "summary": ""}))
     return out[:MAX_ARTICLES]
 
+def add_images(items, site):
+    """ছবি নেই এমন খবরের জন্য Bing News-এর প্রকাশ্য RSS থেকে থাম্বনেইল মেলায় (সব খবরে না-ও পাওয়া যেতে পারে)।"""
+    host = host_of(site)
+    need = [i for i in items if i["source"] == host and not i.get("image")]
+    if not need:
+        return
+    pics = []
+    for q in (f"site:{host}/entertainment", f"site:{host} বিনোদন"):
+        r = get(f"https://www.bing.com/news/search?q={quote(q)}&format=rss&setlang=bn&cc=BD")
+        if not r:
+            continue
+        try:
+            root = ET.fromstring(r.content)
+        except Exception:
+            continue
+        for item in root.iter("item"):
+            img = next((c.text for c in item if c.tag.split("}")[-1] == "Image" and c.text), None)
+            if img:
+                pics.append((toks((item.findtext("title") or "").split("|")[0]), img.replace("http://", "https://", 1)))
+    for it in need:
+        t = toks(it["title"])
+        it["image"] = next((img for k, img in pics if t == k or overlap(t, k)), None)
+    print("   images added:", sum(1 for i in need if i["image"]), "of", len(need))
+
 def main():
     sites = json.load(open("sites.json"))
     trends = trends_us()
@@ -329,6 +353,8 @@ def main():
             continue
         seen_urls.add(norm_url(o["url"]))
         items.append(o)
+    for site in sites:
+        add_images(items, site["url"] if isinstance(site, dict) else site)
     items = dedupe(items)   # same story on 2 sites: only the earliest-published copy stays
     # Trending = matches a Google Trends (US) topic, OR the same story is covered by 2+ of our sites.
     for it in items:
