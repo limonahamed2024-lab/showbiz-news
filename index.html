@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limon Work Station</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f3ef;--card:#fff;--text:#1b1b1f;--muted:#6b6b75;--line:#e4e2dc;--accent:#d6336c;--accent2:#5b4bdb;--fresh:#12b76a}
+@media (prefers-color-scheme:dark){:root{--bg:#121215;--card:#1b1b20;--text:#f0eff2;--muted:#9a9aa6;--line:#2b2b33;--accent:#f06595;--accent2:#8f84ff;--fresh:#32d583}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 "Hind Siliguri","Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:12px 24px}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:20px;flex:1;letter-spacing:-.3px}h1 span{color:var(--accent)}
+.stat{font-size:12px;color:var(--muted)}
+button{font:inherit;cursor:pointer}
+.btn{padding:8px 16px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-weight:600}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.chip{padding:4px 12px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:13px}
+.chip.on{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.chip.cat.on{background:var(--accent);border-color:var(--accent)}
+.sep{color:var(--muted)}
+.wrap{display:grid;grid-template-columns:130px minmax(0,1fr) 370px;gap:22px;padding:18px 24px}
+.side{position:sticky;top:calc(var(--hh,84px) + 12px);align-self:start;display:flex;flex-direction:column;gap:10px}
+.mainbtn{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:700;font-size:15px;text-align:left}
+.mainbtn:hover{border-color:var(--accent2)}
+.mainbtn.on{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.mainbtn.work.on{background:#f59f00;border-color:#f59f00;color:#1b1b1f}
+h2{margin:0 0 12px;font-size:16px;display:flex;align-items:center;gap:8px}
+.count{font-size:12px;font-weight:500;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .im{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--line);display:block}
+.card .bd{padding:10px 12px 12px}
+.card h3{margin:6px 0 4px;font-size:14px;line-height:1.35}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;border:1px solid var(--line);font-size:11px;color:var(--muted)}
+.meta{font-size:12px;color:var(--muted)}
+.hot{color:var(--accent);font-weight:700;font-size:12px}
+.mw{color:#f59f00;font-weight:700;font-size:12px}
+.chip.mwc.on{background:#f59f00;border-color:#f59f00;color:#1b1b1f}
+aside .box{position:sticky;top:calc(var(--hh,84px) + 12px);max-height:calc(100vh - var(--hh,84px) - 24px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 14px 14px}
+aside .box h2{position:sticky;top:0;z-index:3;background:var(--card);margin:0;padding:14px 0 10px}
+main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin:0 0 4px;padding:10px 0}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--fresh);box-shadow:0 0 0 0 var(--fresh);animation:p 1.8s infinite}
+@keyframes p{70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.fs{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.fs:last-child{border-bottom:0}.fs:hover h3{color:var(--accent)}
+.fs img,.fs .ph{flex:0 0 78px;height:78px;border-radius:8px;object-fit:cover;background:var(--line)}
+.fs h3{margin:0 0 3px;font-size:13.5px;line-height:1.35}
+.ago{color:var(--fresh);font-weight:700}
+.empty{padding:18px;color:var(--muted);text-align:center;border:1px dashed var(--line);border-radius:12px}
+.card{position:relative}
+.tick{position:absolute;top:8px;right:8px;z-index:2;width:30px;height:30px;padding:0;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.55);color:transparent;font-size:16px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center}
+.tick:hover,.tick:focus-visible{background:var(--fresh);border-color:var(--fresh);color:#fff}
+.fs{position:relative;padding-right:34px}
+.fs .tick{top:8px;right:0;width:26px;height:26px;font-size:14px;border-color:var(--muted);background:transparent}
+.fs .tick:hover{border-color:var(--fresh);background:var(--fresh)}
+.btn.ok{background:var(--accent2)}
+.btn.ok b{background:#fff;color:var(--accent2);border-radius:99px;padding:0 7px;margin-left:4px;font-size:12px}
+.panel{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.55);display:flex;justify-content:flex-end}
+.panel[hidden]{display:none}
+.pbox{width:min(440px,100%);height:100%;overflow:auto;background:var(--card);border-left:1px solid var(--line);padding:16px}
+.ph2{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.ph2 h2{margin:0}
+.ph2 .btn{background:var(--bg);color:var(--text);border:1px solid var(--line)}
+.okrow{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+.okrow .fs{flex:1;border:0}
+.btn.lost{background:var(--card);color:var(--text);border:1px solid var(--accent)}
+.btn.lost b{background:var(--accent);color:#fff;border-radius:99px;padding:0 7px;margin-left:4px;font-size:12px}
+.dd{position:relative;display:inline-block}
+.ddm{position:absolute;top:calc(100% + 6px);left:0;z-index:30;min-width:260px;max-height:70vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.mi{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:8px 10px;border:0;border-radius:8px;background:transparent;color:var(--text);text-align:left;font-size:14px}
+.mi:hover{background:var(--bg)}.mi.on{background:var(--accent2);color:#fff}
+.mi b{font-size:12px;opacity:.8}.mi.pend{color:var(--muted);cursor:default}
+.mi.add{margin-top:6px;border-top:1px solid var(--line);border-radius:0 0 8px 8px;color:var(--accent);font-weight:700}
+.fld{display:block;margin:12px 0 4px;font-size:13px;color:var(--muted)}
+.pbox input,.pbox textarea{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text)}
+.pbox textarea{height:200px;font:12px/1.4 ui-monospace,monospace;margin-top:10px}
+.pbox details{margin:14px 0;font-size:13px}.pbox summary{cursor:pointer;color:var(--accent2);font-weight:600}
+.pbox .hint{font-size:12px;color:var(--muted);margin:6px 0}
+#addmsg{margin-top:12px;font-size:13px}#addmsg.good{color:var(--fresh)}#addmsg.bad{color:#f04438}
+.undo{border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:8px;padding:4px 10px;font-size:12px}
+.top .btn{padding:4px 10px;font-size:12px;border-radius:7px}
+.top .btn b{padding:0 6px;margin-left:3px;font-size:11px}
+.ibtn{width:28px;height:28px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:15px;line-height:1;display:inline-flex;align-items:center;justify-content:center}
+.ibtn:hover{border-color:var(--accent2);color:var(--accent2)}
+#stat{left:auto;right:0;font-size:13px;color:var(--text)}
+.srow{display:flex;justify-content:space-between;gap:16px;padding:6px 10px}
+.srow b{font-size:12px;opacity:.8}
+.chip.work.on{background:#f59f00;border-color:#f59f00;color:#1b1b1f}
+.kwbtn{margin-right:8px;background:var(--accent2)!important}
+.sup{padding:6px 10px 8px;margin-bottom:4px;border-bottom:1px solid var(--line);color:var(--muted);font-size:12px}
+@media(max-width:980px){.wrap{grid-template-columns:minmax(0,1fr)}aside{order:-1}.side{order:-2;position:static;flex-direction:row}.mainbtn{text-align:center}}
+</style></head><body>
+<header>
+  <div class="top">
+    <h1>Limon <span>Work Station</span></h1>
+    <span class="dd"><button class="ibtn" id="statbtn" title="Update info" aria-label="Update info">ⓘ</button><div class="ddm" id="stat" hidden>Loading…</div></span>
+    <button class="btn lost" id="lostbtn">🕘 বাদ পড়া খবর <b id="lostn">0</b></button>
+    <button class="btn ok" id="okbtn">✓ পড়া শেষ <b id="okn">0</b></button>
+    <button class="btn" id="refresh">⟳ রিফ্রেশ</button>
+  </div>
+  <div class="row" id="filters"></div>
+</header>
+<div class="wrap">
+  <nav class="side" id="mainbtns" aria-label="Main views"></nav>
+  <main>
+    <h2><button class="btn kwbtn" id="kwbtn" hidden>🔑 কিওয়ার্ড <b id="kwn">0</b></button>গত ২৪ ঘণ্টা <span class="count" id="n24"></span></h2>
+    <div class="grid" id="grid"></div>
+  </main>
+  <aside>
+    <div class="box">
+      <h2><span class="dot"></span>এইমাত্র প্রকাশিত <span class="count" id="nfresh"></span></h2>
+      <div id="fresh"></div>
+    </div>
+  </aside>
+</div>
+<div class="panel" id="addpanel" hidden><div class="pbox">
+  <div class="ph2"><h2>নতুন ওয়েবসাইট যোগ করুন</h2><button class="btn" id="addclose">বন্ধ</button></div>
+  <label class="fld" for="addurl">ওয়েবসাইট বা বিনোদন পাতার লিংক</label>
+  <input id="addurl" placeholder="https://example.com" autocomplete="off">
+  <p class="hint">সরাসরি বিনোদন/শোবিজ পাতার লিংক দিলে সবচেয়ে ভালো ফল পাবেন।</p>
+  <details id="ghbox"><summary>Auto-add settings (GitHub)</summary>
+    <label class="fld" for="ghrepo">Repository (owner/name)</label><input id="ghrepo" placeholder="yourname/your-repo" autocomplete="off">
+    <label class="fld" for="ghtoken">Access token</label><input id="ghtoken" type="password" placeholder="github_pat_..." autocomplete="off">
+    <p class="hint">Create a fine-grained token for this one repository only, with Contents and Actions set to read &amp; write. It is saved only in this browser. Leave empty to add sites by copy and paste instead.</p>
+  </details>
+  <button class="btn" id="addgo">যোগ করুন</button>
+  <div id="addmsg"></div>
+  <textarea id="addjson" readonly hidden></textarea>
+  <button class="btn" id="addcopy" hidden style="margin-top:8px">Copy text</button>
+</div></div>
+<div class="panel" id="kwpanel" hidden><div class="pbox">
+  <div class="ph2"><h2>কাজের কিওয়ার্ড</h2><button class="btn" id="kwclose">বন্ধ</button></div>
+  <p class="hint">Write names or words separated by commas, for example: Chrissy Metz, Prince Harry. Every story whose headline contains one of them will show under Work. Saved in this browser.</p>
+  <textarea id="kwtext" placeholder="Chrissy Metz, Prince Harry"></textarea>
+  <details id="kwgh"><summary>GitHub sync (keeps keywords after clearing history)</summary>
+    <label class="fld" for="kwrepo">Repository (owner/name)</label><input id="kwrepo" placeholder="yourname/your-repo" autocomplete="off">
+    <label class="fld" for="kwtoken">Access token</label><input id="kwtoken" type="password" placeholder="github_pat_..." autocomplete="off">
+    <p class="hint">Same token as in "নতুন ওয়েবসাইট যোগ করুন" (Contents: read &amp; write). Keywords are saved to keywords.json in your repository, so they survive clearing Chrome history. After clearing, you can still see them; the token is only needed again to change them.</p>
+  </details>
+  <button class="btn" id="kwsave" style="margin-top:10px">কিওয়ার্ড সেভ করুন</button>
+  <div id="kwmsg" class="hint"></div>
+</div></div>
+<div class="panel" id="lostpanel" hidden><div class="pbox">
+  <div class="ph2"><h2>বাদ পড়া খবর <span class="count">(২৪–৪৮ ঘণ্টা আগের)</span></h2><button class="btn" id="lostclose">বন্ধ</button></div>
+  <div id="lostlist"></div>
+</div></div>
+<div class="panel" id="okpanel" hidden><div class="pbox">
+  <div class="ph2"><h2>পড়া শেষ <span class="count">(৪৮ ঘণ্টা থাকবে)</span></h2><button class="btn" id="okclose">বন্ধ</button></div>
+  <div id="oklist"></div>
+</div></div>
+<script>
+var FRESH_HOURS=3;
+var DATA=null,src="All",mode="All",cat="All",mwCat="All";
+var MWCATS=["মৃত্যু","বিচ্ছেদ","বিয়ে","অসুস্থতা","দুর্ঘটনা","আলোচিত"];
+function $(i){return document.getElementById(i)}
+var DONE={},IDX={},STORE_OK=true,pressing=false;
+function nu(u){try{var p=new URL(u);return "u:"+p.hostname.replace(/^www\./,"").toLowerCase()+p.pathname.replace(/\/+$/,"").toLowerCase()}catch(e){return "u:"+String(u||"").toLowerCase()}}
+function nt(t){var s=String(t||"").toLowerCase().replace(/[^a-z0-9\u0980-\u09FF]+/g,"");return s.length>15?"t:"+s:""}
+function readDone(){try{var s=localStorage.getItem("bn_okwork");return s?(JSON.parse(s)||{}):{}}catch(e){STORE_OK=false;return DONE}}
+function writeDone(){try{localStorage.setItem("bn_okwork",JSON.stringify(DONE))}catch(e){STORE_OK=false}}
+function reindex(){IDX={};for(var k in DONE){var it=DONE[k].item||{};IDX[k]=1;IDX[nu(it.url)]=1;var t=nt(it.title);if(t)IDX[t]=1}}
+function isDone(i){return !!(IDX[nu(i.url)]||IDX[i.url]||(nt(i.title)&&IDX[nt(i.title)]))}
+function isFresh(i){return Date.now()-new Date(i.published)<=FRESH_HOURS*3600000}
+function prune(){DONE=readDone();var ch=false;for(var k in DONE){var p=new Date((DONE[k].item||{}).published);if(!isNaN(p)&&Date.now()-p>1728e5){delete DONE[k];ch=true}}if(ch)writeDone();reindex()}
+function markDone(i){DONE=readDone();DONE[nu(i.url)]={t:Date.now(),item:i};writeDone();reindex();render()}
+function undo(u){DONE=readDone();delete DONE[u];writeDone();reindex();render()}
+function tickBtn(i){var b=document.createElement("button");b.className="tick";b.textContent="✓";b.title="পড়া হয়েছে";b.setAttribute("aria-label","পড়া হয়েছে");
+  b.onclick=function(e){e.preventDefault();e.stopPropagation();markDone(i)};return b}
+function renderOk(){
+  var keys=Object.keys(DONE).sort(function(a,b){return DONE[b].t-DONE[a].t});
+  $("okn").textContent=keys.length;
+  var box=$("oklist");box.textContent="";
+  if(!keys.length){var e=document.createElement("div");e.className="empty";e.textContent="No read stories yet. Tick a story to move it here.";box.appendChild(e);return}
+  keys.forEach(function(k){var i=DONE[k].item;
+    var row=document.createElement("div");row.className="okrow";
+    var a=document.createElement("a");a.className="fs";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
+    a.appendChild(img(i.image,""));
+    var d=document.createElement("div");var h=document.createElement("h3");h.textContent=i.title;d.appendChild(h);
+    var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+ago(i.published);d.appendChild(m);
+    a.appendChild(d);row.appendChild(a);
+    var u=document.createElement("button");u.className="undo";u.textContent="ফেরত";u.onclick=function(){undo(k)};row.appendChild(u);
+    box.appendChild(row)})}
+function renderLost(list){
+  $("lostn").textContent=list.length;
+  var box=$("lostlist");box.textContent="";
+  if(!list.length){var e=document.createElement("div");e.className="empty";e.textContent="No stories from 24–48 hours ago.";box.appendChild(e);return}
+  list.forEach(function(i){
+    var a=document.createElement("a");a.className="fs";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
+    a.appendChild(img(i.image,""));a.appendChild(tickBtn(i));
+    var d=document.createElement("div");var h=document.createElement("h3");h.textContent=i.title;d.appendChild(h);
+    var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+i.category+" · "+ago(i.published)+(i.trending?" · 🔥":"")+(isMW(i)?" · ⭐":"");d.appendChild(m);
+    a.appendChild(d);box.appendChild(a)})}
+function ago(iso){var m=Math.max(0,Math.round((Date.now()-new Date(iso))/60000));
+  var n=function(x){return x.toLocaleString("bn-BD")};if(m<60)return n(m)+" মিনিট আগে";var h=Math.floor(m/60);return n(h)+" ঘণ্টা "+n(m%60)+" মিনিট আগে"}
+function chip(label,cls,on,fn){var b=document.createElement("button");b.className="chip "+cls+(on?" on":"");b.textContent=label;b.onclick=fn;return b}
+function img(url,cls){
+  if(!url){var d=document.createElement("div");d.className=cls+" ph im";return d}
+  var i=document.createElement("img");i.className=cls;i.loading="lazy";i.referrerPolicy="no-referrer";i.src=url;
+  i.onerror=function(){i.style.visibility="hidden"};return i}
+function load(){
+  $("stat").textContent="Loading…";
+  fetch("news.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){DATA=d;if(!pressing)render()})
+  .catch(function(){$("stat").textContent="news.json লোড হয়নি"})}
+var KW=null;
+function readKw(){if(KW)return KW;try{var a=JSON.parse(localStorage.getItem("bn_workkw")||"[]");return Array.isArray(a)?a:[]}catch(e){return[]}}
+function holdUntil(){try{return +localStorage.getItem("bn_kwhold")||0}catch(e){return 0}}
+function setHold(t){try{localStorage.setItem("bn_kwhold",String(t))}catch(e){}}
+function loadKw(){fetch("keywords.json?t="+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){
+  if(!Array.isArray(a)||Date.now()<holdUntil())return;
+  var cur=JSON.stringify(readKw());KW=a.filter(function(x){return typeof x==="string"});
+  try{localStorage.setItem("bn_workkw",JSON.stringify(KW))}catch(e){}
+  if(DATA&&JSON.stringify(KW)!==cur)render()}).catch(function(){})}
+async function ghPutKw(L,repo,token){
+  var info=await gh(repo,"",token),sha;
+  try{var f=await gh(repo,"/contents/keywords.json?ref="+encodeURIComponent(info.default_branch),token);sha=f.sha}catch(e){sha=undefined}
+  var body={message:"Update work keywords",content:b64e(JSON.stringify(L,null,2)+"\n"),branch:info.default_branch};
+  if(sha)body.sha=sha;
+  await gh(repo,"/contents/keywords.json",token,"PUT",body)}
+function nk(t){return String(t||"").toLowerCase().replace(/[^a-z0-9\u0980-\u09FF]+/g," ").trim()}
+function kwMatch(i){var L=readKw();if(!L.length)return false;var p="";try{p=decodeURIComponent(new URL(i.url).pathname)}catch(e){}
+  var t=" "+nk(i.title+" "+p)+" ";return L.some(function(k){var n=nk(k);return n&&t.indexOf(" "+n)>=0})}
+function pass(i){return !isDone(i)&&(src==="All"||i.source===src)&&(mode==="All"||kwMatch(i))&&(cat==="All"||i.category===cat)&&(mwCat==="All"||hasMW(i,mwCat))}
+function hasMW(i,c){return !!(i.mw&&i.mw.indexOf(c)>=0)}
+function isMW(i){return !!(i.mw&&i.mw.length)}
+function statRender(){var s=$("stat");s.textContent="";
+  function row(a,b,cls){var d=document.createElement("div");d.className=cls||"srow";var x=document.createElement("span");x.textContent=a;d.appendChild(x);if(b!=null){var y=document.createElement("b");y.textContent=b;d.appendChild(y)}s.appendChild(d)}
+  if(!STORE_OK)row("⚠ Browser storage blocked: read marks will not be saved",null,"sup");
+  row("হালনাগাদ: "+ago(DATA.generated_at),null,"sup");
+  Object.keys(DATA.per_site).forEach(function(k){row(k,DATA.per_site[k])})}
+$("statbtn").onclick=function(e){e.stopPropagation();$("stat").hidden=!$("stat").hidden};
+$("stat").onclick=function(e){e.stopPropagation()};
+document.addEventListener("click",function(){$("stat").hidden=true});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")$("stat").hidden=true});
+function setHH(){document.documentElement.style.setProperty("--hh",document.querySelector("header").offsetHeight+"px")}
+window.addEventListener("resize",setHH);
+function mainRender(){
+  var box=$("mainbtns");box.textContent="";
+  var wn=DATA.items.filter(function(i){return !isDone(i)&&kwMatch(i)}).length;
+  [["All","সব খবর"],["Work","কাজ ("+wn+")"]].forEach(function(m){
+    var b=document.createElement("button");b.className="mainbtn"+(m[0]==="Work"?" work":"")+(mode===m[0]?" on":"");
+    b.textContent=m[1];b.setAttribute("aria-pressed",mode===m[0]);
+    b.onclick=function(){mode=m[0];cat="All";mwCat="All";render()};
+    box.appendChild(b)})}
+function render(){
+  var f=$("filters");f.textContent="";
+  f.appendChild(dropdown());
+  var sp=document.createElement("span");sp.className="sep";sp.textContent="|";f.appendChild(sp);
+  ["ঢালিউড","বলিউড","হলিউড","টেলিভিশন","ওটিটি","গান","অন্যান্য"].forEach(function(c){
+    f.appendChild(chip(c,"cat",c===cat,function(){cat=(cat===c?"All":c);render()}))});
+  var sp2=document.createElement("span");sp2.className="sep";sp2.textContent="|";f.appendChild(sp2);
+  MWCATS.forEach(function(c){
+    var n=DATA.items.filter(function(i){return !isDone(i)&&(mode==="All"||kwMatch(i))&&hasMW(i,c)}).length;
+    f.appendChild(chip(c+" ("+n+")","cat mwc",c===mwCat,function(){mwCat=(mwCat===c?"All":c);render()}))});
+  mainRender();
+  prune();setHH();$("kwbtn").hidden=(mode!=="Work");$("kwn").textContent=readKw().length;
+  var vis=DATA.items.filter(pass);
+  var H=3600000,age=function(i){return Date.now()-new Date(i.published)};
+  var recent=vis.filter(function(i){return age(i)<=24*H});
+  var old=vis.filter(function(i){return age(i)>24*H&&age(i)<=48*H})
+    .sort(function(a,b){return new Date(b.published)-new Date(a.published)});
+  var all=recent.filter(function(i){return !isFresh(i)})
+    .sort(function(a,b){return new Date(b.published)-new Date(a.published)});
+  var fresh=recent.filter(isFresh)
+    .sort(function(a,b){return new Date(b.published)-new Date(a.published)});
+  renderLost(old);
+  statRender();
+  $("n24").textContent="("+all.length+")";$("nfresh").textContent="গত ৩ ঘণ্টা ("+fresh.length+")";
+  var g=$("grid");g.textContent="";
+  if(!all.length){g.className="";var e=document.createElement("div");e.className="empty";e.textContent=(mode==="Work"&&!readKw().length)?"No keywords yet. Click Keyword and add names, separated by commas.":"কোনো খবর পাওয়া যায়নি।";g.appendChild(e)}
+  else{g.className="grid";all.forEach(function(i){
+    var a=document.createElement("a");a.className="card";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
+    a.appendChild(img(i.image,"im"));a.appendChild(tickBtn(i));
+    var b=document.createElement("div");b.className="bd";
+    var t=document.createElement("span");t.className="tag";t.textContent=i.category;b.appendChild(t);
+    var h=document.createElement("h3");h.textContent=i.title;b.appendChild(h);
+    var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+ago(i.published);b.appendChild(m);
+    if(i.trending){var x=document.createElement("div");x.className="hot";x.textContent="🔥 ট্রেন্ডিং: "+i.trend_term;b.appendChild(x)}
+    if(isMW(i)){var y=document.createElement("div");y.className="mw";y.textContent="⭐ গুরুত্বপূর্ণ: "+i.mw.join(", ");b.appendChild(y)}
+    a.appendChild(b);g.appendChild(a)})}
+  var fl=$("fresh");fl.textContent="";
+  if(!fresh.length){var e2=document.createElement("div");e2.className="empty";e2.textContent="গত ৩ ঘণ্টায় নতুন কিছু নেই।";fl.appendChild(e2)}
+  fresh.forEach(function(i){
+    var a=document.createElement("a");a.className="fs";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
+    a.appendChild(img(i.image,""));a.appendChild(tickBtn(i));
+    var d=document.createElement("div");
+    var h=document.createElement("h3");h.textContent=i.title;d.appendChild(h);
+    var m=document.createElement("div");m.className="meta";
+    var s=document.createElement("span");s.className="ago";s.textContent=ago(i.published);
+    m.appendChild(s);m.appendChild(document.createTextNode(" · "+i.source+" · "+i.category+(i.trending?" · 🔥":"")+(isMW(i)?" · ⭐":"")));
+    d.appendChild(m);a.appendChild(d);fl.appendChild(a)});
+  renderOk()}
+$("refresh").onclick=function(){load();loadKw()};
+$("kwbtn").onclick=function(){$("kwtext").value=readKw().join(", ");$("kwmsg").textContent="";var c=ghCfg();
+  $("kwrepo").value=c.repo||guessRepo();$("kwtoken").value=c.token||"";$("kwgh").open=!c.token;$("kwpanel").hidden=false;$("kwtext").focus()};
+$("kwclose").onclick=function(){$("kwpanel").hidden=true};
+$("kwpanel").onclick=function(e){if(e.target===this)this.hidden=true};
+$("kwsave").onclick=async function(){var seen={},L=[];
+  $("kwtext").value.split(/[,\n،]+/).forEach(function(x){x=x.trim();var k=nk(x);if(k&&!seen[k]){seen[k]=1;L.push(x)}});
+  var repo=$("kwrepo").value.trim(),token=$("kwtoken").value.trim();
+  try{var c=ghCfg();c.repo=repo;c.token=token;localStorage.setItem("bn_ghcfg",JSON.stringify(c))}catch(e){}
+  KW=L;try{localStorage.setItem("bn_workkw",JSON.stringify(L))}catch(e){}
+  setHold(9e15);if(DATA)render();   // keep local list until it is safely on GitHub
+  if(!(repo&&token)){$("kwmsg").textContent="Saved in this browser only. Open \"GitHub sync\", add repository and token, then Save again to keep it after clearing history.";return}
+  $("kwmsg").textContent="Saving to GitHub…";
+  try{await ghPutKw(L,repo,token);setHold(Date.now()+10*60000);$("kwpanel").hidden=true}
+  catch(e){$("kwmsg").textContent="Saved in this browser only. "+(e.message||e)}};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")$("kwpanel").hidden=true});
+$("okbtn").onclick=function(){$("okpanel").hidden=false};
+$("lostbtn").onclick=function(){$("lostpanel").hidden=false};
+$("lostclose").onclick=function(){$("lostpanel").hidden=true};
+$("lostpanel").onclick=function(e){if(e.target===this)this.hidden=true};
+$("okclose").onclick=function(){$("okpanel").hidden=true};
+$("okpanel").onclick=function(e){if(e.target===this)this.hidden=true};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("okpanel").hidden=true;$("lostpanel").hidden=true;$("addpanel").hidden=true;if(ddOpen){ddOpen=false;if(DATA)render()}}});
+var ddOpen=false;
+function srcCounts(){var c={};DATA.items.forEach(function(i){c[i.source]=(c[i.source]||0)+1});return c}
+function pendSites(){try{return JSON.parse(localStorage.getItem("bn_pendsites")||"[]")||[]}catch(e){return[]}}
+function dropdown(){
+  var w=document.createElement("span");w.className="dd";
+  w.appendChild(chip((src==="All"?"সব সাইট":src)+" ▾","",true,function(e){e.stopPropagation();ddOpen=!ddOpen;render()}));
+  if(!ddOpen)return w;
+  var m=document.createElement("div");m.className="ddm";var c=srcCounts();
+  function item(label,count,on,fn,cls){var x=document.createElement("button");x.className="mi"+(on?" on":"")+(cls?" "+cls:"");
+    var s=document.createElement("span");s.textContent=label;x.appendChild(s);
+    if(count!=null){var n=document.createElement("b");n.textContent=count;x.appendChild(n)}
+    x.onclick=function(e){e.stopPropagation();fn()};m.appendChild(x)}
+  item("সব উৎস",DATA.items.length,src==="All",function(){src="All";ddOpen=false;render()});
+  Object.keys(DATA.per_site).forEach(function(s){item(s,c[s]||0,src===s,function(){src=s;ddOpen=false;render()})});
+  pendSites().filter(function(h){return !(h in DATA.per_site)}).forEach(function(h){item(h+" (waiting for update)",null,false,function(){},"pend")});
+  item("＋ নতুন ওয়েবসাইট",null,false,function(){ddOpen=false;render();openAdd()},"add");
+  w.appendChild(m);return w}
+function ghCfg(){try{return JSON.parse(localStorage.getItem("bn_ghcfg")||"{}")||{}}catch(e){return{}}}
+function guessRepo(){var h=location.hostname;if(/\.github\.io$/.test(h)){var p=location.pathname.split("/")[1];return h.split(".")[0]+"/"+(p||h)}return""}
+function msg(t,ok){var m=$("addmsg");m.textContent=t;m.className=ok===false?"bad":(ok?"good":"")}
+function openAdd(){msg("");$("addjson").hidden=true;$("addcopy").hidden=true;var c=ghCfg();
+  $("ghrepo").value=c.repo||guessRepo();$("ghtoken").value=c.token||"";$("ghbox").open=!c.token;$("addpanel").hidden=false;$("addurl").focus()}
+function normSite(u){u=u.trim();if(!u)return null;if(!/^https?:\/\//i.test(u))u="https://"+u;
+  try{var p=new URL(u);if(p.hostname.indexOf(".")<0)return null;return p.href.replace(/\/$/,"")}catch(e){return null}}
+function b64e(s){return btoa(unescape(encodeURIComponent(s)))}
+function b64d(s){return decodeURIComponent(escape(atob(s.replace(/\n/g,""))))}
+function hostOf(u){return new URL(u).hostname.replace(/^www\./,"")}
+function exists(list,u){return list.some(function(x){return hostOf(typeof x==="string"?x:x.url)===hostOf(u)})}
+async function gh(repo,path,token,method,body){
+  var o={method:method||"GET",headers:{"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json"}};
+  if(body){o.body=JSON.stringify(body);o.headers["Content-Type"]="application/json"}
+  var r=await fetch("https://api.github.com/repos/"+repo+path,o);
+  if(r.status===204)return{};
+  var j=await r.json().catch(function(){return{}});
+  if(!r.ok){var hint=r.status===401?"Token is invalid or expired.":(r.status===403||r.status===404)?"Repository not found, or the token lacks permission (needs Contents and Actions: read & write).":(r.status===409||r.status===422)?"The file changed, please try again.":"";
+    throw new Error("GitHub error "+r.status+". "+hint)}
+  return j}
+async function ghAdd(url,repo,token){
+  var info=await gh(repo,"",token);
+  var f=await gh(repo,"/contents/sites.json?ref="+encodeURIComponent(info.default_branch),token);
+  var list=JSON.parse(b64d(f.content));
+  if(exists(list,url))return msg("This website is already in the list.",false);
+  list.push(url);
+  await gh(repo,"/contents/sites.json",token,"PUT",{message:"Add site "+hostOf(url),content:b64e(JSON.stringify(list,null,2)+"\n"),sha:f.sha,branch:info.default_branch});
+  var ran=true;try{await gh(repo,"/actions/workflows/hourly.yml/dispatches",token,"POST",{ref:info.default_branch})}catch(e){ran=false}
+  var P=pendSites();P.push(hostOf(url));try{localStorage.setItem("bn_pendsites",JSON.stringify(P))}catch(e){}
+  msg("✓ "+hostOf(url)+" added to sites.json."+(ran?" Update started. Its stories should appear in 1–3 minutes, then press Refresh.":" Now run the hourly-news workflow from the Actions tab to fetch its stories."),true);
+  $("addurl").value="";if(DATA)render()}
+async function manualAdd(url){
+  var r=await fetch("sites.json?t="+Date.now());if(!r.ok)throw new Error("Could not load sites.json from this site.");
+  var list=await r.json();
+  if(exists(list,url))return msg("This website is already in the list.",false);
+  list.push(url);
+  $("addjson").value=JSON.stringify(list,null,2)+"\n";$("addjson").hidden=false;$("addcopy").hidden=false;
+  msg("No GitHub token is set. Copy the text below, open sites.json in your repository, replace its content and commit. Then run the hourly-news workflow.")}
+async function addGo(){
+  var url=normSite($("addurl").value);
+  if(!url)return msg("Enter a valid website address, for example https://example.com",false);
+  var repo=$("ghrepo").value.trim(),token=$("ghtoken").value.trim();
+  try{localStorage.setItem("bn_ghcfg",JSON.stringify({repo:repo,token:token}))}catch(e){}
+  $("addjson").hidden=true;$("addcopy").hidden=true;msg("Working…");
+  try{if(repo&&token)await ghAdd(url,repo,token);else await manualAdd(url)}catch(e){msg(e.message||String(e),false)}}
+$("addgo").onclick=addGo;
+$("addurl").onkeydown=function(e){if(e.key==="Enter")addGo()};
+$("addclose").onclick=function(){$("addpanel").hidden=true};
+$("addpanel").onclick=function(e){if(e.target===this)this.hidden=true};
+$("addcopy").onclick=function(){var t=$("addjson");t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand("copy")}};
+document.addEventListener("click",function(){if(ddOpen){ddOpen=false;if(DATA)render()}});
+DONE=readDone();reindex();
+function safeRender(){if(DATA&&!pressing)render()}
+document.addEventListener("pointerdown",function(e){if(e.target.closest&&e.target.closest(".tick"))pressing=true},true);
+["pointerup","pointercancel","click"].forEach(function(ev){document.addEventListener(ev,function(){setTimeout(function(){pressing=false},0)},true)});
+window.addEventListener("storage",function(e){if(e.key==="bn_okwork")safeRender()});
+renderOk();
+load();loadKw();setInterval(function(){load();loadKw()},10*60*1000);
+setInterval(safeRender,60*1000);
+</script></body></html>

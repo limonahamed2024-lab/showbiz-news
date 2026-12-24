@@ -1,0 +1,322 @@
+"""বাংলা সাইটগুলোর বিনোদন/শোবিজ পাতা থেকে খবরের শিরোনাম, ছবি ও লিংক এনে news.json লেখে।"""
+import json, re, time, datetime as dt
+from urllib.parse import urljoin, urlparse, unquote
+from zoneinfo import ZoneInfo
+import requests
+import xml.etree.ElementTree as ET
+from bs4 import BeautifulSoup
+
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+      "Accept-Language": "bn-BD,bn;q=0.9,en;q=0.8"}
+BD = ZoneInfo("Asia/Dhaka")
+MAX_ARTICLES = 40
+KEEP_HOURS = 48
+ENT_URL = re.compile(r"entertainment|showbiz|binodon|glitz|বিনোদন|শোবিজ", re.I)
+ENT_WORD = re.compile(r"বিনোদন|শোবিজ|তারাঝিলমিল|ঢালিউড|ঢালিউড|বলিউড|হলিউড|টলিউড|টেলিভিশন|নাটক|চলচ্চিত্র|সিনেমা|সংগীত|সঙ্গীত|ওটিটি|entertainment|showbiz|glitz", re.I)
+
+def words(w):
+    # শব্দের শুরু মিলতে হবে, শেষে বিভক্তি থাকতে পারে
+    return r"(?<![\u0980-\u09FF])(?:" + w + ")"
+
+CATEGORIES = [(n, words(p)) for n, p in [
+    ("ওটিটি", "ওটিটি|ওয়েব সিরিজ|ওয়েব ফিল্ম|নেটফ্লিক্স|হইচই|চরকি"),
+    ("বলিউড", "বলিউড|শাহরুখ|সালমান খান|আমির খান|দীপিকা|আলিয়া"),
+    ("হলিউড", "হলিউড|অস্কার|মার্ভেল"),
+    ("টেলিভিশন", "নাটক|টেলিভিশন|টিভি|ধারাবাহিক"),
+    ("গান", "গান|গায়ক|গায়িকা|কনসার্ট|অ্যালবাম|সংগীত|সঙ্গীত|ব্যান্ড"),
+    ("ঢালিউড", "ঢালিউড|ঢাকাই|সিনেমা|চলচ্চিত্র|ছবি মুক্তি|শাকিব"),
+]]
+MOST_WORK = [(n, words(p)) for n, p in [
+    ("মৃত্যু", "মৃত্যু|মারা গে|প্রয়াত|প্রয়াণ|না ফেরার দেশে|ইন্তেকাল|মরদেহ|জানাজা"),
+    ("বিচ্ছেদ", "বিচ্ছেদ|ডিভোর্স|তালাক|ভাঙন|আলাদা থাক"),
+    ("বিয়ে", "বিয়ে|বিবাহ|বাগদান|আংটিবদল|গায়ে হলুদ"),
+    ("অসুস্থতা", "অসুস্থ|হাসপাতাল|ক্যানসার|ক্যান্সার|অস্ত্রোপচার|আইসিইউ|হার্ট অ্যাটাক"),
+    ("দুর্ঘটনা", "দুর্ঘটনা|আহত|অগ্নিকাণ্ড"),
+    ("আলোচিত", "গ্রেপ্তার|গ্রেফতার|মামলা|বিতর্ক|তোলপাড়|হঠাৎ|অভিযোগ"),
+]]
+
+def most_work(text):
+    return [name for name, pat in MOST_WORK if re.search(pat, text, re.I)]
+
+def get(url):
+    try:
+        r = requests.get(url, headers=UA, timeout=20)
+        r.raise_for_status()
+        return r
+    except Exception as e:
+        print("   fail:", url, str(e)[:80])
+        return None
+
+def parse_dt(s):
+    try:
+        d = dt.datetime.fromisoformat(s.strip().replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=BD)
+    except Exception:
+        return None
+
+# ---------- বিনোদন পাতা খোঁজা ও পড়া ----------
+def soup_of(url):
+    r = get(url)
+    return (r, BeautifulSoup(r.content, "html.parser")) if r else (None, None)
+
+def host_of(u):
+    return urlparse(u).netloc.lower().replace("www.", "")
+
+def section_pages(site):
+    if urlparse(site).path.strip("/"):
+        return [site]                       # সরাসরি বিভাগের লিংক দেওয়া হয়েছে
+    r, soup = soup_of(site)
+    if not soup:
+        return []
+    found = []
+    for a in soup.find_all("a", href=True):
+        u = urljoin(site, a["href"]).split("#")[0].split("?")[0]
+        label = a.get_text(strip=True)
+        path = unquote(urlparse(u).path).strip("/")
+        if host_of(u).endswith(host_of(site)) and path.count("/") <= 1 and not re.search(r"\d{4,}", path) \
+           and (label in ("বিনোদন", "শোবিজ", "তারাঝিলমিল", "গ্লিটজ") or ENT_URL.search(path)) and u not in found:
+            found.append(u)
+    return found[:3]
+
+def listing_links(pages):
+    links = []
+    for page in pages:
+        r, soup = soup_of(page)
+        if not soup:
+            continue
+        ent, other = [], []
+        for a in soup.find_all("a", href=True):
+            u = urljoin(page, a["href"]).split("#")[0].split("?")[0]
+            path = unquote(urlparse(u).path).rstrip("/")
+            last = path.split("/")[-1]
+            # খবরের লিংকে সাধারণত আইডি নম্বর বা লম্বা শিরোনাম থাকে
+            if host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
+                continue
+            (ent if ENT_URL.search(path) else other).append(u)
+        for u in ent + other:
+            if u not in links and u not in pages:
+                links.append(u)
+    return links[:MAX_ARTICLES]
+
+def article_info(url):
+    r, soup = soup_of(url)
+    if not soup:
+        return None
+    def meta(*names):
+        for n in names:
+            t = soup.find("meta", attrs={"property": n}) or soup.find("meta", attrs={"name": n}) or soup.find("meta", attrs={"itemprop": n})
+            if t and t.get("content"):
+                return t["content"]
+    html = r.content.decode("utf-8", "replace")
+    raw = meta("article:published_time", "og:article:published_time", "datePublished", "pubdate")
+    if not raw:
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
+        t = soup.find("time", attrs={"datetime": True})
+        raw = m.group(1) if m else (t["datetime"] if t else None)
+    section = meta("article:section", "og:article:section", "articleSection") or ""
+    if not section:
+        m = re.search(r'"articleSection"\s*:\s*\[?\s*"([^"]+)"', html)
+        section = m.group(1) if m else ""
+    # অন্য বিভাগের খবর (সাইডবারের লিংক) বাদ
+    if not ENT_URL.search(unquote(url)) and section and not ENT_WORD.search(section):
+        return None
+    return {"title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").strip(),
+            "url": url, "when": parse_dt(raw) if raw else None, "image": meta("og:image", "twitter:image"),
+            "section": section, "summary": (meta("og:description", "description") or "")[:300]}
+
+# ---------- Shared ----------
+STOP = set("এবং কিন্তু থেকে জন্য নিয়ে করে করা করলেন করেছেন হয়ে হলো হলেন হবে ছিল আছে তার তিনি এই সেই যে যা কী কেন কবে আর না নতুন এবার যখন সঙ্গে সাথে পর আগে বলে বললেন জানালেন অভিনেতা অভিনেত্রী তারকা".split())
+
+def norm(text):
+    return re.sub(r"[^a-z0-9\u0980-\u09FF]+", " ", (text or "").lower()).strip()
+
+def toks(text):
+    return {w for w in norm(text).split() if len(w) >= 2 and w not in STOP}
+
+def overlap(a, b):
+    """Two headlines are about the same story if they share 3+ key words (and half of the shorter one)."""
+    if not a or not b:
+        return False
+    s = len(a & b)
+    return s >= 3 and s / min(len(a), len(b)) >= 0.5
+
+def traffic_num(txt):
+    m = re.match(r"\s*(\d[\d,]*)\s*([KkMm]?)", txt or "")
+    if not m:
+        return 0
+    n = int(m.group(1).replace(",", ""))
+    return n * {"": 1, "k": 1000, "m": 1000000}[m.group(2).lower()]
+
+def trends_us():
+    """Google Trends (US): each trend has a term, approx. traffic and related news headlines."""
+    r = get("https://trends.google.com/trending/rss?geo=BD")
+    out = []
+    if not r:
+        return out
+    try:
+        root = ET.fromstring(r.content)
+    except Exception:
+        return out
+    for item in root.iter("item"):
+        term, traffic, news = "", 0, []
+        for ch in item:
+            tag = ch.tag.split("}")[-1]
+            if tag == "title":
+                term = (ch.text or "").strip()
+            elif tag == "approx_traffic":
+                traffic = traffic_num(ch.text)
+            elif tag == "news_item":
+                for n in ch:
+                    if n.tag.split("}")[-1] == "news_item_title" and n.text:
+                        news.append(toks(n.text))
+        if term:
+            out.append({"term": term, "traffic": traffic, "low": norm(term),
+                        "tokens": toks(term), "news": news})
+    return out
+
+def match_trend(text, tset, trends):
+    """Best Google trend for a story: phrase match, all key words present, or same headline as a trend's news."""
+    best = None
+    padded = f" {text} "
+    for t in trends:
+        hit = False
+        if len(t["low"]) > 3 and f" {t['low']} " in padded:
+            hit = True
+        elif len(t["tokens"]) >= 2 and t["tokens"] <= tset:
+            hit = True
+        elif len(t["tokens"]) == 1 and len(next(iter(t["tokens"]))) >= 5 and t["tokens"] <= tset:
+            hit = True
+        elif any(overlap(tset, n) for n in t["news"]):
+            hit = True
+        if hit and (best is None or t["traffic"] > best["traffic"]):
+            best = t
+    return best
+
+def fam(source):
+    return source
+
+def add_buzz(items):
+    """it['buzz'] = number of different sites covering the same story."""
+    sets = [toks(i["title"]) for i in items]
+    for a, it in enumerate(items):
+        srcs = {fam(it["source"])}
+        for b, o in enumerate(items):
+            if a != b and overlap(sets[a], sets[b]):
+                srcs.add(fam(o["source"]))
+        it["buzz"] = len(srcs)
+
+def dedupe(items):
+    """Same story on different sites -> keep only the one published FIRST, drop the later copies.
+    Stories match if their headlines share 3+ key words (see overlap), or they use the same
+    image and share 2+ key words. The kept story remembers the other sites in it['also']."""
+    def when(i):
+        return parse_dt(i.get("published", "")) or dt.datetime.max.replace(tzinfo=dt.timezone.utc)
+    kept, dropped = [], 0
+    for it in sorted(items, key=when):          # oldest first = first uploader wins
+        t = toks(it["title"])
+        twin = None
+        for k in kept:
+            if fam(k["source"]) == fam(it["source"]):
+                continue                        # only compare across different websites
+            kt = toks(k["title"])
+            same_img = it.get("image") and it.get("image") == k.get("image") and len(t & kt) >= 2
+            if overlap(t, kt) or same_img:
+                twin = k
+                break
+        if twin is None:
+            it.setdefault("also", [])
+            kept.append(it)
+        else:
+            dropped += 1
+            also = set(twin.get("also", [])) | set(it.get("also", [])) | {fam(it["source"])}
+            twin["also"] = sorted(also - {fam(twin["source"])})
+    print("duplicates removed:", dropped)
+    return kept
+
+def norm_url(u):
+    q = urlparse(u or "")
+    return (q.netloc.lower().replace("www.", "") + q.path.rstrip("/")).lower()
+
+def classify(text):
+    for name, pat in CATEGORIES:
+        if re.search(pat, text):
+            return name
+    return "অন্যান্য"
+
+def main():
+    sites = json.load(open("sites.json"))
+    trends = trends_us()
+    print("trending terms:", len(trends))
+    today = dt.datetime.now(BD).date()
+    now = dt.datetime.now(dt.timezone.utc)
+    items, status, seen_urls = [], {}, set()
+    for site in sites:
+        if isinstance(site, dict):
+            site = site["url"]
+        host = host_of(site)
+        links = listing_links(section_pages(site))
+        kept = 0
+        for u in links:
+            e = article_info(u)
+            time.sleep(0.3)
+            if not e or not e["when"] or not e["title"]:
+                continue
+            when = e["when"]
+            if now - when > dt.timedelta(hours=KEEP_HOURS) or when > now + dt.timedelta(hours=1):
+                continue
+            if norm_url(u) in seen_urls:
+                continue
+            seen_urls.add(norm_url(u))
+            items.append({"title": e["title"], "url": u, "source": host,
+                          "category": classify(f"{e['title']} {e['section']}"),
+                          "image": e["image"], "published": when.isoformat(),
+                          "trending": False, "trend_term": None, "_s": e["summary"]})
+            kept += 1
+        status[host] = status.get(host, 0) + kept
+        print(f"{host}: links={len(links)} kept={kept}")
+    # Keep stories saved by earlier runs (feeds only show the newest posts), drop anything older than 48h.
+    try:
+        old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
+    except Exception:
+        old_items = []
+    for o in old_items:
+        w = parse_dt(o.get("published", ""))
+        if not w or not o.get("url") or norm_url(o["url"]) in seen_urls:
+            continue
+        if now - w > dt.timedelta(hours=KEEP_HOURS):
+            continue
+        seen_urls.add(norm_url(o["url"]))
+        items.append(o)
+    items = dedupe(items)   # same story on 2 sites: only the earliest-published copy stays
+    # Trending = matches a Google Trends (US) topic, OR the same story is covered by 2+ of our sites.
+    for it in items:
+        was = (it.get("trending"), it.get("trend_term"))
+        text = norm(f"{it['title']} {it.get('_s', '')}")
+        t = match_trend(text, toks(text), trends)
+        it["trending"], it["trend_term"], it["trend_score"] = False, None, 0
+        if t:
+            it["trending"], it["trend_term"], it["trend_score"] = True, t["term"], t["traffic"]
+        elif was[0] and was[1] and not str(was[1]).endswith("টি সাইটে"):
+            old_term = re.sub(r"(\s*·\s*\d+টি সাইটে)+$", "", str(was[1]))
+            it["trending"], it["trend_term"] = True, old_term   # was trending in an earlier run, keep it
+    for it in items:
+        n = 1 + len(it.get("also", []))      # this site + the other sites that had the same story
+        if n >= 2:
+            it["trend_score"] = it.get("trend_score", 0) + n * 1000
+            label = f"{n}টি সাইটে"
+            it["trend_term"] = f"{it['trend_term']} · {label}" if it["trending"] else label
+            it["trending"] = True
+    for it in items:
+        if "mw" not in it:            # computed once, then remembered in news.json
+            it["mw"] = most_work(f"{it['title']} {it.get('_s', '')}")
+        it.pop("_s", None)
+    # Newest first, oldest last (trending stories are no longer pushed to the top).
+    items.sort(key=lambda i: parse_dt(i["published"]) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
+    print("trending stories:", sum(1 for i in items if i["trending"]))
+    out = {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+           "date_bd": str(today), "per_site": status, "items": items}
+    json.dump(out, open("news.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("saved", len(items), "stories")
+
+if __name__ == "__main__":
+    main()
