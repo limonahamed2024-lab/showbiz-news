@@ -1,1 +1,2975 @@
-{"generated_at":"2026-12-24T15:07:00+00:00","date_bd":"2026-12-24","per_site":{},"debug":{},"items":[]}
+{
+ "generated_at": "2026-12-24T16:27:47.261398+00:00",
+ "date_bd": "2026-12-24",
+ "per_site": {
+  "prothomalo.com": 37,
+  "bd-pratidin.com": 19,
+  "somoynews.com.bd": 3,
+  "jamuna.tv": 4,
+  "atnnewstv.com": 22,
+  "ittefaq.com.bd": 16,
+  "kalerkantho.com": 15,
+  "dailynayadiganta.com": 23,
+  "amarsangbad.com": 11,
+  "protidinersangbad.com": 1,
+  "jugantor.com": 20,
+  "dailysangram.com": 25
+ },
+ "debug": {
+  "prothomalo.com": {
+   "links": 0,
+   "known": 0,
+   "found": {
+    "sitemap": 37
+   },
+   "kept": 37,
+   "errors": {
+    "404": 5
+   },
+   "rejected": {},
+   "samples": {},
+   "pages": [
+    "https://www.prothomalo.com/entertainment"
+   ],
+   "no_curl": true,
+   "timed_out": false
+  },
+  "bd-pratidin.com": {
+   "links": 0,
+   "known": 0,
+   "found": {
+    "google": 24
+   },
+   "kept": 22,
+   "errors": {
+    "403": 11
+   },
+   "rejected": {
+    "শিরোনাম নেই": 1,
+    "৪৮ ঘণ্টার চেয়ে পুরনো": 1
+   },
+   "samples": {
+    "শিরোনাম নেই": [
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE45Y2R0cXZRaExMTUlIZzUzcTZMZEdkT25JV0hRWnF5anVFM3l0SWVULTEyLVJMZ2ZLUFM5Ukk2SEh1a2o4cVpzVDByZFl1Qk5zNVBDX0o4aG1ETlR3bUczbE1HMzQ3QTVUZXVBbUFjcU02ZTA?oc=5"
+    ],
+    "৪৮ ঘণ্টার চেয়ে পুরনো": [
+     "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5QXE2bVRWME9XZ0NDdlJIUnlNZ2VNdTlodmVvZGEzd0xpbjF3b0FGeVI3TldqRkdlaUFlb1pJbkRHTHdMQmZhdmt2R29WWHlERlRV?oc=5  [তারিখ: 2018-02-26T13:35:33+00:00]"
+    ]
+   },
+   "pages": [],
+   "no_curl": true,
+   "timed_out": false
+  },
+  "somoynews.com.bd": {
+   "links": 25,
+   "known": 0,
+   "found": {
+    "page": 13
+   },
+   "kept": 7,
+   "errors": {},
+   "rejected": {
+    "তারিখ পড়া যায়নি": 1,
+    "৪৮ ঘণ্টার চেয়ে পুরনো": 5,
+    "বিনোদন প্রমাণ হয়নি": 12
+   },
+   "samples": {
+    "তারিখ পড়া যায়নি": [
+     "https://somoynews.com.bd/entertainment/entertainment-others  [তারিখ: None]"
+    ],
+    "৪৮ ঘণ্টার চেয়ে পুরনো": [
+     "https://somoynews.com.bd/news/entertainment/481149b8afc0  [তারিখ: 2026-12-22T09:51:35+00:00]",
+     "https://somoynews.com.bd/news/entertainment/053786953647  [তারিখ: 2026-12-20T11:12:40+00:00]",
+     "https://somoynews.com.bd/news/entertainment/58d0b048180a  [তারিখ: 2026-12-18T13:02:19+00:00]"
+    ],
+    "বিনোদন প্রমাণ হয়নি": [
+     "https://somoynews.com.bd/finance-and-trade",
+     "https://somoynews.com.bd/science-and-technology",
+     "https://somoynews.com.bd/frank-talk"
+    ]
+   },
+   "pages": [
+    "https://somoynews.com.bd/entertainment"
+   ],
+   "no_curl": false,
+   "timed_out": false
+  },
+  "jamuna.tv": {
+   "links": 14,
+   "known": 0,
+   "found": {
+    "page": 10
+   },
+   "kept": 6,
+   "errors": {},
+   "rejected": {
+    "৪৮ ঘণ্টার চেয়ে পুরনো": 4,
+    "বিনোদন প্রমাণ হয়নি": 4
+   },
+   "samples": {
+    "৪৮ ঘণ্টার চেয়ে পুরনো": [
+     "https://www.jamuna.tv/entertainment/670185  [তারিখ: 2026-12-22T14:48:10+06:00]",
+     "https://www.jamuna.tv/entertainment/670149  [তারিখ: 2026-12-22T00:19:49+06:00]",
+     "https://www.jamuna.tv/entertainment/670147  [তারিখ: 2026-12-21T22:56:16+06:00]"
+    ],
+    "বিনোদন প্রমাণ হয়নি": [
+     "https://www.jamuna.tv/all-bangladesh",
+     "https://www.jamuna.tv/bn-converter",
+     "https://www.jamuna.tv/stage-performance"
+    ]
+   },
+   "pages": [
+    "https://www.jamuna.tv/entertainment"
+   ],
+   "no_curl": false,
+   "timed_out": false
+  },
+  "atnnewstv.com": {
+   "links": 3,
+   "known": 0,
+   "found": {
+    "google": 25
+   },
+   "kept": 25,
+   "errors": {
+    "404": 3
+   },
+   "rejected": {
+    "বিনোদন প্রমাণ হয়নি": 3
+   },
+   "samples": {
+    "বিনোদন প্রমাণ হয়নি": [
+     "https://www.atnnewstv.com/reporters-riary",
+     "https://www.atnnewstv.com/art-literature",
+     "https://www.atnnewstv.com/environment-climate"
+    ]
+   },
+   "pages": [
+    "https://www.atnnewstv.com/entertainment"
+   ],
+   "no_curl": true,
+   "timed_out": false
+  },
+  "ittefaq.com.bd": {
+   "links": 0,
+   "known": 0,
+   "found": {
+    "google": 25
+   },
+   "kept": 25,
+   "errors": {
+    "403": 11
+   },
+   "rejected": {},
+   "samples": {},
+   "pages": [],
+   "no_curl": true,
+   "timed_out": false
+  },
+  "kalerkantho.com": {
+   "links": 0,
+   "known": 0,
+   "found": {
+    "google": 19
+   },
+   "kept": 18,
+   "errors": {
+    "403": 12
+   },
+   "rejected": {
+    "৪৮ ঘণ্টার চেয়ে পুরনো": 1
+   },
+   "samples": {
+    "৪৮ ঘণ্টার চেয়ে পুরনো": [
+     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRjc3ZENUSVV0ZEJxNTFvdy04QjA3RVR0aUhmNWdIeFFnVHJEWmp4czNkVFVfWl80MHdwM3NienF4N2FTb2poVDlwVDV3bVJWb3AwV001b2lTY3M?oc=5  [তারিখ: 2013-10-27T13:23:30+00:00]"
+    ]
+   },
+   "pages": [],
+   "no_curl": true,
+   "timed_out": false
+  },
+  "dailynayadiganta.com": {
+   "links": 24,
+   "known": 0,
+   "found": {
+    "page": 20,
+    "google": 25
+   },
+   "kept": 25,
+   "errors": {},
+   "rejected": {
+    "তারিখ পড়া যায়নি": 20,
+    "বিনোদন প্রমাণ হয়নি": 4
+   },
+   "samples": {
+    "তারিখ পড়া যায়নি": [
+     "https://dailynayadiganta.com/post/entertainment/1081457  [তারিখ: None]",
+     "https://dailynayadiganta.com/post/entertainment/1081384  [তারিখ: None]",
+     "https://dailynayadiganta.com/post/entertainment/1081379  [তারিখ: None]"
+    ],
+    "বিনোদন প্রমাণ হয়নি": [
+     "https://dailynayadiganta.com/post/op-ed/1081514",
+     "https://dailynayadiganta.com/post/op-ed/1081510",
+     "https://dailynayadiganta.com/post/editorial/1081509"
+    ]
+   },
+   "pages": [
+    "https://dailynayadiganta.com/category/entertainment/7"
+   ],
+   "no_curl": false,
+   "timed_out": false
+  },
+  "amarsangbad.com": {
+   "links": 25,
+   "known": 0,
+   "found": {
+    "page": 21,
+    "google": 11
+   },
+   "kept": 11,
+   "errors": {},
+   "rejected": {
+    "তারিখ পড়া যায়নি": 21,
+    "বিনোদন প্রমাণ হয়নি": 4
+   },
+   "samples": {
+    "তারিখ পড়া যায়নি": [
+     "https://www.amarsangbad.com/entertainment/entrainment-others  [তারিখ: None]",
+     "https://www.amarsangbad.com/entertainment/news/368984  [তারিখ: 1798110165]",
+     "https://www.amarsangbad.com/entertainment/news/368960  [তারিখ: 1798102466]"
+    ],
+    "বিনোদন প্রমাণ হয়নি": [
+     "https://www.amarsangbad.com/politics/politics-others",
+     "https://www.amarsangbad.com/economy/capital-market",
+     "https://www.amarsangbad.com/economy/bank-insurance"
+    ]
+   },
+   "pages": [
+    "https://www.amarsangbad.com/entertainment"
+   ],
+   "no_curl": false,
+   "timed_out": false
+  },
+  "protidinersangbad.com": {
+   "links": 25,
+   "known": 0,
+   "found": {
+    "page": 14,
+    "google": 2
+   },
+   "kept": 1,
+   "errors": {
+    "403": 1
+   },
+   "rejected": {
+    "তারিখ পড়া যায়নি": 14,
+    "বিনোদন প্রমাণ হয়নি": 11,
+    "৪৮ ঘণ্টার চেয়ে পুরনো": 1
+   },
+   "samples": {
+    "তারিখ পড়া যায়নি": [
+     "https://www.protidinersangbad.com/entertainment/601459  [তারিখ: None]",
+     "https://www.protidinersangbad.com/entertainment/601333  [তারিখ: None]",
+     "https://www.protidinersangbad.com/entertainment/601057  [তারিখ: None]"
+    ],
+    "বিনোদন প্রমাণ হয়নি": [
+     "https://www.protidinersangbad.com/todays-newspaper",
+     "https://www.protidinersangbad.com/todays-newspaper/first-page",
+     "https://www.protidinersangbad.com/todays-newspaper/back-page"
+    ],
+    "৪৮ ঘণ্টার চেয়ে পুরনো": [
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSFFYcFI1Qm9xZm12bU1pWGZSdWw4R0dSN0pGYVRqTFMyRU5lV2VQa3RiSDV6RG9sZjBmWXRYa2Q3R1RfSnVRMjRteTNORk9uTmQtZjNwVW54dVRGenEycE5BTQ?oc=5  [তারিখ: 2020-09-15T06:33:26+00:00]"
+    ]
+   },
+   "pages": [
+    "https://www.protidinersangbad.com/entertainment"
+   ],
+   "no_curl": true,
+   "timed_out": false
+  },
+  "jugantor.com": {
+   "links": 0,
+   "known": 0,
+   "found": {
+    "sitemap": 24
+   },
+   "kept": 24,
+   "errors": {
+    "403": 6
+   },
+   "rejected": {},
+   "samples": {},
+   "pages": [],
+   "no_curl": true,
+   "timed_out": false
+  },
+  "dailysangram.com": {
+   "links": 22,
+   "known": 0,
+   "found": {
+    "page": 20,
+    "google": 25
+   },
+   "kept": 25,
+   "errors": {
+    "404": 5
+   },
+   "rejected": {
+    "৪৮ ঘণ্টার চেয়ে পুরনো": 20,
+    "বিনোদন প্রমাণ হয়নি": 2
+   },
+   "samples": {
+    "৪৮ ঘণ্টার চেয়ে পুরনো": [
+     "https://dailysangram.com/literature-culture/films/zDU3gFXIOGd7/  [তারিখ: 2026-11-24T05:02:57.574123+00:00]",
+     "https://dailysangram.com/literature-culture/films/inGzi8rvpzqg/  [তারিখ: 2026-10-13T07:19:47.722159+00:00]",
+     "https://dailysangram.com/literature-culture/films/Vk41aqmKAg4m/  [তারিখ: 2026-09-14T05:38:04.291830+00:00]"
+    ],
+    "বিনোদন প্রমাণ হয়নি": [
+     "https://dailysangram.com/literature-culture/",
+     "https://dailysangram.com/science-technology/"
+    ]
+   },
+   "pages": [
+    "https://dailysangram.com/literature-culture/films/"
+   ],
+   "no_curl": true,
+   "timed_out": false
+  }
+ },
+ "items": [
+  {
+   "title": "কেউ তৃতীয়বার বিয়ে সারলেন, কেউ দুই সন্তানের পর বিয়ে করলেন",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/q3u29onrj1",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fw47hlw4j%2F806a0a18-fb0d-407c-9fb3-f89e687582d7.jpg?rect=0%2C113%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T16:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মৎস্য উৎপাদন ও রপ্তানি বাড়াতে কর্মকর্তাদের দায়িত্বশীল হওয়ার আহ্বান প্রতিমন্ত্রীর :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34727",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35351.webp",
+   "published": "2026-12-24T15:59:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিটিভিকে হতে হবে জনগণের মুখপাত্র: প্রধানমন্ত্রী",
+   "url": "https://www.ittefaq.com.bd/828089/%E0%A6%AC%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%AC%E0%A7%87-%E0%A6%9C%E0%A6%A8%E0%A6%97%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T15:40:25+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ক্রিম-সিরাম ব্যবহারের আগে যে বিষয় জানা জরুরি :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34725",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35349.webp",
+   "published": "2026-12-24T15:38:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আজও কাটে না মোহাম্মদ রফির কণ্ঠের মায়া",
+   "url": "https://www.prothomalo.com/entertainment/song/340u9dr4nm",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-01%2Fugoru03i%2FWhatsApp-Image-2026-08-01-at-12.14.16-PM.jpeg?rect=0%2C17%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T15:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ফেনীতে প্রথম দফায় ১৩ ইউনিয়নে চেয়ারম্যান পদে ৬৭ প্রার্থীর মনোনয়নপত্র জমা",
+   "url": "https://dailysangram.com/bangladesh/country-news/rmsFA1jYNrRdNDHv/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/union_.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T15:01:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পরকীয়ার অভিযোগ, দুই বছরেই ঘর ভাঙছে নায়িকার",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/k0a2lo6bxk",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fznq0s9s1%2Fdivyaagarwalofficial17949103084032321409839541409424785302.jpg?rect=0%2C0%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T14:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘তোমরা তাঁকে পাওনি, এটা তোমাদের জন্য চরম দুর্ভাগ্যজনক’",
+   "url": "https://www.prothomalo.com/entertainment/song/3t4ffk8drd",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fdgzqz8sn%2FWhatsApp-Image-2026-12-24-at-8.23.42-PM.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T14:33:51.339000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "তারেক রহমানের ঐতিহাসিক প্রত্যাবর্তন জনগনের দীর্ঘ ১৭ বছরের অপেক্ষার অবসানের মাহেন্দ্রক্ষণ",
+   "url": "https://dailysangram.com/bangladesh/politics/X9YTlk3DxZyt1Y9i/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/bb0bca.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T14:28:08+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "১৫ ব্যাংকে নজরদারি বাড়াল বাংলাদেশ ব্যাংক :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34721",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35345.webp",
+   "published": "2026-12-24T14:26:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাকিবের রাজত্বে পরীক্ষার মুখোমুখি নিশো",
+   "url": "https://www.jugantor.com/entertainment/1203726",
+   "source": "jugantor.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-24T20:14:10+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মাভাবিপ্রবিতে চালু হলো নতুন তিনটি অফিস",
+   "url": "https://dailysangram.com/bangladesh/education-campus/yhTE5hOVzaYwywuQ/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/d03938.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T14:06:08+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "১৫ লাখ মানুষের স্বপ্নের বগা সেতু নির্মাণে ড. মাসুদের দীর্ঘদিনের প্রচেষ্টা সফল",
+   "url": "https://dailysangram.com/bangladesh/country-news/0X3ALVtIa1JumnLh/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/f388d3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T13:54:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সেমিফাইনাল বা ফাইনালে উঠলে বাংলাদেশে আসবে ভারত : তামিম",
+   "url": "https://dailynayadiganta.com/post/cricket/1081498",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798120141_ea91b7dc6444fe393fef.webp",
+   "published": "2026-12-24T13:49:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৫২তম বিসিএসের বিজ্ঞপ্তির সময় নিয়ে জানা গেল গুরুত্বপূর্ণ তথ্য",
+   "url": "https://dailynayadiganta.com/post/national/1081494",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798119338_c66b580b1b397eb0f981.webp",
+   "published": "2026-12-24T13:35:00+00:00",
+   "trending": true,
+   "trend_term": "বিসিএস পরীক্ষা",
+   "also": [],
+   "trend_score": 1000,
+   "mw": []
+  },
+  {
+   "title": "শেখ হাসিনার দেশে ফেরার ঘোষণার প্রতিবাদে বেনাপোলে শ্রমিকদের হুক মিছিল",
+   "url": "https://dailynayadiganta.com/post/country/1081493",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798119290_ce99c2df8c4140469a28.webp",
+   "published": "2026-12-24T13:34:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সানি লিওনকে হুমকি, বলিউডে আতঙ্ক",
+   "url": "https://somoynews.com.bd/news/entertainment/47fc09703f86",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/236332333-1798118910.jpg",
+   "published": "2026-12-24T13:30:00+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "ittefaq.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "সচিবালয়ে প্রবেশ পাস দিতে পারবেন না যুগ্মসচিব-অতিরিক্ত সচিবরা",
+   "url": "https://dailynayadiganta.com/post/national/1081491",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798118609_c689d827e4d4ac4ba5d7.webp",
+   "published": "2026-12-24T13:23:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শিক্ষার্থীদের আলোকিত মানুষ হতে হবে: অধ্যাপক এবিএম ফজলুল করীম",
+   "url": "https://dailysangram.com/bangladesh/country-news/C8WvudvWrXBxBDMS/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/3b1140.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T13:03:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বড়দিনে খ্রিষ্টানদের শুভেচ্ছা জানালেন প্রধানমন্ত্রী :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34716",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35339.webp",
+   "published": "2026-12-24T12:54:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সাতক্ষীরা সীমান্তে বিএসএফের হঠাৎ ব্যাপক মহড়া, সতর্ক অবস্থানে বিজিবি-জামায়াত-বিএনপি",
+   "url": "https://dailysangram.com/bangladesh/country-news/aRQ8xl0Hll7BjEjS/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/collag_IFzR5t5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T12:39:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "‘কিং’-এ আরিয়ানের অভিষেক, আসছে ‘কিং ২’?",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784566",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T12:37:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রথমবার ভুটানে বাণিজ্যিকভাবে ডিম রপ্তানি, বুড়িমারীতে পৌঁছেছে ৩ লাখ ১৫ হাজার :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34713",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35335.webp",
+   "published": "2026-12-24T12:28:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "গোমস্তাপুরে ৮ ইউপি নির্বাচনে চেয়ারম্যান পদে ৫৩ জনসহ ৪৫৮ প্রার্থীর মনোনয়নপত্র জমা",
+   "url": "https://dailysangram.com/bangladesh/country-news/99diFMYxaI2HtSnl/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/union_.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T12:19:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "গাজীপুরে ঝুট ব্যবসার দ্বন্দ্বে শ্রমিকদল নেতা নিহত: গ্রেপ্তার ৮",
+   "url": "https://dailysangram.com/bangladesh/country-news/IXutsLjJT7oaPy6W/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/63b2bc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T12:16:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "ক্রিকেটার মনসুর পতৌদির সঙ্গে প্রেমের কথা এত দিন কেন গোপন রেখেছিলেন জানালেন সিমি",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/4d5l3g9wti",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fwh8kj65j%2F71682993147094216026678241555742975334418455n.jpg?rect=0%2C0%2C1678%2C881&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T12:16:05.686000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ফ্যাসিবাদীদের অপচেষ্টা রুখতে হিলিতে জামায়াতের প্রতিবাদ সমাবেশ জনসমুদ্রে পরিণত",
+   "url": "https://dailysangram.com/bangladesh/politics/HUcqS4cr3yGaQJAV/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/collag_iUuIb1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T12:06:48+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘বাংলাদেশ ৫৫ পেরিয়ে’: জুরি সভাপতি অমিতাভ রেজা, কনটেন্ট জমার সময় বাড়ল",
+   "url": "https://www.prothomalo.com/entertainment/eh51bbmem4",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-02-06%2Fil7aexf7%2Fa53713b2a685d3d4d04dc954de59607eedcca7472ab266db.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T11:58:16.728000+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "ittefaq.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "চীনের সঙ্গে জে-টেন-সিই যুদ্ধবিমান ক্রয় চুক্তি স্বাক্ষর :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34709",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35331.webp",
+   "published": "2026-12-24T11:55:20+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কনসার্টে পাকিস্তানি অভিনেত্রীকে চুমু, ফের বিতর্কে উদিত নারায়ণ",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784545",
+   "source": "kalerkantho.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-24T11:47:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "জন্মদিনে আহানকে ‘পৃথিবীর সেরা মানুষ’ বললেন অনীত",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784536",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T11:30:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালে শোবিজ অঙ্গনের তারকাদের আলোচিত সাত ঘটনা",
+   "url": "https://www.ittefaq.com.bd/828033/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A7%8B%E0%A6%AC%E0%A6%BF%E0%A6%9C-%E0%A6%85%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%B8%E0%A6%BE%E0%A6%A4-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T11:16:01+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ভোর সাড়ে পাঁচটায় প্রদর্শনী, ৫৪ বছরের রেকর্ড ভাঙল শাহরুখের ‘কিং’",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/inxhul3jbe",
+   "source": "prothomalo.com",
+   "category": "বলিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-15%2Frwuyplt0%2F86310189615271756228920875424807727391349108n.jpg?rect=0%2C0%2C1308%2C687&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T11:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "খুলনায় বিনামূল্যে পাঠ্যপুস্তক বিতরণ উৎসব",
+   "url": "https://dailysangram.com/bangladesh/country-news/KUshcVw7YhwrKWdb/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/collag_Y8IRKXY.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T11:02:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কুমারখালীতে এক্সপ্লোরার্স ক্লাবের রচনা প্রতিযোগিতার পুরস্কার বিতরণ",
+   "url": "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/b850d6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T10:54:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Tag: মধুমিতা সিনেমা হল:: Most Popular Bangla Newspaper সত্যের সঙ্গে প্রতিদিন",
+   "url": "https://dailynayadiganta.com/tag/%E0%A6%AE%E0%A6%A7%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A6%BE%20%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%AE%E0%A6%BE%20%E0%A6%B9%E0%A6%B2",
+   "source": "dailynayadiganta.com",
+   "category": "ঢালিউড",
+   "image": "http://localhost:3000/default.png",
+   "published": "2026-12-24T10:50:34+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘পাঠান’কে ছাড়িয়ে যাওয়ার পথে শাহরুখের ‘কিং’, গল্পে অ্যাকশন-আবেগ-প্রতিশোধের ঝড়",
+   "url": "https://www.jugantor.com/entertainment/1203664",
+   "source": "jugantor.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-24T16:43:08+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আড়াই হাজার টাকা দিয়ে শুরু, ৭০-এ এসে নেন ১০ কোটি",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/5o4epziuq1",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fgcyv00tz%2Fimages-14.jpg?rect=0%2C0%2C739%2C388&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T10:31:49.073000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বলিউডের বেশির ভাগ মানুষই বোকা",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784510",
+   "source": "kalerkantho.com",
+   "category": "বলিউড",
+   "image": "https://asset.kalerkantho.com/public/news_images/2026/12/24/1798107590-580fe429ab9eb2a0cd9518b874e5f829.jpg",
+   "published": "2026-12-24T10:19:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ইসরাইল অংশ নেওয়ায় প্রতিযোগিতা বয়কটের ডাক স্পেনসহ তিন দেশের",
+   "url": "https://www.jugantor.com/entertainment/1203648",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T16:12:48+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বাগাতিপাড়ায় ২৮ হাজার ২১৫ জন শিক্ষার্থী পেল নতুন বই",
+   "url": "https://dailysangram.com/bangladesh/country-news/Lv95lWxjfpgP1v9D/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/2f365d.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T10:07:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "গাকৃবি হাই স্কুলে আগাম বই বিতরণ উৎসবের উদ্বোধন করলেন ভিসি",
+   "url": "https://dailysangram.com/bangladesh/country-news/5wwsduvyFnYrVYoz/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/cfb690.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T10:05:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পাকিস্তানে আত্মঘাতী বোমা হামলায় নিহত বেড়ে ১৮",
+   "url": "https://dailynayadiganta.com/post/south-asia/1081441",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798106563_8a5a8d0e9e954a549d80.webp",
+   "published": "2026-12-24T10:02:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রাষ্ট্রপতির সাথে নাসার রোভার চ্যালেঞ্জে নির্বাচিত বাংলাদেশী শিক্ষার্থী দলের সৌজন্য সাক্ষাৎ",
+   "url": "https://dailynayadiganta.com/post/campus/1081439",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798106033_99f2b9a930aff68ec9d1.webp",
+   "published": "2026-12-24T09:53:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাহরুখের ‘কিং’ ঘিরে কলকাতায় ভক্তদের উন্মাদনা",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/24/1342990",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-24T09:51:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "চুয়াডাঙ্গায় ভিটামিন ‘এ’ ক্যাম্পেইন, লক্ষ্যমাত্রা ১ লাখ ১৮ হাজার শিশু",
+   "url": "https://dailynayadiganta.com/post/country/1081436",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798105830_c7c3b50e2a09e7357315.webp",
+   "published": "2026-12-24T09:50:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নলডাঙ্গায় ৫ বগি লাইনচ্যুত : ১২ ট্রেনের যাত্রা বাতিল, তদন্ত কমিটি গঠন",
+   "url": "https://dailynayadiganta.com/post/country/1081437",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798105843_5b4b354d96c392cc3d0d.webp",
+   "published": "2026-12-24T09:50:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "যুক্তরাষ্ট্রের আশ্বাসে আস্থা নেই, আগ্রাসন হলে দ্রুত-কঠোর জবাব দেবে ইরান",
+   "url": "https://dailynayadiganta.com/post/middle-east/1081435",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798105690_c851e8256e761fcf4356.webp",
+   "published": "2026-12-24T09:48:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "হাওরপাড়ের কৃষকের মেয়ে এখন মেডিক্যাল শিক্ষার্থী",
+   "url": "https://dailynayadiganta.com/post/country/1081433",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798105314_53f4c06dd3478af9b945.webp",
+   "published": "2026-12-24T09:41:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রণবীরকে নিয়েই আসছে ‘ধুম ৪’",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784492",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T09:37:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কুড়িগ্রামে \"দৈনিক ইত্তেফাকের\" প্রতিষ্ঠাবার্ষিকী পালিত",
+   "url": "https://dailysangram.com/bangladesh/country-news/6c3lpWbgtXXeHT8K/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/58dbc4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T09:35:35+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বড়দিন উপলক্ষে বৈরুতে বিক্ষোভ স্থগিত করল হিজবুল্লাহ",
+   "url": "https://dailynayadiganta.com/post/middle-east/1081430",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798104845_3e50f53c660f9d7ef592.webp",
+   "published": "2026-12-24T09:34:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অনিল কাপুরের জন্মদিনে নজর কাড়লেন হৃতিক",
+   "url": "https://somoynews.com.bd/news/entertainment/bc9198967ce9",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/365233-1798103474.jpg",
+   "published": "2026-12-24T09:12:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "লজ্জায় ঈদে খুলনায় ফেরেননি ‘অবুঝ দুটি মন’–এর নায়ক আমিন খান",
+   "url": "https://www.prothomalo.com/entertainment/dhallywood/1w6omtjvg0",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2F5zea8lks%2FWhatsApp-Image-2026-12-24-at-1.55.49-PM.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T09:05:20.864000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ইমামুল কবীর শান্ত স্মৃতি ফুটবল টুর্নামেন্টে চ্যাম্পিয়ন আর্মড পুলিশ ব্যাটালিয়ন কলেজ",
+   "url": "https://www.ittefaq.com.bd/828009/%E0%A6%87%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A7%81%E0%A6%B2-%E0%A6%95%E0%A6%AC%E0%A7%80%E0%A6%B0-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2-%E0%A6%9F%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%87",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T08:56:54+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শেষ হচ্ছে ‘এমিলি ইন প্যারিস’, ফিরতে পারে এমিলি কুপারের গল্প",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/24/1342970",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T08:55:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পর্যটকশূন্য সাগরকন্যা, লকডাউনে ব্যবসায়িক ধস",
+   "url": "https://dailysangram.com/bangladesh/country-news/emqbtDhPcjds4vAy/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/kuakat.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T08:52:57+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পোশাক পছন্দ হয়নি বলে শুটিং ছাড়লেন শাকিব! ঈদে মুক্তি নিয়ে শঙ্কা",
+   "url": "https://www.jugantor.com/entertainment/1203627",
+   "source": "jugantor.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-24T14:48:16+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘ধুম ৪’-এ নতুন ‘চোর’ রণবীর কাপুর! :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34699",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35320.webp",
+   "published": "2026-12-24T08:36:32+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "সাতলা-কোটালীপাড়া সড়ক কেটে খাল তৈরি, জনদুর্ভোগের খতিয়ান",
+   "url": "https://dailysangram.com/bangladesh/country-news/aUaMGe0RW4ImaJu3/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/kotali.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T08:33:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ইনস্টাগ্রাম লাইভে রেকর্ড গড়লেন বিগ বসের স্কাউটওপি",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784472",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T08:31:34+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সানি লিওনের কাছে ১০ কোটি রুপি চাঁদা দাবির অভিযোগ",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784460",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T08:06:21+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "jugantor.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "বিপাকে পড়ে মেটার বিরুদ্ধে মামলা ঠুকলেন মাধুরী",
+   "url": "https://www.jugantor.com/entertainment/1203612",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T14:01:54+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "মুক্তির প্রথম দিনেই আলোচনায় ‘কিং’, শাহরুখ-সুহানার অভিনয়ে মুগ্ধ দর্শক :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34693",
+   "source": "atnnewstv.com",
+   "category": "বলিউড",
+   "image": "https://www.atnnewstv.com/assets/img/full/35315.webp",
+   "published": "2026-12-24T07:57:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘অশ্লীল কনটেন্ট’ নিয়ে হামলার দায় স্বীকার, এবার গুলিবিদ্ধ অভিযুক্ত",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/k9uhu3mdj3",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2F48vcq6bn%2F20220216106L.jpg?rect=0%2C0%2C1072%2C563&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T07:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অনন্ত তো দেশ ছাড়বেন না, তাকে আরও ঋণ দেওয়া হোক: কাজী মারুফ",
+   "url": "https://www.jugantor.com/entertainment/1203608",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T13:41:50+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "টয়লেটে ট্রফির ছবি, এমসি স্ট্যানকে খোঁচা শেহনাজের ভাই শেহবাজের",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784446",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T07:33:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২৮ কেজি ওজন বাড়িয়ে ২০ সপ্তাহে ২৫ কেজি কমিয়েছিলেন আমির",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/f5dwlii5zi",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Ficq8mf4o%2FAamir-Khan-Coach-to-Wrestler.png?rect=0%2C0%2C738%2C387&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T07:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘গতকাল রাতে বেশকিছু পলাতক আওয়ামী লীগ নেতার সঙ্গে গ্রুপকলে কথা বলেছেন শেখ হাসিনা’",
+   "url": "https://www.ittefaq.com.bd/827993/%E2%80%98%E0%A6%97%E0%A6%A4%E0%A6%95%E0%A6%BE%E0%A6%B2-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%AA%E0%A6%B2%E0%A6%BE%E0%A6%A4%E0%A6%95-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T06:59:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাপলা চত্বরে যুবলীগের মিছিল, ১০টি ককটেল বিস্ফোরণ",
+   "url": "https://dailynayadiganta.com/post/crime/1081404",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798095310_fcf01e90f8aa037af553.webp",
+   "published": "2026-12-24T06:55:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "গানে দেশপ্রেম, প্রেম আর বেদনার ভাষা বদলে দিয়েছিলেন যিনি",
+   "url": "https://www.prothomalo.com/entertainment/song/jz3u5p84y1",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-12-24%2F6m94tu8a%2F599784127_2848954651966914_6272101811461053295_n.png?rect=0%2C0%2C2048%2C1075&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T06:46:16.547000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "তিন বছর পর বড়পর্দায় শাহরুখ, ‘কিং’-এর প্রথম শো ঘিরে ভক্তদের উন্মাদনা",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/24/1342924",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-24T06:42:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মেধার সঙ্গে সম্পর্ক নিয়ে মুখ খুললেন সময়",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/24/1784420",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T06:42:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "চীনের সঙ্গে ২০টি জে-১০সিই যুদ্ধবিমান কেনার চুক্তি বাংলাদেশের :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34690",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35312.webp",
+   "published": "2026-12-24T06:33:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সমালোচনা পেরিয়ে বিশ্বমঞ্চে, ‘সংসার’–এ ফিরেই মাহির বাজিমাত",
+   "url": "https://www.prothomalo.com/entertainment/tv/x46d0uz6qz",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-25%2Fflgb79ap%2FWhatsApp-Image-2026-11-25-at-12.36.48-PM.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T05:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ইন্ডিগো এয়ারলাইন্সের ফ্লাইটে দেশে ফিরছেন শাকিব",
+   "url": "https://www.amarsangbad.com/entertainment/news/368984",
+   "source": "amarsangbad.com",
+   "category": "ঢালিউড",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-2-20261224110550.jpg",
+   "published": "2026-12-24T05:02:45+00:00",
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "dailynayadiganta.com",
+    "ittefaq.com.bd"
+   ],
+   "trend_score": 3000,
+   "mw": []
+  },
+  {
+   "title": "সাত দশকের চলচ্চিত্রযাত্রার অবসান, ইস্টউডের প্রয়াণে হলিউডে শোক",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/24/1342900",
+   "source": "bd-pratidin.com",
+   "category": "হলিউড",
+   "image": null,
+   "published": "2026-12-24T05:01:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "বছরের দীর্ঘতম রাতে কেন তরমুজ ও ডালিম খান ইরানিরা",
+   "url": "https://www.prothomalo.com/entertainment/7bbyzfqfxa",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2F0a3a0r32%2FYalda-Night-in-Dhaka-Poetry-Pomegranates-and-Light-1.png?rect=0%2C0%2C1672%2C878&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T04:48:30.140000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রোগীদের দোয়া আর মানুষের সম্মানই বড় প্রাপ্তি",
+   "url": "https://www.jugantor.com/entertainment/1203565",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T10:43:42+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৩ বছর পরে বড়পর্দায় ‘কিং’, ভোরের আলো ফোটার আগেই শুরু উদযাপন",
+   "url": "https://dailynayadiganta.com/post/entertainment/1081384",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798087044_00e64b382334ff20afd9.webp",
+   "published": "2026-12-24T04:37:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "দ্বিতীয়বার মা হওয়ার পর, প্রথমবার মঞ্চে নাচলেন বুবলী",
+   "url": "https://www.jugantor.com/entertainment/1203556",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T10:18:52+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আইনি সুরক্ষা চেয়ে দিল্লি হাইকোর্টের দ্বারস্থ হলেন মাধুরী দীক্ষিত",
+   "url": "https://www.ittefaq.com.bd/827975/%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%BF-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%9A%E0%A7%87%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A5-%E0%A6%B9%E0%A6%B2%E0%A7%87%E0%A6%A8",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T04:08:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘গত ১৫ বছরে শাহরুখের সেরা সিনেমা কিং, কিন্তু সুহানা...’",
+   "url": "https://www.jugantor.com/entertainment/1203524",
+   "source": "jugantor.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-24T09:53:18+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "দিল্লি হাইকোর্টে মাধুরী",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/24/1342877",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T03:37:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘মায়াপাখি’ থেকে ‘দূরের মানুষ’ ১৩ কোটি ভিউ নিয়ে আলোচনায় অপূর্ব",
+   "url": "https://www.prothomalo.com/entertainment/tv/24mtpm9ajo",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-21%2Flaerzcw7%2F38a9cb86-c8cc-4e24-a218-ac6eac8bcfcd-1.jpg?rect=0%2C43%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T03:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালে স্টার সিনেপ্লেক্সে সবচেয়ে বেশি দেখা ১০ সিনেমা",
+   "url": "https://www.amarsangbad.com/entertainment/news/368960",
+   "source": "amarsangbad.com",
+   "category": "ঢালিউড",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-Design---2026-12-24T145419002-20261224085426.jpg",
+   "published": "2026-12-24T02:54:26+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "atnnewstv.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "রাজশাহীর সুলতানগঞ্জ নৌবন্দর অবশেষে চালু হতে যাচ্ছে",
+   "url": "https://dailysangram.com/bangladesh/national/tq78NOuiyGs5w2HT/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/RAJ_LW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T02:08:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রিহ্যাব সদস্য ছাড়া হাউজিং ব্যবসা করতে দেয়া যাবে না",
+   "url": "https://dailysangram.com/bangladesh/national/BCvOl2bny9lpwY0g/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/PICGH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T02:01:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মহারাজার প্রেমে অনন্যা, বিয়ের অনুষ্ঠানে ফাঁস সম্পর্ক",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/gkuzq5rwxt",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2023-11%2F358133ea-fa7f-4545-8ac0-3b93be9f4e57%2F366924417_261052386703402_225482788963273298_n.jpg?rect=0%2C0%2C1440%2C756&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T02:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আওয়ামী লীগের সহিংস তাণ্ডবে",
+   "url": "https://dailysangram.com/bangladesh/national/gU0AVZfLXYsv9j6n/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/al_fv6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-24T01:24:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘অ্যাভেঞ্জার্স’, ‘ডুন ৩’–এর সঙ্গে নুহাশের সিনেমার টিজার, ঈদেই আসছে ‘মুভিং বাংলাদেশ’",
+   "url": "https://www.prothomalo.com/entertainment/dhallywood/5dmn1u6vvo",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fistgg49q%2F0f073026-f595-4681-80d4-4d2e759dd79a-1.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-24T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রথমবারের মতো সালমানের সঙ্গে নতুন সিনেমায় নয়নতারা",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/24/1342866",
+   "source": "bd-pratidin.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-24T00:11:08+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'শিল্পীর জন্য সঠিক কাজ বেছে নেওয়া খুবই গুরুত্বপূর্ণ'",
+   "url": "https://www.ittefaq.com.bd/827956/%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%80%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%AC%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%96%E0%A7%81%E0%A6%AC%E0%A6%87",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T00:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "জাপানে মুক্তি পাচ্ছে আমির খানের সেই সিনেমা",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/24/1342865",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-23T23:48:59+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "atnnewstv.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "ভাবির নির্যাতনের অভিযোগ অঞ্জলি অরোরার বিরুদ্ধে, তদন্তে ফরিদাবাদ পুলিশ",
+   "url": "https://www.amarsangbad.com/entertainment/news/368936",
+   "source": "amarsangbad.com",
+   "category": "অন্যান্য",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-Design-59-20261224041657.jpg",
+   "published": "2026-12-23T22:16:57+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "ইউরোপে সাইবার হামলা দ্বিগুণ: জরুরি প্রয়োজনে ঘরে নগদ অর্থ রাখার পরামর্শ ইসিবির",
+   "url": "https://www.ittefaq.com.bd/827950/%E0%A6%87%E0%A6%89%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A7%81%E0%A6%A3-%E0%A6%9C%E0%A6%B0%E0%A7%81%E0%A6%B0%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%9F%E0%A7%8B%E0%A6%9C%E0%A6%A8%E0%A7%87-%E0%A6%98%E0%A6%B0%E0%A7%87",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T19:03:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রথম সংস্করণ পৃষ্ঠা: 9 - ই-পেপার | দৈনিক ই-ইত্তেফাক |",
+   "url": "https://epaper.ittefaq.com.bd/edition/3186/1st-edition/page/9",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T18:35:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আনকাট সেন্সর পেল ‘যাযাবর’",
+   "url": "https://www.bd-pratidin.com/entertainment-news/2026/12/24/1342745",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সোহেল রানার ক্ষোভ",
+   "url": "https://www.bd-pratidin.com/entertainment-news/2026/12/24/1342744",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "টঙ্গীতে ২০২৭ সালের বিশ্ব ইজতেমা আয়োজনের ঘোষণা সাদপন্থিদের",
+   "url": "https://dailynayadiganta.com/post/religion-philosophy/1081327",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798046547_91f2cf89a18692b3d01d.webp",
+   "published": "2026-12-23T17:22:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মাদকাসক্ত ছেলের অত্যাচারে অতিষ্ঠ, পুলিশে দিলেন বাবা",
+   "url": "https://dailynayadiganta.com/post/country/1081273",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798045177_31c62127fe158029b896.webp",
+   "published": "2026-12-23T16:59:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শেখ হাসিনা সংবিধান অনুযায়ী প্রাণভিক্ষার সুযোগও পাবেন না : আইনমন্ত্রী",
+   "url": "https://dailynayadiganta.com/post/national/1081272",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798045025_2d1213f367783fe533a2.webp",
+   "published": "2026-12-23T16:57:00+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "ittefaq.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "২০২৭ সালের জানুয়ারি-জুন মেয়াদে জ্বালানি তেল ও ডিজেল আমদানি করবে সরকার",
+   "url": "https://dailynayadiganta.com/post/industry-business/1081248",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798043313_67ce2dd4610ac9da51c6.webp",
+   "published": "2026-12-23T16:28:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাহজালাল বিমানবন্দরে সন্ত্রাসবিরোধী নিরাপত্তা মহড়া অনুষ্ঠিত",
+   "url": "https://dailynayadiganta.com/post/national/1081247",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798043024_2625943925e11c1c803a.webp",
+   "published": "2026-12-23T16:23:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সায়েদাবাদ পানি শোধনাগার প্রকল্পের কাজ বাস্তবায়নে অনুমোদনের সুপারিশ",
+   "url": "https://dailynayadiganta.com/post/finance-n-commerce/1081246",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798042610_eb24e22e38b442d523d7.webp",
+   "published": "2026-12-23T16:16:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ভাইরাল শৈশবের ছবি, চার হাজার কোটি টাকার মালিক এই গায়িকা",
+   "url": "https://www.prothomalo.com/entertainment/song/wyy3ugtpcr",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Faqfavfhr%2Fshakira17979793114058066839231155189217867189.png?rect=0%2C0%2C560%2C294&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T16:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "উখিয়ায় পুলিশের বিরুদ্ধে ২ নারীকে ধর্ষণচেষ্টার অভিযোগে তদন্ত কমিটি গঠন",
+   "url": "https://dailynayadiganta.com/post/country/1081244",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798042681_05a6b7e228f4d5448470.webp",
+   "published": "2026-12-23T16:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "ডিজেল ও এলএনজি সরাসরি ক্রয়ে নীতিগত অনুমোদনের সুপারিশ",
+   "url": "https://dailynayadiganta.com/post/finance-n-commerce/1081243",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798042129_03a0fbe877b75feded0e.webp",
+   "published": "2026-12-23T16:08:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "টয়লেটে বিগ বসের ট্রফি ফেলে দিলেন বিজয়ী, মুছলেন সালমানের সঙ্গে ছবিও",
+   "url": "https://www.prothomalo.com/video/entertainment/s7y81pl8gh",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fak3kv4h0%2FSN.png?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T16:07:37.660000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বড়দিন উপলক্ষে দিনাজপুরে ৬৪৮ গির্জায় বিশেষ নিরাপত্তা",
+   "url": "https://dailynayadiganta.com/post/country/1081242",
+   "source": "dailynayadiganta.com",
+   "category": "অন্যান্য",
+   "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798041969_15bdfba33cc125fba8ce.webp",
+   "published": "2026-12-23T16:06:00+00:00",
+   "trending": true,
+   "trend_term": "সংবাদ",
+   "also": [],
+   "trend_score": 500,
+   "mw": []
+  },
+  {
+   "title": "মাহি, পরীমনি ও ফারিয়া: তিন নায়িকার গ্রেপ্তার ও কারাবাস",
+   "url": "https://www.prothomalo.com/video/entertainment/2qt90wtmnd",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fc18psgmk%2FWEB.jpg?rect=0%2C0%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T16:03:14.014000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "মাহি, পরীমনি ও ফারিয়া: তিন নায়িকার গ্রেপ্তার ও কারাবাস",
+   "url": "https://www.prothomalo.com/video/entertainment/8tofusdmts",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fc18psgmk%2FWEB.jpg?rect=0%2C0%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T16:02:25.076000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "দ্বিকক্ষ যুগে পা রাখছে সংসদ, আসছে ‘সিনেট’",
+   "url": "https://www.ittefaq.com.bd/827930/%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B7-%E0%A6%AF%E0%A7%81%E0%A6%97%E0%A7%87-%E0%A6%AA%E0%A6%BE-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%86%E0%A6%B8%E0%A6%9B%E0%A7%87-%E2%80%98%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%9F%E2%80%99",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T15:25:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাকিবের ‘রাজ্য’র গোপন ভিডিও ছড়িয়ে পড়ল, নতুন লুকে কী চমক?",
+   "url": "https://www.prothomalo.com/entertainment/dhallywood/or3dh5mb8f",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fi7gghe7o%2F1798026547-57cba9ea7e124b4da17e89c7cfcd84a3.jpg?rect=0%2C0%2C543%2C285&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T15:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ইয়াং ডিএসএ নন, ‘বিগ বস’-এর পারিশ্রমিকে সবাইকে ছাড়িয়ে স্কাউট ওপির",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/23/1783989",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T14:51:35+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘বাড়ি থেকে বের করে দিতাম’, নাসিরুদ্দিনের মন্তব্যে তোলপাড় বলিউড",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/ktfiig7v07",
+   "source": "prothomalo.com",
+   "category": "বলিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-10-24%2Fqu8g7od9%2FANI-20261024130142.jpg?rect=0%2C0%2C841%2C442&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T14:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘স্বামী বিদেশে, সেই ফাঁকে আমাকে বাড়িতে ডাকেন নায়িকা’",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/23/1784155",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T14:22:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘বিগ বস’-এর ট্রফি টয়লেটে, সালমানের সঙ্গে তোলা ছবিও মুছে ফেললেন স্ট্যান",
+   "url": "https://www.ittefaq.com.bd/827920/%E2%80%98%E0%A6%AC%E0%A6%BF%E0%A6%97-%E0%A6%AC%E0%A6%B8%E2%80%99-%E0%A6%8F%E0%A6%B0-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%BF-%E0%A6%9F%E0%A7%9F%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%A4%E0%A7%8B%E0%A6%B2%E0%A6%BE-%E0%A6%9B%E0%A6%AC%E0%A6%BF%E0%A6%93",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T14:22:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ঢাকা বিশ্ববিদ্যালয়ে হতে যাচ্ছে ‘সঞ্জীব উৎসব’",
+   "url": "https://somoynews.com.bd/news/entertainment/f8e0354eefc9",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/1-1798035470.jpg",
+   "published": "2026-12-23T14:19:05+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "jamuna.tv"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "ব্যথার ওষুধ খেয়েছি, কিছু ভুল বলে ফেললে ক্ষমা করবেন: রাশমিকা",
+   "url": "https://www.jugantor.com/entertainment/1203254",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T20:15:52+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শোবিজ",
+   "url": "https://www.bd-pratidin.com/entertainment?y=2024&page=78",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T14:06:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সিলেট সীমান্তে ৪৬ লাখ টাকা মূল্যের চোরাই পণ্য জব্দ করেছে বিজিবি",
+   "url": "https://dailysangram.com/bangladesh/country-news/aRDBjdDCSfh2Vmyo/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/bgb..2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-23T13:24:29+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শরীরের পরিবর্তন নিয়ে মুখ খুললেন বলিউড অভিনেত্রী তামান্না ভাটিয়া",
+   "url": "https://www.jugantor.com/entertainment/1203242",
+   "source": "jugantor.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-23T19:23:21+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আদিত্য ধরের কাছে ক্ষমা না চাইলে ব্যবস্থা, নাসিরুদ্দিন শাহকে চিঠি",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/23/1784144",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T13:19:43+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শুটিংয়ে ব্যস্ত পরীমনি, আদালতে না যাওয়ায় পেছাল মাদক মামলার শুনানি",
+   "url": "https://www.jugantor.com/entertainment/1203237",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T19:07:54+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "ittefaq.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "ক্লিন্ট ইস্টউড: পর্দায় যিনি দাঁড়ালে পৃথিবী চুপ হয়ে যেত, আজ তার নীরবতার পালা!",
+   "url": "https://www.jamuna.tv/entertainment/670260",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/23/Clint-Eastwood-life-6b2bd2d66395a.jpg",
+   "published": "2026-12-23T18:58:29+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ব্র্যান্ড অ্যাম্বাসেডর নুসরাত ফারিয়া",
+   "url": "https://www.jugantor.com/entertainment/1203232",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T18:53:34+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "atnnewstv.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "ক্যান্সারের চিকিৎসার মধ্যে নতুন করে হাসপাতালে ভর্তি হলেন জনপ্রিয় অভিনেত্রী দীপিকা",
+   "url": "https://www.jugantor.com/entertainment/1203230",
+   "source": "jugantor.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-23T18:52:04+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "অসুস্থতা"
+   ]
+  },
+  {
+   "title": "দেশের আলোচিত এই ৩ নায়িকা কে কত দিন কারাবাসে ছিলেন",
+   "url": "https://www.jugantor.com/entertainment/1203229",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T18:50:27+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাহরুখ খানের ‘কিং’ মুক্তি, মন্ত্রী বললেন, ‘আমার পর্যন্ত ফাইল আসেনি’",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/f3url5sqfv",
+   "source": "prothomalo.com",
+   "category": "বলিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-11-02%2Ffm40ay6v%2F654bbfe5_58ac_4993_86ee_9742ef327e23.jpg?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T12:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "চিত্রনায়িকা মাহি কত মাসের অন্তঃসত্ত্বা, পুলিশের প্রতিবেদনে নতুন তথ্য",
+   "url": "https://www.jugantor.com/entertainment/1203221",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T18:39:31+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কাল বিশ্বজুড়ে মুক্তি পাবে ‘কিং’, বাংলাদেশি দর্শকরা দেখতে পারবেন?",
+   "url": "https://www.jugantor.com/entertainment/1203210",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T18:22:12+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নতুন বই বিতরণের প্রস্তুতি পরিদর্শনে শিক্ষামন্ত্রী :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34672",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35295.webp",
+   "published": "2026-12-23T12:02:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এই দুনিয়া আসলে ভালো মানুষদের জন্য না: অনন্ত জলিল",
+   "url": "https://www.ittefaq.com.bd/827891/%E0%A6%8F%E0%A6%87-%E0%A6%A6%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%86%E0%A6%B8%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B-%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A6%B7%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BE-%E0%A6%85%E0%A6%A8%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%9C%E0%A6%B2%E0%A6%BF%E0%A6%B2",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T11:58:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বন্দুকের নল থেকে প্রেমের গল্প, ইস্টউডের অবিস্মরণীয় ১৫ সিনেমা",
+   "url": "https://www.prothomalo.com/entertainment/hollywood/xd1il9c17v",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fbxqc5oq3%2Fba25dbc5-08cb-434b-8df4-b7667a410eff.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T11:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সাইবার হামলার পর ধীরে ধীরে সচল হচ্ছে ব্যাংকগুলোর ডিজিটাল সেবা :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34669",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35292.webp",
+   "published": "2026-12-23T11:19:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শেখ হাসিনার দেশে ফেরার ঘোষণা ‘রাজনৈতিক ধাপ্পাবাজি’: তথ্যমন্ত্রী :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34668",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35291.webp",
+   "published": "2026-12-23T11:09:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নাসিরুদ্দিনের ‘লাথি মেরে বের করে দেব’ মন্তব্যকে ‘অস্কারজয়ী নাটক’ বললেন ভাঙ্গা",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/23/1342585",
+   "source": "bd-pratidin.com",
+   "category": "হলিউড",
+   "image": null,
+   "published": "2026-12-23T10:20:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "চৌদ্দগ্রামে আসামি ধরতে গিয়ে পুলিশের ওপর হামলা, আহত ৪ :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34666",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35289.webp",
+   "published": "2026-12-23T10:03:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "দুর্ঘটনা"
+   ]
+  },
+  {
+   "title": "মহেশপুরে গৃহবধূর রহস্যজনক মৃত্যুর শোক সইতে না পেরে প্রাণ গেল দাদার",
+   "url": "https://dailysangram.com/bangladesh/accidents/1cbqgnr1FDa7ijN8/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/0dd689.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-23T10:01:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "বিয়ের প্রস্তাবে হ্যাঁ বললেন জুহি, সুখবর জানালেন রণবীর",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/3dgdgvuxmk",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fb5ofvxm1%2Fbeerbiceps17979498774057819751985687602501113371.png?rect=0%2C0%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T10:00:02.049000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কুমিল্লায় পুলিশের বিশেষ অভিযানে ২৪ ঘণ্টায় নিষিদ্ধ সংগঠনের ১৯ সদস্যসহ আটক ১৫৭ জন :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34664",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35287.webp",
+   "published": "2026-12-23T09:50:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "লন্ডনের রাস্তায় শীত বিলাসে নজর কেড়েছেন পূর্ণিমা",
+   "url": "https://www.ittefaq.com.bd/827859/%E0%A6%B2%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A7%80%E0%A6%A4-%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%9C%E0%A6%B0-%E0%A6%95%E0%A7%87%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%BF%E0%A6%AE%E0%A6%BE",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T09:42:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মাহফিলের বাজার করে ফেরা হলো না, ট্রাকের চাকায় প্রাণ গেল শিক্ষকসহ দুজনের :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34661",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35284.webp",
+   "published": "2026-12-23T09:35:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মাতৃত্ব বিরতি কাটিয়ে মঞ্চে বুবলী, রাতে লিখলেন ‘আনন্দে থাকো’",
+   "url": "https://www.prothomalo.com/entertainment/dhallywood/3hna0t34y6",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fnle1lr69%2F96163075818675056211358434245299081774082969n.jpg?rect=0%2C0%2C1876%2C985&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T09:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিচ্ছেদের পর প্রাক্তন প্রসঙ্গে অনন্যার ভাবনা কী?",
+   "url": "https://www.jugantor.com/entertainment/1203168",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T14:48:54+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিচ্ছেদ"
+   ]
+  },
+  {
+   "title": "লন্ডনের রাস্তায় শীতের আমেজে পূর্ণিমা",
+   "url": "https://www.amarsangbad.com/entertainment/news/368903",
+   "source": "amarsangbad.com",
+   "category": "অন্যান্য",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-30-20261223143857.jpg",
+   "published": "2026-12-23T08:38:57+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ডিএসসিএসসি’র গ্র্যাজুয়েশন অনুষ্ঠানে ৩৪৮ সামরিক কর্মকর্তার মধ্যে সনদ বিতরণ প্রধানমন্ত্রীর :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34655",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35278.webp",
+   "published": "2026-12-23T08:37:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বাংলাদেশে একই দিনে মুক্তি পাচ্ছে না ‘কিং’",
+   "url": "https://www.amarsangbad.com/entertainment/news/368900",
+   "source": "amarsangbad.com",
+   "category": "অন্যান্য",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-28-20261223142207.jpg",
+   "published": "2026-12-23T08:22:07+00:00",
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "ittefaq.com.bd",
+    "somoynews.com.bd"
+   ],
+   "trend_score": 3000,
+   "mw": []
+  },
+  {
+   "title": "‘রাজ্য’ সিনেমার সেট থেকে শাকিব খানের নতুন লুক প্রকাশ্যে",
+   "url": "https://www.amarsangbad.com/entertainment/news/368898",
+   "source": "amarsangbad.com",
+   "category": "ঢালিউড",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-26-20261223141620.jpg",
+   "published": "2026-12-23T08:16:20+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "kalerkantho.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "বিগ বস ছাড়ার ইঙ্গিত দিলেন সালমান খান",
+   "url": "https://www.amarsangbad.com/entertainment/news/368897",
+   "source": "amarsangbad.com",
+   "category": "বলিউড",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-Design---2026-12-23T201605043-20261223141616.jpg",
+   "published": "2026-12-23T08:16:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "যে বন্দুকবাজকে দেখে হাততালি দিতেন দর্শক, যাঁর সঙ্গে বুড়ো হয়েছে কয়েক প্রজন্ম",
+   "url": "https://www.prothomalo.com/entertainment/hollywood/h7e5yxd6o1",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fl9cu774j%2FWhatsApp-Image-2026-12-23-at-2.15.00-PM.jpeg?rect=0%2C0%2C4724%2C2480&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T08:15:46.542000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রহস্য আর ভালোবাসার গল্প নিয়ে আসছে তৌসিফ-শ্রেয়সীর ‘প্রাণভোমরা’ :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34651",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35275.webp",
+   "published": "2026-12-23T08:11:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রাশিদুল হাসানের রোমান্টিক গান ‘আমি তোর প্রেমে আন্ধা’",
+   "url": "https://www.protidinersangbad.com/entertainment/601459",
+   "source": "protidinersangbad.com",
+   "category": "গান",
+   "image": "https://img.protidinersangbad.com/resize/600x315x1/assets/news_photos/2026/12/23/image-601459.jpg",
+   "published": "2026-12-23T08:06:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "লাইফগার্ড থেকে হলিউডে, যেভাবে কিংবদন্তি হয়ে উঠলেন ক্লিন্ট ইস্টউড",
+   "url": "https://www.jugantor.com/entertainment/1203151",
+   "source": "jugantor.com",
+   "category": "হলিউড",
+   "image": null,
+   "published": "2026-12-23T13:55:23+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মাহি থেকে পরীমনি–ফারিয়া, যেসব ঘটনায় যেতে হয়েছিল কারাগারে",
+   "url": "https://www.prothomalo.com/entertainment/dhallywood/ia4266rtqn",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fd8kxxe5v%2F60f40d9c-f556-44e7-aaad-69108bc2a56e.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T07:49:20.026000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "গম্ভীরের গোপন ভিডিও ধারণ, ভারতীয় দলের বাস থেকে সরানো হলো পরিচ্ছন্নতাকর্মীকে :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34650",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35273.webp",
+   "published": "2026-12-23T07:48:57+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৩৮ ক্যাটাগরিতে পণ্য নিয়ে শীর্ষস্থানে লিলি",
+   "url": "https://www.ittefaq.com.bd/827832/%E0%A7%A9%E0%A7%AE-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%B2%E0%A6%BF%E0%A6%B2%E0%A6%BF",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T07:34:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রেক্ষাগৃহ না পাওয়ায় ক্ষোভ, অভিনয় ছাড়তে চান স্বস্তিকা?",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/23/1342502",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T07:02:34+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পদ্মা সেতু দিয়ে মোংলা বন্দরের আমদানী-রফতানী পণ্যবাহী পরিবহন বন্ধ",
+   "url": "https://dailysangram.com/bangladesh/country-news/VCkYei6XaJsW/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/5683d6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-23T07:00:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পর্দার ‘নামহীন’ চরিত্র থেকে হলিউডের কিংবদন্তি",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/23/1783997",
+   "source": "kalerkantho.com",
+   "category": "হলিউড",
+   "image": null,
+   "published": "2026-12-23T06:55:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ক্লিন্ট ইস্টউডের অভিনয় দেখেই নায়ক হওয়ার স্বপ্ন দেখেছিলেন আর্নল্ড শোয়ার্জেনেগার",
+   "url": "https://www.jamuna.tv/entertainment/670234",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/23/xxxx-6b2b70441f204.jpg",
+   "published": "2026-12-23T12:55:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রেসিডেন্ট নির্বাচনের সময় খালি চেয়ারের সামনে ওবামাকে ইঙ্গিত করে ইস্টউডের বিদ্রূপ",
+   "url": "https://www.jamuna.tv/entertainment/670231",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/23/g-6b2b744579a5a.jpg",
+   "published": "2026-12-23T12:46:39+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মারা গেলেন সঙ্গীতশিল্পী ফ্র্যাঙ্কি ভ্যালি",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/23/1342497",
+   "source": "bd-pratidin.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-23T06:43:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "বক্স অফিসে ১৮০ কোটি ডলারের ইতিহাস, ৯৬ বছরে থামল ইস্টউডের পথচলা",
+   "url": "https://www.jamuna.tv/entertainment/670228",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/23/eastwood-2-6b2b66db445ff.jpg",
+   "published": "2026-12-23T12:14:51+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মাহিয়া মাহি ১৭ সপ্তাহের অন্তঃসত্ত্বা",
+   "url": "https://www.amarsangbad.com/entertainment/news/368872",
+   "source": "amarsangbad.com",
+   "category": "অন্যান্য",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-Design---2026-12-23T181023579-20261223121035.jpg",
+   "published": "2026-12-23T06:08:55+00:00",
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "ittefaq.com.bd",
+    "somoynews.com.bd"
+   ],
+   "trend_score": 3000,
+   "mw": []
+  },
+  {
+   "title": "বিয়ে করলেন রদ্রিগো ডি পল, মেসিসহ আর্জেন্টাইন তারকাদের মিলনমেলা",
+   "url": "https://www.ittefaq.com.bd/827809/%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%B0%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%97%E0%A7%8B-%E0%A6%A1%E0%A6%BF-%E0%A6%AA%E0%A6%B2-%E0%A6%AE%E0%A7%87%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%87%E0%A6%A8",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T05:52:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "হাইতিতে বাংলাদেশি জিএসএফ সদস্যদের চিকিৎসায় ডোমিনিকান প্রজাতন্ত্রের সাথে সমঝোতা স্মারক স্বাক্ষরিত",
+   "url": "https://www.atnnewstv.com/details/34642",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35265.webp",
+   "published": "2026-12-23T05:45:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "তামিল অভিনেতাদের সামনে ইংরেজি বলতে আপত্তি, অনিল কাপুরকে নিয়ে বিতর্ক",
+   "url": "https://www.ittefaq.com.bd/827806/%E0%A6%A4%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%B2-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%87%E0%A6%82%E0%A6%B0%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A6%AC%E0%A6%B2%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%85%E0%A6%A8%E0%A6%BF%E0%A6%B2",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T05:34:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "সাহিত্য সংস্কৃতি কেন্দ্রের নতুন সভাপতি আল্লামা ইকবাল, সেক্রেটারি আব্দুর রহমান",
+   "url": "https://dailysangram.com/literature-culture/n6YADjxyRSGn/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/chb_x6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-23T05:33:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাহরুখ–প্রভাস নন, ভারতের সবচেয়ে বেশি পারিশ্রমিক পাওয়া নায়ক কে",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/m7o3v6e0rr",
+   "source": "prothomalo.com",
+   "category": "বলিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Frh8d6l4n%2Ffc4962b8-41c8-4834-a605-fd2830ea44c8.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T05:31:47.112000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ছেলেকে নিয়ে থাইল্যান্ডে ছুটি কাটাচ্ছেন অপু বিশ্বাস",
+   "url": "https://www.amarsangbad.com/entertainment/news/368867",
+   "source": "amarsangbad.com",
+   "category": "অন্যান্য",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-Design---2026-12-23T172816099-20261223112950.jpg",
+   "published": "2026-12-23T05:28:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রোজার ঈদে মুক্তির অপেক্ষায় ফয়সাল রদ্দির মিউজিক্যাল সিনেমা ‘যাযাবর’ :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34640",
+   "source": "atnnewstv.com",
+   "category": "ঢালিউড",
+   "image": "https://www.atnnewstv.com/assets/img/full/35263.webp",
+   "published": "2026-12-23T05:22:19+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "jugantor.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "‘বিগ বস ২০’-এ কার পারিশ্রমিক কত",
+   "url": "https://www.jugantor.com/entertainment/1203093",
+   "source": "jugantor.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T11:18:38+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-pratidin.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "ছয় দশকের বর্ণাঢ্য ক্যারিয়ারের অবসান, না ফেরার দেশে ক্লিন্ট ইস্টউড :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34639",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35262.webp",
+   "published": "2026-12-23T05:14:43+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "পেরুতে ভয়াবহ ভূমিধসে নিহত অন্তত ২৩",
+   "url": "https://dailysangram.com/international/zLaPf19gqm8f/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/image-_G6FOg3e.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-23T05:04:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পঞ্চগড়ে শীতের দাপট অব্যাহত, তেঁতুলিয়ায় তাপমাত্রা ৯.৩ ডিগ্রি :: এটিএন নিউজ",
+   "url": "https://www.atnnewstv.com/details/34638",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/full/35261.webp",
+   "published": "2026-12-23T05:02:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আড়াইহাজারে সড়কের পাশে পার্কিং করা মিনিবাসে আগুন",
+   "url": "https://www.ittefaq.com.bd/827794/%E0%A6%86%E0%A7%9C%E0%A6%BE%E0%A6%87%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%B6%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+   "source": "ittefaq.com.bd",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T04:38:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ঋণ পরিশোধে ব্যর্থ, নিলামে উঠছে অনন্ত জলিল-বর্ষার সম্পত্তি",
+   "url": "https://www.amarsangbad.com/entertainment/news/368848",
+   "source": "amarsangbad.com",
+   "category": "অন্যান্য",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-Design---2026-12-23T161645215-20261223101710.jpg",
+   "published": "2026-12-23T04:17:10+00:00",
+   "trending": true,
+   "trend_term": "4টি সাইটে",
+   "also": [
+    "ittefaq.com.bd",
+    "jugantor.com",
+    "kalerkantho.com"
+   ],
+   "trend_score": 4000,
+   "mw": []
+  },
+  {
+   "title": "ব্যাংককের মন্দিরে থাই পোশাকে প্যারিস হিলটনের সন্তানদের ছবি ভাইরাল",
+   "url": "https://www.bd-pratidin.com/entertainment/2026/12/23/1342463",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T04:13:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিবিসির চোখে ২০২৬ সালের আলোচিত ১০ অ্যালবাম",
+   "url": "https://www.prothomalo.com/entertainment/song/hb25lxsqf3",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fh1az6fvt%2F81d62b3618791dbcafb1272e5e78eb30-10.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T04:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "হলিউডের ‘নামহীন বন্দুকবাজ’ থেকে অস্কারজয়ী নির্মাতা, বিদায় ক্লিন্ট ইস্টউড",
+   "url": "https://www.prothomalo.com/entertainment/hollywood/yk427otmwv",
+   "source": "prothomalo.com",
+   "category": "হলিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-06-05%2Fk68sdara%2Fdc0ecaf2-4d29-45ca-ac4a-cf8d10ac14e9.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T03:05:42.461000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "১০ কোটি বাজেটে আয় ২৩৫ কোটি! বছরের চমকে দেওয়া দক্ষিণি সিনেমা",
+   "url": "https://www.prothomalo.com/entertainment/bollywood/oerxyo3fli",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-04-08%2F36xin8d5%2F03vaazha-2-1.webp?rect=0%2C24%2C670%2C352&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T02:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নতুন ‘স্পাইডার-ম্যান’ নিয়ে হতাশ টম হল্যান্ড",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/22/1783593",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T01:49:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিয়ের পরও সবকিছু আগের মতোই চালিয়ে যেতে চাই: আইশা খান",
+   "url": "https://www.prothomalo.com/entertainment/entertainment-interview/t48v5bs0rd",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2024-11-17%2Fs861ou7a%2F46602075423133195824013887769307674670327873n.jpg?rect=0%2C98%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-23T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৯৬ বছর বয়সে মারা গেলেন হলিউডের কিংবদন্তি ক্লিন্ট ইস্টউড",
+   "url": "https://www.amarsangbad.com/entertainment/news/368810",
+   "source": "amarsangbad.com",
+   "category": "হলিউড",
+   "image": "https://www.amarsangbad.com/og-image?imgPath=https://cdn.amarsangbad.com/media/imgAll/2026July/Clint-Eastwood-20261223052538.jpg",
+   "published": "2026-12-22T23:25:38+00:00",
+   "trending": true,
+   "trend_term": "5টি সাইটে",
+   "also": [
+    "bd-pratidin.com",
+    "dailynayadiganta.com",
+    "ittefaq.com.bd",
+    "jamuna.tv"
+   ],
+   "trend_score": 5000,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "‘সিক্রেট ওয়ার্স’-এ গোস্ট রাইডার হয়ে আসছেন রায়ান",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/22/1783523",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-22T18:33:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সিনেমা ব্যবসায় কেন ধস",
+   "url": "https://www.bd-pratidin.com/entertainment-news/2026/12/23/1342279",
+   "source": "bd-pratidin.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-22T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নিশিতার ‘একটা গান’",
+   "url": "https://www.bd-pratidin.com/entertainment-news/2026/12/23/1342283",
+   "source": "bd-pratidin.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-22T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "তুমি আমার খুব প্রিয়",
+   "url": "https://www.bd-pratidin.com/entertainment-news/2026/12/23/1342282",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-22T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সালমান চিত্রাঙ্গদার প্রেমের বসন্ত",
+   "url": "https://www.bd-pratidin.com/entertainment-news/2026/12/23/1342280",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-22T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "গাইবেন রুনা-সাবিনা-কনকচাঁপা",
+   "url": "https://www.bd-pratidin.com/entertainment-news/2026/12/23/1342284",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-22T18:00:00+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "kalerkantho.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "১ মিনিট ৩১ সেকেন্ডের ভিডিও, নাইম–শাবনাজের সঙ্গে কাঁদলেন ভক্তরাও",
+   "url": "https://www.prothomalo.com/entertainment/dhallywood/xsz4z44e1o",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-21%2Fjame3a3z%2F7bf10db1-76fe-4dcf-9b24-1d4c94a1af58.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-22T17:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২৫ বছরে চট্টগ্রামকে বিশ্বমানের মহানগর হিসেবে গড়ে তোলার মহাপরিকল্পনা",
+   "url": "https://dailysangram.com/bangladesh/country-news/cVzhBVLA0HcOkSgY/",
+   "source": "dailysangram.com",
+   "category": "অন্যান্য",
+   "image": "https://static.dailysangram.com/images/CHITT__cFxAeNe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg",
+   "published": "2026-12-22T17:07:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালের সেরা ২০ টিভি সিরিজ কোনগুলো",
+   "url": "https://www.prothomalo.com/entertainment/tv/1e57vc9y1i",
+   "source": "prothomalo.com",
+   "category": "টেলিভিশন",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fwfm1cyga%2F98fadc05-2468-4585-b75b-062607bb4e8c.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-22T16:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘মনে হচ্ছিল, রাতভর গান শুনলেও মন ভরবে না!’",
+   "url": "https://www.prothomalo.com/entertainment/song/j624mkrij2",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2F4w9cwl50%2F8C0A4000_jpg.jpeg?rect=0%2C0%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+   "published": "2026-12-22T16:32:51.376000+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  }
+ ]
+}
