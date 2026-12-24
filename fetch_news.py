@@ -1,5 +1,5 @@
 """বাংলা সাইটগুলোর বিনোদন/শোবিজ পাতা থেকে খবরের শিরোনাম, ছবি ও লিংক এনে news.json লেখে।"""
-import json, re, time, datetime as dt
+import json, re, time, unicodedata, datetime as dt
 from urllib.parse import urljoin, urlparse, unquote
 from zoneinfo import ZoneInfo
 from email.utils import parsedate_to_datetime
@@ -95,6 +95,9 @@ def listing_links(pages):
             # bd-pratidin: শুধু /entertainment/বছর/মাস/দিন/আইডি ধরনের লিংক নাও
             if host_of(u) == "bd-pratidin.com" and not re.match(r"/entertainment/\d{4}/\d{2}/\d{2}/\d+$", path):
                 continue
+            # risingbd: শুধু বিনোদন বিভাগের খবর
+            if host_of(u) == "risingbd.com" and not re.match(r"/entertainment/news/\d+$", path):
+                continue
             if host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
                 continue
             (ent if ENT_URL.search(path) else other).append(u)
@@ -102,6 +105,18 @@ def listing_links(pages):
             if u not in links and u not in pages:
                 links.append(u)
     return links[:MAX_ARTICLES]
+
+MONTHS = "জানুয়ারি ফেব্রুয়ারি মার্চ এপ্রিল মে জুন জুলাই আগস্ট সেপ্টেম্বর অক্টোবর নভেম্বর ডিসেম্বর".split()
+
+def bangla_date(text):
+    """'প্রকাশিত: ১২:৪৩, ২৪ ডিসেম্বর ২০২৬' থেকে সময় বের করে।"""
+    nfc = lambda x: unicodedata.normalize("NFC", x)
+    m = re.search(nfc(r"প্রকাশিত:\s*(\d{1,2}):(\d{2}),\s*(\d{1,2})\s+(\S+)\s+(\d{4})"), nfc(text))
+    months = [nfc(x) for x in MONTHS]
+    if not m or m.group(4) not in months:
+        return None
+    h, mi, d, y = (int(m.group(i)) for i in (1, 2, 3, 5))
+    return dt.datetime(y, months.index(m.group(4)) + 1, d, h, mi, tzinfo=BD).isoformat()
 
 def article_info(url):
     r, soup = soup_of(url)
@@ -118,6 +133,8 @@ def article_info(url):
         m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
         t = soup.find("time", attrs={"datetime": True})
         raw = m.group(1) if m else (t["datetime"] if t else None)
+    if not raw:
+        raw = bangla_date(soup.get_text(" ", strip=True))
     if not raw:
         raw = meta("og:updated_time")
     if not raw:                              # শেষ উপায়: লিংকের ভেতরের তারিখ
