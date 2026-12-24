@@ -298,6 +298,47 @@ def page_entries(links):
         if e:
             yield e
 
+# ---------- থাম্বনেইল ----------
+def real_url(u):
+    """Google News লিংক থেকে মূল খবরের লিংক বের করে (না পারলে None)।"""
+    try:
+        aid = urlparse(u).path.split("/")[-1]
+        page = get("https://news.google.com/rss/articles/" + aid)
+        div = BeautifulSoup(page.text, "html.parser").find(attrs={"data-n-a-sg": True})
+        req = ["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
+               "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0], aid, int(div["data-n-a-ts"]), div["data-n-a-sg"]]
+        r = requests.post("https://news.google.com/_/DotsSplashUi/data/batchexecute", headers=UA, timeout=20,
+                          data={"f.req": json.dumps([[["Fbv4je", json.dumps(req)]]])})
+        return json.loads(json.loads(r.text.split("\n\n")[1])[0][2])[1]
+    except Exception as e:
+        print("   decode fail:", str(e)[:80])
+        return None
+
+def og_image(url):
+    r = get(url)
+    if not r:
+        return None
+    soup = BeautifulSoup(r.content, "html.parser")
+    t = soup.find("meta", attrs={"property": "og:image"}) or soup.find("meta", attrs={"name": "twitter:image"})
+    return urljoin(url, t["content"]) if t and t.get("content") else None
+
+def add_images(items):
+    fails = 0
+    for it in items:
+        if it.get("image"):
+            continue
+        if "news.google.com" in it["url"]:
+            if fails >= 5:          # Google বাধা দিলে আর চেষ্টা নয়
+                continue
+            u = real_url(it["url"])
+            if not u:
+                fails += 1
+                continue
+            fails, it["url"] = 0, u
+        it["image"] = og_image(it["url"])
+        time.sleep(0.3)
+    print("with image:", sum(1 for i in items if i.get("image")), "of", len(items))
+
 def main():
     sites = json.load(open("sites.json"))
     trends = trends_us()
@@ -339,7 +380,13 @@ def main():
         old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
     except Exception:
         old_items = []
+    by_title = {(i["source"], i["title"]): i for i in items}
     for o in old_items:
+        twin = by_title.get((o.get("source"), o.get("title")))
+        if twin:                        # আগে পাওয়া ছবি ও আসল লিংক আবার ব্যবহার
+            if o.get("image"):
+                twin["image"], twin["url"] = o["image"], o["url"]
+            continue
         w = parse_dt(o.get("published", ""))
         if not w or not o.get("url") or norm_url(o["url"]) in seen_urls:
             continue
@@ -347,6 +394,7 @@ def main():
             continue
         seen_urls.add(norm_url(o["url"]))
         items.append(o)
+    add_images(items)
     items = dedupe(items)   # same story on 2 sites: only the earliest-published copy stays
     # Trending = matches a Google Trends (US) topic, OR the same story is covered by 2+ of our sites.
     for it in items:
