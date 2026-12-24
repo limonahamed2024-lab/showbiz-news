@@ -96,7 +96,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
   <div class="top">
     <h1>Limon <span>Work Station</span></h1>
     <span class="dd"><button class="ibtn" id="statbtn" title="Update info" aria-label="Update info">ⓘ</button><div class="ddm" id="stat" hidden>Loading…</div></span>
-    <button class="btn lost" id="lostbtn" hidden>🕘 বাদ পড়া খবর <b id="lostn">0</b></button>
+    <button class="btn lost" id="lostbtn">🕘 বাদ পড়া খবর <b id="lostn">0</b></button>
     <button class="btn ok" id="okbtn">✓ পড়া শেষ <b id="okn">0</b></button>
     <button class="btn" id="refresh">⟳ রিফ্রেশ</button>
   </div>
@@ -105,7 +105,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 <div class="wrap">
   <nav class="side" id="mainbtns" aria-label="Main views"></nav>
   <main>
-    <h2><button class="btn kwbtn" id="kwbtn" hidden>🔑 কিওয়ার্ড <b id="kwn">0</b></button>আজকের খবর <span class="count" id="n24"></span></h2>
+    <h2><button class="btn kwbtn" id="kwbtn" hidden>🔑 কিওয়ার্ড <b id="kwn">0</b></button>গত ২৪ ঘণ্টা <span class="count" id="n24"></span></h2>
     <div class="grid" id="grid"></div>
   </main>
   <aside>
@@ -152,11 +152,11 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 </div></div>
 <script>
 var FRESH_HOURS=3;
-var LIMIT=200,DATA=null,src="All",mode="All",cat="All",mwCat="All";
+var DATA=null,src="All",mode="All",cat="All",mwCat="All";
 var MWCATS=["মৃত্যু","বিচ্ছেদ","বিয়ে","অসুস্থতা","দুর্ঘটনা","আলোচিত"];
 function $(i){return document.getElementById(i)}
 var DONE={},IDX={},STORE_OK=true,pressing=false;
-function nu(u){try{var p=new URL(u);return "u:"+p.hostname.replace(/^www\./,"").toLowerCase()+p.pathname.replace(/\/+$/,"").toLowerCase()+p.search.toLowerCase()}catch(e){return "u:"+String(u||"").toLowerCase()}}
+function nu(u){try{var p=new URL(u);return "u:"+p.hostname.replace(/^www\./,"").toLowerCase()+p.pathname.replace(/\/+$/,"").toLowerCase()}catch(e){return "u:"+String(u||"").toLowerCase()}}
 function nt(t){var s=String(t||"").toLowerCase().replace(/[^a-z0-9\u0980-\u09FF]+/g,"");return s.length>15?"t:"+s:""}
 function readDone(){try{var s=localStorage.getItem("bn_okwork");return s?(JSON.parse(s)||{}):{}}catch(e){STORE_OK=false;return DONE}}
 function writeDone(){try{localStorage.setItem("bn_okwork",JSON.stringify(DONE))}catch(e){STORE_OK=false}}
@@ -195,13 +195,11 @@ function renderLost(list){
 function ago(iso){var m=Math.max(0,Math.round((Date.now()-new Date(iso))/60000));
   var n=function(x){return x.toLocaleString("bn-BD")};if(m<60)return n(m)+" মিনিট আগে";var h=Math.floor(m/60);return n(h)+" ঘণ্টা "+n(m%60)+" মিনিট আগে"}
 function chip(label,cls,on,fn){var b=document.createElement("button");b.className="chip "+cls+(on?" on":"");b.textContent=label;b.onclick=fn;return b}
-function ph(cls,name){
-  var d=document.createElement("div");d.className=cls+" ph im";d.textContent=String(name||"").replace(/^bangla\./,"").replace(/\.com$/,"");
-  d.style.cssText="display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;font-weight:700;color:var(--muted);font-size:"+(cls==="im"?"20px":"11px");return d}
 function img(url,cls,name){
-  if(!url)return ph(cls,name);
+  if(!url){var d=document.createElement("div");d.className=cls+" ph im";d.textContent=String(name||"").replace(/^bangla\./,"").replace(/\.com$/,"");
+    d.style.cssText="display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;font-weight:700;color:var(--muted);font-size:"+(cls==="im"?"20px":"11px");return d}
   var i=document.createElement("img");i.className=cls;i.loading="lazy";i.referrerPolicy="no-referrer";i.src=url;
-  i.onerror=function(){i.replaceWith(ph(cls,name))};return i}
+  i.onerror=function(){i.style.visibility="hidden"};return i}
 function load(){
   $("stat").textContent="Loading…";
   fetch("news.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){DATA=d;if(!pressing)render()})
@@ -224,16 +222,14 @@ async function ghPutKw(L,repo,token){
 function nk(t){return String(t||"").toLowerCase().replace(/[^a-z0-9\u0980-\u09FF]+/g," ").trim()}
 function kwMatch(i){var L=readKw();if(!L.length)return false;var p="";try{p=decodeURIComponent(new URL(i.url).pathname)}catch(e){}
   var t=" "+nk(i.title+" "+p)+" ";return L.some(function(k){var n=nk(k);return n&&t.indexOf(" "+n)>=0})}
-function bdDay(t){return new Date(new Date(t).getTime()+216e5).toISOString().slice(0,10)}
-function isToday(i){return bdDay(i.published)===bdDay(Date.now())}
-function pass(i){return isToday(i)&&!isDone(i)&&(src==="All"||i.source===src)&&(mode==="All"||kwMatch(i))&&(cat==="All"||i.category===cat)&&(mwCat==="All"||hasMW(i,mwCat))}
+function pass(i){return !isDone(i)&&(src==="All"||i.source===src)&&(mode==="All"||kwMatch(i))&&(cat==="All"||i.category===cat)&&(mwCat==="All"||hasMW(i,mwCat))}
 function hasMW(i,c){return !!(i.mw&&i.mw.indexOf(c)>=0)}
 function isMW(i){return !!(i.mw&&i.mw.length)}
 function statRender(){var s=$("stat");s.textContent="";
   function row(a,b,cls){var d=document.createElement("div");d.className=cls||"srow";var x=document.createElement("span");x.textContent=a;d.appendChild(x);if(b!=null){var y=document.createElement("b");y.textContent=b;d.appendChild(y)}s.appendChild(d)}
   if(!STORE_OK)row("⚠ Browser storage blocked: read marks will not be saved",null,"sup");
   row("হালনাগাদ: "+ago(DATA.generated_at),null,"sup");
-  siteKeys().forEach(function(k){row(k,DATA.per_site[k])})}
+  Object.keys(DATA.per_site).forEach(function(k){row(k,DATA.per_site[k])})}
 $("statbtn").onclick=function(e){e.stopPropagation();$("stat").hidden=!$("stat").hidden};
 $("stat").onclick=function(e){e.stopPropagation()};
 document.addEventListener("click",function(){$("stat").hidden=true});
@@ -242,7 +238,7 @@ function setHH(){document.documentElement.style.setProperty("--hh",document.quer
 window.addEventListener("resize",setHH);
 function mainRender(){
   var box=$("mainbtns");box.textContent="";
-  var wn=DATA.items.filter(function(i){return isToday(i)&&!isDone(i)&&kwMatch(i)}).length;
+  var wn=DATA.items.filter(function(i){return !isDone(i)&&kwMatch(i)}).length;
   [["All","সব খবর"],["Work","কাজ ("+wn+")"]].forEach(function(m){
     var b=document.createElement("button");b.className="mainbtn"+(m[0]==="Work"?" work":"")+(mode===m[0]?" on":"");
     b.textContent=m[1];b.setAttribute("aria-pressed",mode===m[0]);
@@ -256,13 +252,13 @@ function render(){
     f.appendChild(chip(c,"cat",c===cat,function(){cat=(cat===c?"All":c);render()}))});
   var sp2=document.createElement("span");sp2.className="sep";sp2.textContent="|";f.appendChild(sp2);
   MWCATS.forEach(function(c){
-    var n=DATA.items.filter(function(i){return isToday(i)&&!isDone(i)&&(mode==="All"||kwMatch(i))&&hasMW(i,c)}).length;
+    var n=DATA.items.filter(function(i){return !isDone(i)&&(mode==="All"||kwMatch(i))&&hasMW(i,c)}).length;
     f.appendChild(chip(c+" ("+n+")","cat mwc",c===mwCat,function(){mwCat=(mwCat===c?"All":c);render()}))});
   mainRender();
   prune();setHH();$("kwbtn").hidden=(mode!=="Work");$("kwn").textContent=readKw().length;
   var vis=DATA.items.filter(pass);
   var H=3600000,age=function(i){return Date.now()-new Date(i.published)};
-  var recent=vis;
+  var recent=vis.filter(function(i){return age(i)<=24*H});
   var old=vis.filter(function(i){return age(i)>24*H&&age(i)<=48*H})
     .sort(function(a,b){return new Date(b.published)-new Date(a.published)});
   var all=recent.filter(function(i){return !isFresh(i)})
@@ -274,7 +270,7 @@ function render(){
   $("n24").textContent="("+all.length+")";$("nfresh").textContent="গত ৩ ঘণ্টা ("+fresh.length+")";
   var g=$("grid");g.textContent="";
   if(!all.length){g.className="";var e=document.createElement("div");e.className="empty";e.textContent=(mode==="Work"&&!readKw().length)?"No keywords yet. Click Keyword and add names, separated by commas.":"কোনো খবর পাওয়া যায়নি।";g.appendChild(e)}
-  else{g.className="grid";all.slice(0,LIMIT).forEach(function(i){
+  else{g.className="grid";all.forEach(function(i){
     var a=document.createElement("a");a.className="card";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
     a.appendChild(img(i.image,"im",i.source));a.appendChild(tickBtn(i));
     var b=document.createElement("div");b.className="bd";
@@ -283,8 +279,7 @@ function render(){
     var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+ago(i.published);b.appendChild(m);
     if(i.trending){var x=document.createElement("div");x.className="hot";x.textContent="🔥 ট্রেন্ডিং: "+i.trend_term;b.appendChild(x)}
     if(isMW(i)){var y=document.createElement("div");y.className="mw";y.textContent="⭐ গুরুত্বপূর্ণ: "+i.mw.join(", ");b.appendChild(y)}
-    a.appendChild(b);g.appendChild(a)});
-    if(all.length>LIMIT){var mo=document.createElement("button");mo.className="mainbtn";mo.textContent="আরও খবর দেখুন ("+(all.length-LIMIT)+")";mo.onclick=function(){LIMIT+=200;render()};g.appendChild(mo)}}
+    a.appendChild(b);g.appendChild(a)})}
   var fl=$("fresh");fl.textContent="";
   if(!fresh.length){var e2=document.createElement("div");e2.className="empty";e2.textContent="গত ৩ ঘণ্টায় নতুন কিছু নেই।";fl.appendChild(e2)}
   fresh.forEach(function(i){
@@ -321,8 +316,7 @@ $("okclose").onclick=function(){$("okpanel").hidden=true};
 $("okpanel").onclick=function(e){if(e.target===this)this.hidden=true};
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("okpanel").hidden=true;$("lostpanel").hidden=true;$("addpanel").hidden=true;if(ddOpen){ddOpen=false;if(DATA)render()}}});
 var ddOpen=false;
-function siteKeys(){return Object.keys(DATA.per_site).sort(function(a,b){return DATA.per_site[b]-DATA.per_site[a]})}
-function srcCounts(){var c={};DATA.items.filter(isToday).forEach(function(i){c[i.source]=(c[i.source]||0)+1});return c}
+function srcCounts(){var c={};DATA.items.forEach(function(i){c[i.source]=(c[i.source]||0)+1});return c}
 function pendSites(){try{return JSON.parse(localStorage.getItem("bn_pendsites")||"[]")||[]}catch(e){return[]}}
 function dropdown(){
   var w=document.createElement("span");w.className="dd";
@@ -334,7 +328,7 @@ function dropdown(){
     if(count!=null){var n=document.createElement("b");n.textContent=count;x.appendChild(n)}
     x.onclick=function(e){e.stopPropagation();fn()};m.appendChild(x)}
   item("সব উৎস",DATA.items.length,src==="All",function(){src="All";ddOpen=false;render()});
-  siteKeys().forEach(function(s){item(s,c[s]||0,src===s,function(){src=s;ddOpen=false;render()})});
+  Object.keys(DATA.per_site).forEach(function(s){item(s,c[s]||0,src===s,function(){src=s;ddOpen=false;render()})});
   pendSites().filter(function(h){return !(h in DATA.per_site)}).forEach(function(h){item(h+" (waiting for update)",null,false,function(){},"pend")});
   item("＋ নতুন ওয়েবসাইট",null,false,function(){ddOpen=false;render();openAdd()},"add");
   w.appendChild(m);return w}
@@ -348,9 +342,7 @@ function normSite(u){u=u.trim();if(!u)return null;if(!/^https?:\/\//i.test(u))u=
 function b64e(s){return btoa(unescape(encodeURIComponent(s)))}
 function b64d(s){return decodeURIComponent(escape(atob(s.replace(/\n/g,""))))}
 function hostOf(u){return new URL(u).hostname.replace(/^www\./,"")}
-function urlOf(x){return typeof x==="string"?x:x.url}
-function exists(list,u){return list.some(function(x){return nu(urlOf(x))===nu(u)})}
-function addSite(list,u){var out=list.filter(function(x){var o=urlOf(x);return !(hostOf(o)===hostOf(u)&&new URL(o).pathname.replace(/\/+$/,"")==="")});out.push(u);return out}
+function exists(list,u){return list.some(function(x){return hostOf(typeof x==="string"?x:x.url)===hostOf(u)})}
 async function gh(repo,path,token,method,body){
   var o={method:method||"GET",headers:{"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json"}};
   if(body){o.body=JSON.stringify(body);o.headers["Content-Type"]="application/json"}
@@ -365,7 +357,7 @@ async function ghAdd(url,repo,token){
   var f=await gh(repo,"/contents/sites.json?ref="+encodeURIComponent(info.default_branch),token);
   var list=JSON.parse(b64d(f.content));
   if(exists(list,url))return msg("This website is already in the list.",false);
-  list=addSite(list,url);
+  list.push(url);
   await gh(repo,"/contents/sites.json",token,"PUT",{message:"Add site "+hostOf(url),content:b64e(JSON.stringify(list,null,2)+"\n"),sha:f.sha,branch:info.default_branch});
   var ran=true;try{await gh(repo,"/actions/workflows/hourly.yml/dispatches",token,"POST",{ref:info.default_branch})}catch(e){ran=false}
   var P=pendSites();P.push(hostOf(url));try{localStorage.setItem("bn_pendsites",JSON.stringify(P))}catch(e){}
@@ -375,7 +367,7 @@ async function manualAdd(url){
   var r=await fetch("sites.json?t="+Date.now());if(!r.ok)throw new Error("Could not load sites.json from this site.");
   var list=await r.json();
   if(exists(list,url))return msg("This website is already in the list.",false);
-  list=addSite(list,url);
+  list.push(url);
   $("addjson").value=JSON.stringify(list,null,2)+"\n";$("addjson").hidden=false;$("addcopy").hidden=false;
   msg("No GitHub token is set. Copy the text below, open sites.json in your repository, replace its content and commit. Then run the hourly-news workflow.")}
 async function addGo(){
