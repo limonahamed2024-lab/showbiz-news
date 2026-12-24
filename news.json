@@ -1,1 +1,27 @@
-{"generated_at":"2026-01-01T00:00:00+00:00","per_site":{},"items":[]}
+{
+ "generated_at": "2026-12-24T13:04:03.956001+00:00",
+ "date_bd": "2026-12-24",
+ "per_site": {
+  "prothomalo.com": 0,
+  "kalerkantho.com": 0,
+  "jugantor.com": 0,
+  "samakal.com": 0,
+  "jagonews24.com": 0,
+  "bangla.bdnews24.com": 1
+ },
+ "items": [
+  {
+   "title": "তুমিই আমার পৃথিবী: টাবুকে বললেন নাগার্জুন",
+   "url": "https://bangla.bdnews24.com/glitz/mw3769di9q",
+   "source": "bangla.bdnews24.com",
+   "category": "অন্যান্য",
+   "image": "https://media.assettype.com/bdnews24/2026-12-24/w6gnduzw/tabu-chironjibi-movie-231226-01.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100",
+   "published": "2026-12-24T05:28:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  }
+ ]
+}
