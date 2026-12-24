@@ -1,5 +1,5 @@
 """বাংলা সাইটগুলোর বিনোদন/শোবিজ পাতা থেকে খবরের শিরোনাম, ছবি ও লিংক এনে news.json লেখে।"""
-import json, re, time, datetime as dt
+import json, re, time, sys, subprocess, datetime as dt
 from urllib.parse import urljoin, urlparse, unquote, quote
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
@@ -324,9 +324,29 @@ def pick_image(html, url):
     m = re.search(r'"(?:image|thumbnailUrl)"\s*:\s*(?:\[\s*)?(?:\{[^{}]*?"url"\s*:\s*)?"(https?:[^"]+)"', str(soup))
     return m.group(1).replace("\\/", "/") if m else None
 
+IMG_LOG = {}                        # কোন সাইটে কোন পথে কী হলো, news.json-এ লেখা হয়
+
+def note(url, way, result):
+    d = IMG_LOG.setdefault(host_of(url), {})
+    key = f"{way}: {str(result)[:110]}" if result != "ok" else f"{way}: ok"
+    key = re.sub(r"https?://\S+", "", key)
+    d[key] = d.get(key, 0) + 1
+
+def ensure_curl_cffi():
+    """workflow ফাইল না বদলালেও চলবে: না থাকলে নিজেই ইনস্টল করে।"""
+    try:
+        import curl_cffi  # noqa
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "curl_cffi"], check=False)
+
 def via_direct(url):
-    r = get(url)
-    return r.content if r else None
+    try:
+        r = requests.get(url, headers=UA, timeout=20)
+        r.raise_for_status()
+        return r.content
+    except Exception as e:
+        note(url, "direct", e)
+        return None
 
 def via_browser(url):
     """আসল Chrome-এর মতো সংযোগ (curl_cffi) — কিছু সাইট সাধারণ Python অনুরোধ আটকে দেয়।"""
@@ -336,7 +356,7 @@ def via_browser(url):
         r.raise_for_status()
         return r.content
     except Exception as e:
-        print("   browser fail:", url, str(e)[:80])
+        note(url, "browser", e)
         return None
 
 def via_reader(url):
@@ -347,7 +367,7 @@ def via_reader(url):
         r.raise_for_status()
         return r.content
     except Exception as e:
-        print("   reader fail:", url, str(e)[:80])
+        note(url, "reader", e)
         return None
 
 READER_LIMIT = 60                   # প্রতি রানে সর্বোচ্চ; বাকিগুলো পরের ঘণ্টায়
@@ -363,11 +383,14 @@ def og_image(url):
         html = way(url)
         img = pick_image(html, url) if html else None
         if img:
-            print("   image ok:", way.__name__, url[:80])
+            note(url, way.__name__.replace("via_", ""), "ok")
             return img
+        if html:
+            note(url, way.__name__.replace("via_", ""), "page loaded, no image found")
     return None
 
 def add_images(items):
+    ensure_curl_cffi()
     fails = 0
     newest = sorted(items, key=lambda i: parse_dt(i.get("published", "")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
     for it in newest:               # নতুন খবরের ছবি আগে
@@ -472,7 +495,7 @@ def main():
     items.sort(key=lambda i: parse_dt(i["published"]) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
     print("trending stories:", sum(1 for i in items if i["trending"]))
     out = {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
-           "date_bd": str(today), "per_site": status, "debug": debug, "items": items}
+           "date_bd": str(today), "per_site": status, "debug": debug, "image_debug": IMG_LOG, "items": items}
     json.dump(out, open("news.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("saved", len(items), "stories")
 
