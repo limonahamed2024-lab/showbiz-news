@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="bn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Limon Work Station</title>
+<title>বাংলা শোবিজ ডেস্ক</title>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4f3ef;--card:#fff;--text:#1b1b1f;--muted:#6b6b75;--line:#e4e2dc;--accent:#d6336c;--accent2:#5b4bdb;--fresh:#12b76a}
@@ -94,7 +94,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 </style></head><body>
 <header>
   <div class="top">
-    <h1>Limon <span>Work Station</span></h1>
+    <h1>বাংলা <span>শোবিজ ডেস্ক</span></h1>
     <span class="dd"><button class="ibtn" id="statbtn" title="Update info" aria-label="Update info">ⓘ</button><div class="ddm" id="stat" hidden>Loading…</div></span>
     <button class="btn lost" id="lostbtn">🕘 বাদ পড়া খবর <b id="lostn">0</b></button>
     <button class="btn ok" id="okbtn">✓ পড়া শেষ <b id="okn">0</b></button>
@@ -176,7 +176,7 @@ function renderOk(){
   keys.forEach(function(k){var i=DONE[k].item;
     var row=document.createElement("div");row.className="okrow";
     var a=document.createElement("a");a.className="fs";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
-    a.appendChild(img(i.image,"",i.source));
+    a.appendChild(img(i.image,""));
     var d=document.createElement("div");var h=document.createElement("h3");h.textContent=i.title;d.appendChild(h);
     var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+ago(i.published);d.appendChild(m);
     a.appendChild(d);row.appendChild(a);
@@ -188,16 +188,15 @@ function renderLost(list){
   if(!list.length){var e=document.createElement("div");e.className="empty";e.textContent="No stories from 24–48 hours ago.";box.appendChild(e);return}
   list.forEach(function(i){
     var a=document.createElement("a");a.className="fs";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
-    a.appendChild(img(i.image,"",i.source));a.appendChild(tickBtn(i));
+    a.appendChild(img(i.image,""));a.appendChild(tickBtn(i));
     var d=document.createElement("div");var h=document.createElement("h3");h.textContent=i.title;d.appendChild(h);
     var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+i.category+" · "+ago(i.published)+(i.trending?" · 🔥":"")+(isMW(i)?" · ⭐":"");d.appendChild(m);
     a.appendChild(d);box.appendChild(a)})}
 function ago(iso){var m=Math.max(0,Math.round((Date.now()-new Date(iso))/60000));
   var n=function(x){return x.toLocaleString("bn-BD")};if(m<60)return n(m)+" মিনিট আগে";var h=Math.floor(m/60);return n(h)+" ঘণ্টা "+n(m%60)+" মিনিট আগে"}
 function chip(label,cls,on,fn){var b=document.createElement("button");b.className="chip "+cls+(on?" on":"");b.textContent=label;b.onclick=fn;return b}
-function img(url,cls,name){
-  if(!url){var d=document.createElement("div");d.className=cls+" ph im";d.textContent=String(name||"").replace(/^bangla\./,"").replace(/\.com$/,"");
-    d.style.cssText="display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;font-weight:700;color:var(--muted);font-size:"+(cls==="im"?"20px":"11px");return d}
+function img(url,cls){
+  if(!url){var d=document.createElement("div");d.className=cls+" ph im";return d}
   var i=document.createElement("img");i.className=cls;i.loading="lazy";i.referrerPolicy="no-referrer";i.src=url;
   i.onerror=function(){i.style.visibility="hidden"};return i}
 function load(){
@@ -272,7 +271,7 @@ function render(){
   if(!all.length){g.className="";var e=document.createElement("div");e.className="empty";e.textContent=(mode==="Work"&&!readKw().length)?"No keywords yet. Click Keyword and add names, separated by commas.":"কোনো খবর পাওয়া যায়নি।";g.appendChild(e)}
   else{g.className="grid";all.forEach(function(i){
     var a=document.createElement("a");a.className="card";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
-    a.appendChild(img(i.image,"im",i.source));a.appendChild(tickBtn(i));
+    a.appendChild(img(i.image,"im"));a.appendChild(tickBtn(i));
     var b=document.createElement("div");b.className="bd";
     var t=document.createElement("span");t.className="tag";t.textContent=i.category;b.appendChild(t);
     var h=document.createElement("h3");h.textContent=i.title;b.appendChild(h);
@@ -284,7 +283,7 @@ function render(){
   if(!fresh.length){var e2=document.createElement("div");e2.className="empty";e2.textContent="গত ৩ ঘণ্টায় নতুন কিছু নেই।";fl.appendChild(e2)}
   fresh.forEach(function(i){
     var a=document.createElement("a");a.className="fs";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
-    a.appendChild(img(i.image,"",i.source));a.appendChild(tickBtn(i));
+    a.appendChild(img(i.image,""));a.appendChild(tickBtn(i));
     var d=document.createElement("div");
     var h=document.createElement("h3");h.textContent=i.title;d.appendChild(h);
     var m=document.createElement("div");m.className="meta";

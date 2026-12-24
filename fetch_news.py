@@ -2,6 +2,8 @@
 import json, re, time, datetime as dt
 from urllib.parse import urljoin, urlparse, unquote
 from zoneinfo import ZoneInfo
+from email.utils import parsedate_to_datetime
+from urllib.parse import quote
 import requests
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
@@ -90,6 +92,9 @@ def listing_links(pages):
             path = unquote(urlparse(u).path).rstrip("/")
             last = path.split("/")[-1]
             # খবরের লিংকে সাধারণত আইডি নম্বর বা লম্বা শিরোনাম থাকে
+            # bd-pratidin: শুধু /entertainment/বছর/মাস/দিন/আইডি ধরনের লিংক নাও
+            if host_of(u) == "bd-pratidin.com" and not re.match(r"/entertainment/\d{4}/\d{2}/\d{2}/\d+$", path):
+                continue
             if host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
                 continue
             (ent if ENT_URL.search(path) else other).append(u)
@@ -113,6 +118,11 @@ def article_info(url):
         m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
         t = soup.find("time", attrs={"datetime": True})
         raw = m.group(1) if m else (t["datetime"] if t else None)
+    if not raw:
+        raw = meta("og:updated_time")
+    if not raw:                              # শেষ উপায়: লিংকের ভেতরের তারিখ
+        m = re.search(r"/(\d{4})/(\d{2})/(\d{2})/", url)
+        raw = "-".join(m.groups()) + "T00:00:00+06:00" if m else None
     section = meta("article:section", "og:article:section", "articleSection") or ""
     if not section:
         m = re.search(r'"articleSection"\s*:\s*\[?\s*"([^"]+)"', html)
@@ -120,7 +130,7 @@ def article_info(url):
     # অন্য বিভাগের খবর (সাইডবারের লিংক) বাদ
     if not ENT_URL.search(unquote(url)) and section and not ENT_WORD.search(section):
         return None
-    return {"title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").strip(),
+    return {"title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").split("|")[0].strip(),
             "url": url, "when": parse_dt(raw) if raw else None, "image": meta("og:image", "twitter:image"),
             "section": section, "summary": (meta("og:description", "description") or "")[:300]}
 
@@ -235,13 +245,37 @@ def dedupe(items):
 
 def norm_url(u):
     q = urlparse(u or "")
-    return (q.netloc.lower().replace("www.", "") + q.path.rstrip("/")).lower()
+    path = q.path.rstrip("/")
+    return q.netloc.lower().replace("www.", "") + (path if "news.google" in q.netloc else path.lower())
 
 def classify(text):
     for name, pat in CATEGORIES:
         if re.search(pat, text):
             return name
     return "অন্যান্য"
+
+def google_news(site):
+    """সাইট সরাসরি ঢুকতে না দিলে Google News-এর প্রকাশ্য RSS থেকে শিরোনাম আনে (ছবি থাকে না)।"""
+    p = urlparse(site)
+    q = quote(f"site:{host_of(site)}{p.path.rstrip('/')} when:2d")
+    r = get(f"https://news.google.com/rss/search?q={q}&hl=bn&gl=BD&ceid=BD:bn")
+    out = []
+    if not r:
+        return out
+    try:
+        root = ET.fromstring(r.content)
+    except Exception:
+        return out
+    for item in root.iter("item"):
+        title = (item.findtext("title") or "").rsplit(" - ", 1)[0].split("|")[0].strip()
+        link = item.findtext("link")
+        try:
+            when = parsedate_to_datetime(item.findtext("pubDate"))
+        except Exception:
+            continue
+        if title and link:
+            out.append((link, {"title": title, "when": when, "image": None, "section": "", "summary": ""}))
+    return out[:MAX_ARTICLES]
 
 def main():
     sites = json.load(open("sites.json"))
@@ -255,10 +289,15 @@ def main():
             site = site["url"]
         host = host_of(site)
         links = listing_links(section_pages(site))
-        kept = 0
+        found = []
         for u in links:
-            e = article_info(u)
+            found.append((u, article_info(u)))
             time.sleep(0.3)
+        if not any(e and e["when"] and e["title"] and now - e["when"] <= dt.timedelta(hours=KEEP_HOURS) for _, e in found):
+            print("   direct fetch gave nothing, trying Google News")
+            found = google_news(site)
+        kept = 0
+        for u, e in found:
             if not e or not e["when"] or not e["title"]:
                 continue
             when = e["when"]
@@ -279,7 +318,10 @@ def main():
         old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
     except Exception:
         old_items = []
+    hosts = {host_of(x["url"] if isinstance(x, dict) else x) for x in sites}
     for o in old_items:
+        if o.get("source") not in hosts:
+            continue
         w = parse_dt(o.get("published", ""))
         if not w or not o.get("url") or norm_url(o["url"]) in seen_urls:
             continue
