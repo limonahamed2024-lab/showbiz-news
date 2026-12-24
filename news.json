@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-24T13:36:26.988833+00:00",
+ "generated_at": "2026-12-24T13:57:27.661948+00:00",
  "date_bd": "2026-12-24",
  "per_site": {
   "prothomalo.com": 34,
-  "kalerkantho.com": 22,
+  "kalerkantho.com": 20,
   "jugantor.com": 25,
   "samakal.com": 20,
-  "jagonews24.com": 0,
+  "jagonews24.com": 40,
   "bangla.bdnews24.com": 1
  },
  "debug": {
   "prothomalo.com": {
    "links": 0,
    "found": {
-    "sitemap": 35
+    "sitemap": 34
    },
    "kept": 34
   },
   "kalerkantho.com": {
    "links": 0,
    "found": {
-    "google": 22
+    "google": 20
    },
-   "kept": 22
+   "kept": 20
   },
   "jugantor.com": {
    "links": 0,
@@ -34,14 +34,16 @@
   "samakal.com": {
    "links": 0,
    "found": {
-    "google": 25
+    "google": 26
    },
    "kept": 20
   },
   "jagonews24.com": {
    "links": 0,
-   "found": {},
-   "kept": 0
+   "found": {
+    "google": 40
+   },
+   "kept": 40
   },
   "bangla.bdnews24.com": {
    "links": 11,
@@ -49,6 +51,34 @@
     "page": 10
    },
    "kept": 1
+  }
+ },
+ "image_debug": {
+  "samakal.com": {
+   "direct: 403 Client Error: Forbidden for url: ": 19,
+   "browser: HTTP Error 403: ": 19,
+   "reader: page loaded, no image found": 14
+  },
+  "kalerkantho.com": {
+   "direct: 403 Client Error: Forbidden for url: ": 22,
+   "browser: HTTP Error 403: ": 22,
+   "reader: page loaded, no image found": 13
+  },
+  "jagonews24.com": {
+   "direct: 403 Client Error: Forbidden for url: ": 38,
+   "browser: HTTP Error 403: ": 31,
+   "reader: page loaded, no image found": 17,
+   "reader: ok": 1,
+   "browser: ok": 7
+  },
+  "jugantor.com": {
+   "direct: 403 Client Error: Forbidden for url: ": 25,
+   "browser: HTTP Error 403: ": 22,
+   "reader: page loaded, no image found": 15,
+   "browser: ok": 3
+  },
+  "prothomalo.com": {
+   "direct: ok": 1
   }
  },
  "items": [
@@ -198,6 +228,19 @@
    "mw": []
   },
   {
+   "title": "ঢাকাই সিনেমায় নতুন নায়িকার মেলা, এ বছর এলেন যারা",
+   "url": "https://www.jagonews24.com/entertainment/news/1193496",
+   "source": "jagonews24.com",
+   "category": "ঢালিউড",
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/24/og_1798113747_6b2d09d38f6cb.jpeg?w=1200&q=75",
+   "published": "2026-12-24T10:38:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "পাকিস্তানি অভিনেত্রীকে চুমু, ফের বিতর্কে সংগীতশিল্পী উদিত নারায়ণ",
    "url": "https://samakal.com/entertainment/article/390014/%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%87-%E0%A6%9A%E0%A7%81%E0%A6%AE%E0%A7%81-%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%80-%E0%A6%89%E0%A6%A6%E0%A6%BF%E0%A6%A4-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3",
    "source": "samakal.com",
@@ -205,11 +248,12 @@
    "image": null,
    "published": "2026-12-24T10:33:29+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "jagonews24.com",
     "kalerkantho.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "আলোচিত"
    ]
@@ -377,10 +421,10 @@
    "category": "বলিউড",
    "image": null,
    "published": "2026-12-24T08:31:00+00:00",
-   "trending": true,
-   "trend_term": "বর্ডার গার্ড বাংলাদেশ",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -748,7 +792,7 @@
    "url": "https://www.jagonews24.com/entertainment/news/1193390",
    "source": "jagonews24.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/24/og_1798118274_6b2d1b820caee.jpeg?w=1200&q=75",
    "published": "2026-12-23T16:41:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -832,7 +876,7 @@
    "url": "https://www.jagonews24.com/entertainment/news/1193360",
    "source": "jagonews24.com",
    "category": "গান",
-   "image": null,
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/24/og_1798090542_6b2caf2e8548b.jpeg?w=1200&q=75",
    "published": "2026-12-23T15:29:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -925,7 +969,7 @@
    "url": "https://www.jugantor.com/entertainment/1203254",
    "source": "jugantor.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://cdn.jugantor.com/assets/news_photos/2026/12/23/social-thumbnail/rashmika-mandanna-on-maysa-trailer-launch-event-6b2bd798ad360.jpg",
    "published": "2026-12-23T20:15:52+06:00",
    "trending": false,
    "trend_term": null,
@@ -966,7 +1010,7 @@
    "url": "https://www.jagonews24.com/entertainment/news/1193224",
    "source": "jagonews24.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/23/og_1798009701_6b2b73654b66a.jpeg?w=1200&q=75",
    "published": "2026-12-23T13:40:17+00:00",
    "trending": false,
    "trend_term": null,
@@ -1057,6 +1101,21 @@
    "mw": []
   },
   {
+   "title": "ক্যান্সারের চিকিৎসার মধ্যে নতুন করে হাসপাতালে ভর্তি হলেন জনপ্রিয় অভিনেত্রী দীপিকা",
+   "url": "https://www.jugantor.com/entertainment/1203230",
+   "source": "jugantor.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-23T18:52:04+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "অসুস্থতা"
+   ]
+  },
+  {
    "title": "দেশের আলোচিত এই ৩ নায়িকা কে কত দিন কারাবাসে ছিলেন",
    "url": "https://www.jugantor.com/entertainment/1203229",
    "source": "jugantor.com",
@@ -1139,7 +1198,7 @@
    "url": "https://www.jugantor.com/entertainment/1203210",
    "source": "jugantor.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://cdn.jugantor.com/assets/news_photos/2026/12/23/social-thumbnail/shahrukh-khan-not-releasing-in-bd-on-24th-december-6b2bbcf503c3a.jpg",
    "published": "2026-12-23T18:22:12+06:00",
    "trending": false,
    "trend_term": null,
@@ -1262,7 +1321,7 @@
    "url": "https://www.jagonews24.com/entertainment/news/1193130",
    "source": "jagonews24.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/23/og_1798017577_6b2b9229c60b6.jpeg?w=1200&q=75",
    "published": "2026-12-23T09:19:37+00:00",
    "trending": false,
    "trend_term": null,
@@ -1288,7 +1347,7 @@
    "url": "https://www.jagonews24.com/entertainment/entertainment/news/1193118",
    "source": "jagonews24.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/23/og_1798035691_6b2bd8ebd08fc.jpeg?w=1200&q=75",
    "published": "2026-12-23T09:03:12+00:00",
    "trending": false,
    "trend_term": null,
@@ -1371,11 +1430,12 @@
    "image": null,
    "published": "2026-12-23T07:36:59+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "jagonews24.com",
     "jugantor.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -1424,8 +1484,21 @@
    "url": "https://www.jugantor.com/entertainment/1203093",
    "source": "jugantor.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://cdn.jugantor.com/assets/news_photos/2026/12/23/social-thumbnail/bigboss-6b2b59af4ede7.jpg",
    "published": "2026-12-23T11:18:38+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "চুরুট আর কাউবয় হ্যাটে চেনা মুখ, বিদায় নিলেন ক্লিন্ট ইস্টউড",
+   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/23/1783958",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T04:45:09+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1556,7 +1629,7 @@
    "url": "https://www.jagonews24.com/entertainment/entertainment/news/1193088",
    "source": "jagonews24.com",
    "category": "গান",
-   "image": null,
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/23/og_1798011490_6b2b7a62ab5c1.jpeg?w=1200&q=75",
    "published": "2026-12-22T17:38:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1638,10 +1711,12 @@
    "category": "অন্যান্য",
    "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2F15fiku1b%2FSN.png?rect=0%2C72%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
    "published": "2026-12-22T16:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "jagonews24.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "দুর্ঘটনা"
    ]
@@ -1679,7 +1754,7 @@
    "url": "https://www.jagonews24.com/entertainment/news/1193031",
    "source": "jagonews24.com",
    "category": "হলিউড",
-   "image": null,
+   "image": "https://cdn.jagonews24.com/media/og-image/2026/12/23/og_1798035799_6b2bd95709345.jpeg?w=1200&q=75",
    "published": "2026-12-22T15:14:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1722,10 +1797,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-22T14:12:15+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "jagonews24.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1740,36 +1817,6 @@
    "also": [],
    "trend_score": 0,
    "mw": []
-  },
-  {
-   "title": "অন্তর্জালে ট্রেলার, রক্ত, প্রেম আর রহস্যের গল্পে ‘প্রাণভোমরা’",
-   "url": "https://www.kalerkantho.com/online/entertainment/2026/12/22/1783696",
-   "source": "kalerkantho.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-22T13:51:22+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "ক্যানসারের চিকিৎসার মধ্যেই আবারও হাসপাতালে দীপিকা",
-   "url": "https://www.jagonews24.com/entertainment/bollywood/1192901",
-   "source": "jagonews24.com",
-   "category": "বলিউড",
-   "image": null,
-   "published": "2026-12-22T13:33:39+00:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "jugantor.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "অসুস্থতা"
-   ]
   }
  ]
 }
