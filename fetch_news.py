@@ -1,6 +1,7 @@
 """বাংলা সাইটগুলোর বিনোদন/শোবিজ পাতা থেকে খবরের শিরোনাম, ছবি ও লিংক এনে news.json লেখে।"""
 import json, re, time, datetime as dt
-from urllib.parse import urljoin, urlparse, unquote
+from urllib.parse import urljoin, urlparse, unquote, quote
+from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 import requests
 import xml.etree.ElementTree as ET
@@ -243,24 +244,82 @@ def classify(text):
             return name
     return "অন্যান্য"
 
+# ---------- বিকল্প পথ: পাতা থেকে কিছু না পেলে ----------
+def sitemap_entries(site):
+    p = urlparse(site)
+    base = f"{p.scheme}://{p.netloc}"
+    r = get(base + "/robots.txt")
+    maps = re.findall(r"(?im)^sitemap:\s*(\S+)", r.text) if r else []
+    maps = sorted(maps + [base + "/news-sitemap.xml"], key=lambda m: "news" not in m.lower())
+    out = []
+    for m in list(dict.fromkeys(maps))[:4]:
+        r = get(m)
+        if not r:
+            continue
+        try:
+            root = ET.fromstring(r.content)
+        except Exception:
+            continue
+        for node in root:
+            d = {}
+            for ch in node.iter():
+                d.setdefault(ch.tag.split("}")[-1], (ch.text or "").strip())
+            u = d.get("loc", "")
+            when = parse_dt(d.get("publication_date", ""))
+            if when and d.get("title") and ENT_URL.search(unquote(u)):
+                img = next((c.text.strip() for c in node.iter() if c.tag.endswith("image}loc") and c.text), None)
+                out.append({"title": d["title"], "url": u, "when": when, "image": img, "section": "", "summary": ""})
+    return out
+
+def gnews_entries(site):
+    p = urlparse(site)
+    q = f"site:{host_of(site)}{p.path.rstrip('/')} when:2d"
+    r = get("https://news.google.com/rss/search?q=" + quote(q) + "&hl=bn&gl=BD&ceid=BD:bn")
+    out = []
+    if not r:
+        return out
+    try:
+        root = ET.fromstring(r.content)
+    except Exception:
+        return out
+    for it in root.iter("item"):
+        try:
+            when = parsedate_to_datetime(it.findtext("pubDate"))
+        except Exception:
+            continue
+        title = (it.findtext("title") or "").rsplit(" - ", 1)[0].strip()
+        out.append({"title": title, "url": it.findtext("link"), "when": when, "image": None, "section": "", "summary": ""})
+    return out[:MAX_ARTICLES]
+
+def page_entries(links):
+    for u in links:
+        e = article_info(u)
+        time.sleep(0.3)
+        if e:
+            yield e
+
 def main():
     sites = json.load(open("sites.json"))
     trends = trends_us()
     print("trending terms:", len(trends))
     today = dt.datetime.now(BD).date()
     now = dt.datetime.now(dt.timezone.utc)
-    items, status, seen_urls = [], {}, set()
+    items, status, seen_urls, debug = [], {}, set(), {}
     for site in sites:
         if isinstance(site, dict):
             site = site["url"]
         host = host_of(site)
         links = listing_links(section_pages(site))
-        kept = 0
-        for u in links:
-            e = article_info(u)
-            time.sleep(0.3)
-            if not e or not e["when"] or not e["title"]:
+        kept, found = 0, {}
+        for way, source in (("page", lambda: page_entries(links)), ("sitemap", lambda: sitemap_entries(site)),
+                            ("google", lambda: gnews_entries(site))):
+          if kept:
+              break
+          for e in source():
+            found[way] = found.get(way, 0) + 1
+            if not e["when"] or not e["title"] or not e["url"]:
                 continue
+            u = e["url"]
             when = e["when"]
             if now - when > dt.timedelta(hours=KEEP_HOURS) or when > now + dt.timedelta(hours=1):
                 continue
@@ -273,7 +332,8 @@ def main():
                           "trending": False, "trend_term": None, "_s": e["summary"]})
             kept += 1
         status[host] = status.get(host, 0) + kept
-        print(f"{host}: links={len(links)} kept={kept}")
+        debug[host] = {"links": len(links), "found": found, "kept": kept}
+        print(host, debug[host])
     # Keep stories saved by earlier runs (feeds only show the newest posts), drop anything older than 48h.
     try:
         old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
@@ -314,7 +374,7 @@ def main():
     items.sort(key=lambda i: parse_dt(i["published"]) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
     print("trending stories:", sum(1 for i in items if i["trending"]))
     out = {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
-           "date_bd": str(today), "per_site": status, "items": items}
+           "date_bd": str(today), "per_site": status, "debug": debug, "items": items}
     json.dump(out, open("news.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("saved", len(items), "stories")
 
