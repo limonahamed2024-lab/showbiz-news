@@ -152,6 +152,17 @@ def section_pages(site):
             found.append(u)
     return found[:3]
 
+def in_section(u):
+    """ব্যবহারকারীর দেওয়া বিভাগের ভেতরের লিংক কি না (যেমন /literature-culture/films/...)।"""
+    sec = getattr(LOCAL, "section", "")
+    return bool(sec) and unquote(urlparse(u).path).startswith(sec + "/")
+
+def id_link(u):
+    """বিনোদন বিভাগের এলোমেলো আইডি-ওয়ালা খবরের লিংক, যেমন /news/entertainment/f923bd407b2b"""
+    path = unquote(urlparse(u).path).rstrip("/")
+    last = path.split("/")[-1]
+    return bool(re.fullmatch(r"(?=.*[0-9A-Z])[A-Za-z0-9]{10,}", last)) and (in_section(u) or bool(ENT_URL.search(path)))
+
 def listing_links(pages):
     links, d = [], diag()
     for page in pages:
@@ -166,9 +177,9 @@ def listing_links(pages):
             path = unquote(urlparse(u).path).rstrip("/")
             last = path.split("/")[-1]
             # খবরের লিংকে সাধারণত আইডি নম্বর বা লম্বা শিরোনাম থাকে
-            if JUNK_URL.search(path) or host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
+            if JUNK_URL.search(path) or host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20) or id_link(u)):
                 continue
-            (ent if ENT_URL.search(path) else other).append(u)
+            (ent if ENT_URL.search(path) or in_section(u) else other).append(u)
         for u in ent + other:
             if u not in links and u not in pages:
                 links.append(u)
@@ -209,7 +220,7 @@ def article_info(url):
         m = re.search(r'"articleSection"\s*:\s*\[?\s*"([^"]+)"', html)
         section = m.group(1) if m else ""
     # শুধু বিনোদন: লিংক, বিভাগ বা breadcrumb-এ প্রমাণ না থাকলে বাদ
-    if not (ENT_URL.search(unquote(urlparse(url).path)) or ENT_WORD.search(section) or ENT_WORD.search(crumbs(soup))):
+    if not (in_section(url) or ENT_URL.search(unquote(urlparse(url).path)) or ENT_WORD.search(section) or ENT_WORD.search(crumbs(soup))):
         reject("বিনোদন প্রমাণ হয়নি", url)
         return None
     return {"raw_date": raw, "title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").strip(),
@@ -360,7 +371,7 @@ def sitemap_entries(site):
                 d.setdefault(ch.tag.split("}")[-1], (ch.text or "").strip())
             u = d.get("loc", "")
             when = parse_dt(d.get("publication_date", ""))
-            if when and d.get("title") and ENT_URL.search(unquote(u)):
+            if when and d.get("title") and (ENT_URL.search(unquote(u)) or in_section(u)):
                 img = next((c.text.strip() for c in node.iter() if c.tag.endswith("image}loc") and c.text), None)
                 out.append({"title": d["title"], "url": u, "when": when, "image": img, "section": "", "summary": ""})
     return out
@@ -394,7 +405,7 @@ def feed_entries(site):
 def gnews_entries(site):
     p = urlparse(site)
     path = p.path.rstrip('/')
-    if not ENT_URL.search(unquote(path)):      # শুধু বিনোদন অংশেই খোঁজা
+    if not path:                               # বিভাগের লিংক না থাকলে বিনোদন অংশে খোঁজা
         path = "/entertainment"
     out = []
     # প্রথমে বিনোদন অংশে; কিছু না পেলে পুরো সাইটে বিনোদনের শব্দ দিয়ে
@@ -515,6 +526,7 @@ def collect(site, known, now):
     """একটি সাইটের গত ৪৮ ঘণ্টার বিনোদন খবর আনে।"""
     start = time.time()
     d = LOCAL.diag = {"errors": {}, "dead": {}, "pages_ok": [], "rejected": {}, "samples": {}, "no_curl": False}
+    LOCAL.section = unquote(urlparse(site).path).rstrip("/")
     pages = section_pages(site)
     links = listing_links(pages) if pages else []
     if not links:                                   # বিনোদন পাতার অন্য সম্ভাব্য ঠিকানা
