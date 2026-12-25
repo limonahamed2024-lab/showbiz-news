@@ -1,5 +1,5 @@
 {
   "risingbd.com": {"article_path": "^/entertainment/news/\\d+$"},
-  "bd-pratidin.com": {"article_path": "^/entertainment/\\d{4}/\\d{2}/\\d{2}/\\d+$"},
+  "bd-pratidin.com": {"max_links": 240, "article_path": "^/entertainment/\\d{4}/\\d{2}/\\d{2}/\\d+$"},
   "prothomalo.com": {"article_path": "^/entertainment/(?:[^/]+/)?(?!dhallywood$|television$)[a-z0-9]{10}$", "quintype_collection": "entertainment", "image_base": "https://media.prothomalo.com/"}
 }
