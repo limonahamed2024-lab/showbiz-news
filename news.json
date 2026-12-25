@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T08:00:09.003141+00:00",
+ "generated_at": "2026-12-25T08:47:17.142711+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
-  "risingbd.com": 16
+  "risingbd.com": 15
  },
  "items": [
   {
@@ -203,21 +203,6 @@
    "also": [],
    "trend_score": 0,
    "mw": []
-  },
-  {
-   "title": "অস্কারজয়ী পরিচালক ক্লিন্ট ইস্টউড মারা গেছেন",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUDA3SkRyT1V1N2FVdnJKeXVSZ1h3VFBsWmg0UVRmZ3JDWVVERjVTNkFoU0VQeDJYODZpUnVlUTh5UmlYT1FoNE45Q1Juc3Z2RVFIdUxfZjIzWUtubmRv0gFSQVVfeXFMTk9yUzNldGR4a3gyd1ZKYmt3U3FsZ25kVWlPdFMxTEI3UUd2WXprWk1ScW0tRDA4TlYyaVBiazBONmluVmxmWjluSTNEM2lLVkZJZw?oc=5",
-   "source": "risingbd.com",
-   "category": "হলিউড",
-   "image": null,
-   "published": "2026-12-23T08:04:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "মৃত্যু"
-   ]
   }
  ]
 }
