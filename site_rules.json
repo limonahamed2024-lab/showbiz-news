@@ -1,4 +1,5 @@
 {
+  "somoynews.com.bd": {"article_path": "^/news/entertainment/[0-9a-f]{12}$", "max_links": 150, "extra_pages": ["https://somoynews.com.bd/entertainment/film", "https://somoynews.com.bd/entertainment/drama", "https://somoynews.com.bd/entertainment/ott", "https://somoynews.com.bd/entertainment/music", "https://somoynews.com.bd/entertainment/entertainment-others"]},
   "risingbd.com": {"article_path": "^/entertainment/news/\\d+$"},
   "bd-pratidin.com": {"not_news_titles": ["শোবিজ"], "title_images": "news_images", "list_pages": ["https://www.bd-pratidin.com/entertainment", "https://www.bd-pratidin.com/entertainment-news"], "pages": 6, "follow": "^/entertainment-news/\\d{4}/\\d{2}/\\d{2}/\\d+$", "max_links": 240, "article_path": "^/entertainment(-news)?/\\d{4}/\\d{2}/\\d{2}/\\d+$"},
   "prothomalo.com": {"article_path": "^/entertainment/(?:[^/]+/)?(?!dhallywood$|television$)[a-z0-9]{10}$", "quintype_collection": "entertainment", "image_base": "https://media.prothomalo.com/"}

@@ -126,6 +126,11 @@ def bangla_date(text):
     nfc = lambda x: unicodedata.normalize("NFC", x)
     m = re.search(nfc(r"প্রকাশিত:\s*(\d{1,2}):(\d{2}),\s*(\d{1,2})\s+(\S+)\s+(\d{4})"), nfc(text))
     months = [nfc(x) for x in MONTHS]
+    # "প্রকাশ: মঙ্গলবার, ২২ ডিসেম্বর ২০২৬, ১৫:৫১" ধরন (সময় নিউজ)
+    s = re.search(nfc(r"প্রকাশ\s*:\s*[^,\d]+,\s*(\d{1,2})\s+(\S+)\s+(\d{4}),\s*(\d{1,2}):(\d{2})"), nfc(text))
+    if s and s.group(2) in months:
+        d, y, h, mi = (int(s.group(i)) for i in (1, 3, 4, 5))
+        return dt.datetime(y, months.index(s.group(2)) + 1, d, h, mi, tzinfo=BD).isoformat()
     if not m or m.group(4) not in months:
         return None
     h, mi, d, y = (int(m.group(i)) for i in (1, 2, 3, 5))
@@ -391,7 +396,7 @@ def main():
             found = quintype_news(site)
             links = [u for u, _ in found]
             if not any(e["when"] >= since() for _, e in found):
-                links = listing_links(section_pages(site))
+                links = listing_links(section_pages(site) + SITE_RULES.get(host, {}).get("extra_pages", []))
                 found = []
                 for u in links:
                     found.append((u, article_info(u)))
