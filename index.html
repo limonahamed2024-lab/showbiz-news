@@ -105,7 +105,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 <div class="wrap">
   <nav class="side" id="mainbtns" aria-label="Main views"></nav>
   <main>
-    <h2><button class="btn kwbtn" id="kwbtn" hidden>🔑 কিওয়ার্ড <b id="kwn">0</b></button>গত ৪৮ ঘণ্টা <span class="count" id="n24"></span></h2>
+    <h2><button class="btn kwbtn" id="kwbtn" hidden>🔑 কিওয়ার্ড <b id="kwn">0</b></button>গত ৩ দিন <span class="count" id="n24"></span></h2>
     <div class="grid" id="grid"></div>
   </main>
   <aside>
@@ -143,11 +143,11 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
   <div id="kwmsg" class="hint"></div>
 </div></div>
 <div class="panel" id="lostpanel" hidden><div class="pbox">
-  <div class="ph2"><h2>বাদ পড়া খবর <span class="count">(২৪–৪৮ ঘণ্টা আগের)</span></h2><button class="btn" id="lostclose">বন্ধ</button></div>
+  <div class="ph2"><h2>বাদ পড়া খবর <span class="count">(২৪ ঘণ্টার বেশি আগের)</span></h2><button class="btn" id="lostclose">বন্ধ</button></div>
   <div id="lostlist"></div>
 </div></div>
 <div class="panel" id="okpanel" hidden><div class="pbox">
-  <div class="ph2"><h2>পড়া শেষ <span class="count">(৪৮ ঘণ্টা থাকবে)</span></h2><button class="btn" id="okclose">বন্ধ</button></div>
+  <div class="ph2"><h2>পড়া শেষ <span class="count">(৩ দিন থাকবে)</span></h2><button class="btn" id="okclose">বন্ধ</button></div>
   <div id="oklist"></div>
 </div></div>
 <script>
@@ -162,8 +162,9 @@ function readDone(){try{var s=localStorage.getItem("bn_okwork");return s?(JSON.p
 function writeDone(){try{localStorage.setItem("bn_okwork",JSON.stringify(DONE))}catch(e){STORE_OK=false}}
 function reindex(){IDX={};for(var k in DONE){var it=DONE[k].item||{};IDX[k]=1;IDX[nu(it.url)]=1;var t=nt(it.title);if(t)IDX[t]=1}}
 function isDone(i){return !!(IDX[nu(i.url)]||IDX[i.url]||(nt(i.title)&&IDX[nt(i.title)]))}
+function since(){return (Math.floor((Date.now()+216e5)/864e5)-2)*864e5-216e5}
 function isFresh(i){return Date.now()-new Date(i.published)<=FRESH_HOURS*3600000}
-function prune(){DONE=readDone();var ch=false;for(var k in DONE){var p=new Date((DONE[k].item||{}).published);if(!isNaN(p)&&Date.now()-p>1728e5){delete DONE[k];ch=true}}if(ch)writeDone();reindex()}
+function prune(){DONE=readDone();var ch=false;for(var k in DONE){var p=new Date((DONE[k].item||{}).published);if(!isNaN(p)&&p<since()){delete DONE[k];ch=true}}if(ch)writeDone();reindex()}
 function markDone(i){DONE=readDone();DONE[nu(i.url)]={t:Date.now(),item:i};writeDone();reindex();render()}
 function undo(u){DONE=readDone();delete DONE[u];writeDone();reindex();render()}
 function tickBtn(i){var b=document.createElement("button");b.className="tick";b.textContent="✓";b.title="পড়া হয়েছে";b.setAttribute("aria-label","পড়া হয়েছে");
@@ -185,7 +186,7 @@ function renderOk(){
 function renderLost(list){
   $("lostn").textContent=list.length;
   var box=$("lostlist");box.textContent="";
-  if(!list.length){var e=document.createElement("div");e.className="empty";e.textContent="No stories from 24–48 hours ago.";box.appendChild(e);return}
+  if(!list.length){var e=document.createElement("div");e.className="empty";e.textContent="No older stories from the last 3 days.";box.appendChild(e);return}
   list.forEach(function(i){
     var a=document.createElement("a");a.className="fs";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
     a.appendChild(img(i.image,""));a.appendChild(tickBtn(i));
@@ -257,8 +258,8 @@ function render(){
   prune();setHH();$("kwbtn").hidden=(mode!=="Work");$("kwn").textContent=readKw().length;
   var vis=DATA.items.filter(pass);
   var H=3600000,age=function(i){return Date.now()-new Date(i.published)};
-  var recent=vis.filter(function(i){return age(i)<=48*H});
-  var old=vis.filter(function(i){return age(i)>24*H&&age(i)<=48*H})
+  var recent=vis.filter(function(i){return new Date(i.published)>=since()});
+  var old=vis.filter(function(i){return age(i)>24*H&&new Date(i.published)>=since()})
     .sort(function(a,b){return new Date(b.published)-new Date(a.published)});
   var all=recent.filter(function(i){return !isFresh(i)})
     .sort(function(a,b){return new Date(b.published)-new Date(a.published)});

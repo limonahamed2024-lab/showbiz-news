@@ -11,8 +11,8 @@ from bs4 import BeautifulSoup
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
       "Accept-Language": "bn-BD,bn;q=0.9,en;q=0.8"}
 BD = ZoneInfo("Asia/Dhaka")
-MAX_ARTICLES = 40
-KEEP_HOURS = 48
+MAX_ARTICLES = 80
+KEEP_DAYS = 3          # আজ + আগের দুই দিন (বাংলাদেশ সময়)
 ENT_URL = re.compile(r"entertainment|showbiz|binodon|glitz|বিনোদন|শোবিজ", re.I)
 ENT_WORD = re.compile(r"বিনোদন|শোবিজ|তারাঝিলমিল|ঢালিউড|ঢালিউড|বলিউড|হলিউড|টলিউড|টেলিভিশন|নাটক|চলচ্চিত্র|সিনেমা|সংগীত|সঙ্গীত|ওটিটি|entertainment|showbiz|glitz", re.I)
 
@@ -39,6 +39,10 @@ MOST_WORK = [(n, words(p)) for n, p in [
 
 def most_work(text):
     return [name for name, pat in MOST_WORK if re.search(pat, text, re.I)]
+
+def since():
+    first = dt.datetime.now(BD).date() - dt.timedelta(days=KEEP_DAYS - 1)
+    return dt.datetime.combine(first, dt.time.min, tzinfo=BD)
 
 def get(url):
     try:
@@ -274,7 +278,7 @@ def classify(text):
 def google_news(site):
     """সাইট সরাসরি ঢুকতে না দিলে Google News-এর প্রকাশ্য RSS থেকে শিরোনাম আনে (ছবি থাকে না)।"""
     p = urlparse(site)
-    q = quote(f"site:{host_of(site)}{p.path.rstrip('/')} when:2d")
+    q = quote(f"site:{host_of(site)}{p.path.rstrip('/')} when:3d")
     r = get(f"https://news.google.com/rss/search?q={q}&hl=bn&gl=BD&ceid=BD:bn")
     out = []
     if not r:
@@ -334,7 +338,7 @@ def main():
         for u in links:
             found.append((u, article_info(u)))
             time.sleep(0.3)
-        if not any(e and e["when"] and e["title"] and now - e["when"] <= dt.timedelta(hours=KEEP_HOURS) for _, e in found):
+        if not any(e and e["when"] and e["title"] and e["when"] >= since() for _, e in found):
             print("   direct fetch gave nothing, trying Google News")
             found = google_news(site)
         kept = 0
@@ -342,7 +346,7 @@ def main():
             if not e or not e["when"] or not e["title"]:
                 continue
             when = e["when"]
-            if now - when > dt.timedelta(hours=KEEP_HOURS) or when > now + dt.timedelta(hours=1):
+            if when < since() or when > now + dt.timedelta(hours=1):
                 continue
             if norm_url(u) in seen_urls:
                 continue
@@ -354,7 +358,7 @@ def main():
             kept += 1
         status[host] = status.get(host, 0) + kept
         print(f"{host}: links={len(links)} kept={kept}")
-    # Keep stories saved by earlier runs (feeds only show the newest posts), drop anything older than 48h.
+    # Keep stories saved by earlier runs (feeds only show the newest posts), drop anything from before the 3-day window.
     try:
         old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
     except Exception:
@@ -366,7 +370,7 @@ def main():
         w = parse_dt(o.get("published", ""))
         if not w or not o.get("url") or norm_url(o["url"]) in seen_urls:
             continue
-        if now - w > dt.timedelta(hours=KEEP_HOURS):
+        if w < since():
             continue
         seen_urls.add(norm_url(o["url"]))
         items.append(o)
