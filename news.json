@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T09:42:36.659137+00:00",
+ "generated_at": "2026-12-25T09:53:33.982625+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
-  "risingbd.com": 15
+  "risingbd.com": 20
  },
  "items": [
   {
@@ -198,6 +198,73 @@
    "category": "ওটিটি",
    "image": null,
    "published": "2026-12-23T11:43:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ক্লিন্ট ইস্টউডের সিনেমার ১০ জনপ্রিয় সংলাপ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sOUlQd2FLUEVCZTZlSFhOamVNT09jMVVxODRtdE91Z1JCT2dGSy1QUWItZ2RrVzdTUFQwcTZ0RWRlLVFUWklzdTZuOUUzR0FDNWxZRWFCZ0ZLWnM2VE9Z0gFSQVVfeXFMTUxUaTVwSXRYNnVkX2M2WWFtVnVJOEhBM1JLNjNDN0VSOTlRa0NCWHJFMkFqNVcyblVqNUE2TnZQQXhFLXYxNERJaFBtV29SWFFBdw?oc=5",
+   "source": "risingbd.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-23T09:42:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অস্কারজয়ী পরিচালক ক্লিন্ট ইস্টউড মারা গেছেন",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUDA3SkRyT1V1N2FVdnJKeXVSZ1h3VFBsWmg0UVRmZ3JDWVVERjVTNkFoU0VQeDJYODZpUnVlUTh5UmlYT1FoNE45Q1Juc3Z2RVFIdUxfZjIzWUtubmRv0gFSQVVfeXFMTk9yUzNldGR4a3gyd1ZKYmt3U3FsZ25kVWlPdFMxTEI3UUd2WXprWk1ScW0tRDA4TlYyaVBiazBONmluVmxmWjluSTNEM2lLVkZJZw?oc=5",
+   "source": "risingbd.com",
+   "category": "হলিউড",
+   "image": null,
+   "published": "2026-12-23T08:04:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "৫৩ দেশের ২২৬ সিনেমা নিয়ে ঢাকায় ৫ দিনের চলচ্চিত্র উৎসব",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HYmFoUUdsOFpJSUt4LTNyYTltRzd1M1UxanJJVVNDM1I1YzlPTktvSkx1eHJpV0F6bXZBc1hDQkpXNGduMXBxdXV1NGYya1BjMElySVJsRnNXUTV2ZXY40gFSQVVfeXFMT3JJWUVMZDlpbGFMdFd5WFlETk0zR2o5QVJZWmdFUGJ6LXhNLWE5aHhfcl9tMWJJNXliN0tEdVFTdHk1cnlVakRHUXNhalJYdXBkZw?oc=5",
+   "source": "risingbd.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-23T07:26:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কান্নার সময় চেহারা নিয়ে কটাক্ষ—মুখ খুললেন মামিথা",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pN2VGZU5tbnVzcERUX25NUmdwNWtSR3pRRkVRXzU2dzJnZFhJbVVwenpCUFJPQ2cza3FNR0JhTjJOSExCY1ZwTFoyclpVWkQ3R3dsYm9uSHpseFdrLWhF0gFSQVVfeXFMTUw3R0FOLVR0QUFsMU5RZDVCZl9iOWNmTktGdDJhWXZuczdUeXFRNkRJR2dmR2xKQWZzQnpBVnpQN0l6Tm9HamZhSjhfdU5mUm9XQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.toQDmzusf95Icp6QiI52cw&pid=News",
+   "published": "2026-12-23T07:04:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "চেনা ছক ভাঙা দক্ষিণের ১০ সিনেমা",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tRHNBSFBabVVvZzB0cUQ1bVZnV2NDMldwWVJNc29sUURtOHNFNl9odWRVN3JNY3FDWXVYdDRLRFh4dlAyYzNFeEZmTWFvdHY1MTN5MlM0MTN1UnV3N2Fv0gFSQVVfeXFMTzRsOTVhNXVFX2pITnJvU3FoMFdITzZ0T24wTGNnLWIwNHhaWDNJN3FBeVRqQ283VEtNTzRSQWtpU050d1BvNFpsNGxJN2NJWVVWdw?oc=5",
+   "source": "risingbd.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-23T03:00:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
