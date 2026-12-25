@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T12:43:27.083463+00:00",
+ "generated_at": "2026-12-25T12:50:00.300941+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
-  "risingbd.com": 0,
+  "risingbd.com": 21,
   "prothomalo.com": 38,
   "bd-pratidin.com": 33,
-  "somoynews.com.bd": 11
+  "somoynews.com.bd": 13
  },
  "items": [
   {
@@ -807,19 +807,6 @@
    "mw": []
   },
   {
-   "title": "বিদায় কিংবদন্তি ক্লিন্ট ইস্টউড",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oOUJSYlBwaUhxc2ZLd2ZVMkhyWl9KTFVkRVViMG9MLXZ1S1NZVVc5NzV0YWFXRUlwVG1Yb1dSMTdETG1Dc0dMNU9vNW1kZTFiS3R3dVQyWGNMU3BtUUxpUktrZFhJTkU0VFhDbF9yemRqQ0E?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-23T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "ভাইরাল শৈশবের ছবি, চার হাজার কোটি টাকার মালিক এই গায়িকা",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzc0xRNjFLbTRfcURkTHhjM1hoUVRrdlJwNldMODB3Wmc4VmctTHhjd1JjTERudmVodzJIN2ZBTUNQeWUzRWxYdG9xT2lBUzNaQ1BaeE5WdFNMTW1SZ0tPam13YVNodGPSAXRBVV95cUxNcjlOZGpUTkxubHFtY2NnUFNISUZyWTFwempYdWx4bk41dnlRQXk5LWVKNDZqR3BfeUFNa290bW82MGhFN1U3dG96UzhqcVZzNnJGTlpHbEZRZFYwNUE5aVA4WUlJanhlUW8xZXdJMWY3dXRJag?oc=5",
    "source": "prothomalo.com",
@@ -878,6 +865,19 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.kj_G7Eqwa5l2y4JwTnVS2Q&pid=News",
    "published": "2026-12-23T13:35:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বাংলাদেশে ২৪ ডিসেম্বর মুক্তি পাচ্ছে না শাহরুখের ‘কিং’",
+   "url": "https://somoynews.com.bd/news/entertainment/83a96b3b5b41",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/22-1798029969.jpg",
+   "published": "2026-12-23T12:47:27+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1175,34 +1175,6 @@
    "mw": []
   },
   {
-   "title": "মারা গেছেন অস্কারজয়ী কিংবদন্তি অভিনেতা ক্লিন্ট ইস্টউড",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xX0JZOUlSajcwaU1Ra19WSlpmQ0tfRklGSUk4UnVGYkY0LXVvSEE1OUcwc2FpNUoxcE56T25NUE5SMkk0Zmo0bk5GUTNjWmNxdjlMbS1pQS1ybDV4bER0RVhWTnRNLWloeXMxVg?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "হলিউড",
-   "image": null,
-   "published": "2026-12-23T03:21:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "মৃত্যু"
-   ]
-  },
-  {
-   "title": "হলিউডের ‘নামহীন বন্দুকবাজ’ থেকে অস্কারজয়ী নির্মাতা, বিদায় ক্লিন্ট ইস্টউড",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Td0JtbjV4bXhLVzN1OW5zejg3a1pneENEekhjbUZYdy02TEQ1SzdZTmdja1g2NmE4ZnpyM0lOZUt1Ml9wZmFWOXB3WW5jb0dmRjBXT2QwZkxzRU9RcS15cjFwTFNFaG9IRENWTEJB0gF7QVVfeXFMT2pFN1ZULXpvMlFIS1VEbFlHNFROM0J2RGZSVDNRZ1VVdV85RWR3STZMTV9rQ09ITWl6YndfT2N2TERDNGRiYW1zT0V2Zk5BY3FlQ0pNaVB0dUNZMjFxb0xRQ3RTN0FjcnNqLXpUVUh6MFZVN2pDU0dNTjJj?oc=5",
-   "source": "prothomalo.com",
-   "category": "হলিউড",
-   "image": null,
-   "published": "2026-12-23T03:05:42+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "চেনা ছক ভাঙা দক্ষিণের ১০ সিনেমা",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tRHNBSFBabVVvZzB0cUQ1bVZnV2NDMldwWVJNc29sUURtOHNFNl9odWRVN3JNY3FDWXVYdDRLRFh4dlAyYzNFeEZmTWFvdHY1MTN5MlM0MTN1UnV3N2Fv0gFSQVVfeXFMTzRsOTVhNXVFX2pITnJvU3FoMFdITzZ0T24wTGNnLWIwNHhaWDNJN3FBeVRqQ283VEtNTzRSQWtpU050d1BvNFpsNGxJN2NJWVVWdw?oc=5",
    "source": "risingbd.com",
@@ -1214,6 +1186,25 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "মারা গেছেন অস্কারজয়ী কিংবদন্তি তারকা ক্লিন্ট ইস্টউড",
+   "url": "https://somoynews.com.bd/news/entertainment/94765b80b4f2",
+   "source": "somoynews.com.bd",
+   "category": "হলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/2365222222-1797993475.jpg",
+   "published": "2026-12-23T02:33:13+00:00",
+   "trending": true,
+   "trend_term": "4টি সাইটে",
+   "also": [
+    "bd-pratidin.com",
+    "prothomalo.com",
+    "risingbd.com"
+   ],
+   "trend_score": 4000,
+   "mw": [
+    "মৃত্যু"
+   ]
   },
   {
    "title": "১০ কোটি বাজেটে আয় ২৩৫ কোটি! বছরের চমকে দেওয়া দক্ষিণি সিনেমা",
