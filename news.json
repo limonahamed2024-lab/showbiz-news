@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T12:20:36.346007+00:00",
+ "generated_at": "2026-12-25T12:28:59.452422+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
   "risingbd.com": 21,
   "prothomalo.com": 38,
-  "bd-pratidin.com": 32
+  "bd-pratidin.com": 33
  },
  "items": [
   {
@@ -793,19 +793,6 @@
    "category": "বলিউড",
    "image": null,
    "published": "2026-12-23T14:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "শোবিজ",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNFMxdTdaQzlUWGZQUnZKMnZ4R2E5ZjE0SnBPbTIwQ2xYWjNZS0tTak56QUhMTUExdUl0WmxEOEU2aXdWTlJMRXZHNWNxYXBnczB3VkxLeEZUYzlaRDNNZWVCbWhSckk?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-23T14:06:31+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
