@@ -201,9 +201,12 @@ function img(url,cls){
   if(!url){var d=document.createElement("div");d.className=cls+" ph im";return d}
   var i=document.createElement("img");i.className=cls;i.loading="lazy";i.referrerPolicy="no-referrer";i.src=url;
   i.onerror=function(){i.replaceWith(img("",cls))};return i}
+// হাতে বসানো ছবি: কোনো খবরের ছবি না এলে "শিরোনাম":"ছবির লিংক" এখানে যোগ করুন
+var IMAGE_FIX={"চেনা ছক ভাঙা দক্ষিণের ১০ সিনেমা":"https://cdn.risingbd.com/media/imgAll/2026December/movie-top-2612221014.jpg"};
+function fixImages(items){items.forEach(function(i){if(i.image)return;for(var t in IMAGE_FIX){if(String(i.title).indexOf(t)===0)i.image=IMAGE_FIX[t]}})}
 function load(){
   $("stat").textContent="Loading…";
-  fetch("news.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){DATA=d;if(!pressing)render()})
+  fetch("news.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){DATA=d;fixImages(d.items);if(!pressing)render()})
   .catch(function(){$("stat").textContent="news.json লোড হয়নি"})}
 var KW=null;
 function readKw(){if(KW)return KW;try{var a=JSON.parse(localStorage.getItem("bn_workkw")||"[]");return Array.isArray(a)?a:[]}catch(e){return[]}}
