@@ -438,6 +438,9 @@ def main():
             continue
         seen_urls.add(norm_url(o["url"]))
         items.append(o)
+    # বিভাগ-পাতার নাম (যেমন "শোবিজ") খবর নয়; site_rules.json-এ সাইট অনুযায়ী লেখা থাকে
+    items = [i for i in items
+             if i["title"].strip() not in SITE_RULES.get(i["source"], {}).get("not_news_titles", [])]
     for site in sites:
         add_images(items, site["url"] if isinstance(site, dict) else site)
     items = dedupe(items)   # same story on 2 sites: only the earliest-published copy stays
