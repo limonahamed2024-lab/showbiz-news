@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:36:09.274228+00:00",
+ "generated_at": "2026-12-25T23:30:39.884255+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
   "risingbd.com": 14,
@@ -7,7 +7,7 @@
   "bd-pratidin.com": 27,
   "somoynews.com.bd": 10,
   "jamuna.tv": 2,
-  "atnnewstv.com": 0
+  "atnnewstv.com": 8
  },
  "items": [
   {
@@ -1010,11 +1010,12 @@
    "image": null,
    "published": "2026-12-23T23:48:59+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "atnnewstv.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -1031,8 +1032,8 @@
    "mw": []
   },
   {
-   "title": "বিদায় কিংবদন্তি ক্লিন্ট ইস্টউড",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oOUJSYlBwaUhxc2ZLd2ZVMkhyWl9KTFVkRVViMG9MLXZ1S1NZVVc5NzV0YWFXRUlwVG1Yb1dSMTdETG1Dc0dMNU9vNW1kZTFiS3R3dVQyWGNMU3BtUUxpUktrZFhJTkU0VFhDbF9yemRqQ0E?oc=5",
+   "title": "আনকাট সেন্সর পেল ‘যাযাবর’",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wVlBmdmxhX0tSUXR0T1poVEJJNmROdEpvRmQtTTc4V2RPdmFfS3ZwVVJZLW9RYmc0Y2pGbWNsdEt5WWNxdUZNbXcwRzRFNFBPSl9KcTlMLWJITWtFbzd6QmRPNE01T1ljQ1RZcjNrOGJtTFE?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
@@ -1044,8 +1045,8 @@
    "mw": []
   },
   {
-   "title": "আনকাট সেন্সর পেল ‘যাযাবর’",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wVlBmdmxhX0tSUXR0T1poVEJJNmROdEpvRmQtTTc4V2RPdmFfS3ZwVVJZLW9RYmc0Y2pGbWNsdEt5WWNxdUZNbXcwRzRFNFBPSl9KcTlMLWJITWtFbzd6QmRPNE01T1ljQ1RZcjNrOGJtTFE?oc=5",
+   "title": "বিদায় কিংবদন্তি ক্লিন্ট ইস্টউড",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oOUJSYlBwaUhxc2ZLd2ZVMkhyWl9KTFVkRVViMG9MLXZ1S1NZVVc5NzV0YWFXRUlwVG1Yb1dSMTdETG1Dc0dMNU9vNW1kZTFiS3R3dVQyWGNMU3BtUUxpUktrZFhJTkU0VFhDbF9yemRqQ0E?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
