@@ -167,7 +167,8 @@ def article_info(url):
         return None
     return {"title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").split("|")[0].strip(),
             "url": url, "when": parse_dt(raw) if raw else None, "image": meta("og:image", "twitter:image"),
-            "section": section, "summary": (meta("og:description", "description") or "")[:300]}
+            "section": section, "summary": (meta("og:description", "description") or "")[:300],
+            "related": [urljoin(url, a["href"]).split("#")[0].split("?")[0] for a in soup.find_all("a", href=True)]}
 
 # ---------- Shared ----------
 STOP = set("এবং কিন্তু থেকে জন্য নিয়ে করে করা করলেন করেছেন হয়ে হলো হলেন হবে ছিল আছে তার তিনি এই সেই যে যা কী কেন কবে আর না নতুন এবার যখন সঙ্গে সাথে পর আগে বলে বললেন জানালেন অভিনেতা অভিনেত্রী তারকা".split())
@@ -398,8 +399,17 @@ def main():
             if not any(e["when"] >= since() for _, e in found):
                 links = listing_links(section_pages(site) + SITE_RULES.get(host, {}).get("extra_pages", []))
                 found = []
-                for u in links:
-                    found.append((u, article_info(u)))
+                rule = SITE_RULES.get(host, {})
+                queued = set(links)
+                for u in links:                       # crawl_related থাকলে তালিকাটি চলার মধ্যে বড় হয়
+                    e = article_info(u)
+                    found.append((u, e))
+                    if rule.get("crawl_related") and e and e["when"] and e["when"] >= since():
+                        for r in e.get("related", []):
+                            if (r not in queued and len(links) < rule.get("max_links", MAX_ARTICLES)
+                                    and host_of(r) == host and re.match(rule["article_path"], urlparse(r).path)):
+                                queued.add(r)
+                                links.append(r)
                     time.sleep(0.3)
             if not any(e and e["when"] and e["title"] and e["when"] >= since() for _, e in found):
                 print("   direct fetch gave nothing, trying Google News")
