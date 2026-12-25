@@ -110,7 +110,8 @@ def listing_links(pages):
             rule = SITE_RULES.get(host_of(u), {}).get("article_path")
             if rule and not re.match(rule, path):
                 continue
-            if host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
+            # বিশেষ নিয়ম থাকলে সেটিই চূড়ান্ত; না থাকলে সাধারণ নিয়ম
+            if host_of(u) != host_of(page) or not (rule or re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
                 continue
             (ent if ENT_URL.search(path) else other).append(u)
         for u in ent + other:

@@ -336,11 +336,11 @@ function dropdown(){
     if(count!=null){var n=document.createElement("b");n.textContent=count;x.appendChild(n)}
     x.onclick=function(e){e.stopPropagation();fn()};m.appendChild(x)}
   item("সব উৎস",DATA.items.length,src==="All",function(){src="All";ddOpen=false;render()});
-  // বাম ক্লিক: সাইটটি নতুন ট্যাবে খোলে। ডান ক্লিক: মূল পেজে শুধু সেই সাইটের খবর।
+  // বাম ক্লিক: মূল পেজে শুধু সেই সাইটের খবর। ডান ক্লিক: সাইটটি নতুন ট্যাবে খোলে।
   Object.keys(DATA.per_site).forEach(function(s){
-    item(s,c[s]||0,src===s,function(){window.open(SITE_URL[s]||"https://"+s,"_blank","noopener,noreferrer");ddOpen=false;render()});
-    var x=m.lastChild;x.title="বাম ক্লিক: সাইট খুলুন · ডান ক্লিক: শুধু এই সাইটের খবর";
-    x.oncontextmenu=function(e){e.preventDefault();e.stopPropagation();src=s;ddOpen=false;render()}});
+    item(s,c[s]||0,src===s,function(){src=s;ddOpen=false;render()});
+    var x=m.lastChild;x.title="বাম ক্লিক: শুধু এই সাইটের খবর · ডান ক্লিক: সাইট খুলুন";
+    x.oncontextmenu=function(e){e.preventDefault();e.stopPropagation();window.open(SITE_URL[s]||"https://"+s,"_blank","noopener,noreferrer");ddOpen=false;render()}});
   pendSites().filter(function(h){return !(h in DATA.per_site)}).forEach(function(h){item(h+" (waiting for update)",null,false,function(){},"pend")});
   item("＋ নতুন ওয়েবসাইট",null,false,function(){ddOpen=false;render();openAdd()},"add");
   w.appendChild(m);return w}
