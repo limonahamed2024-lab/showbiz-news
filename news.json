@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-25T12:28:59.452422+00:00",
+ "generated_at": "2026-12-25T12:42:50.634769+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
-  "risingbd.com": 21,
+  "risingbd.com": 0,
   "prothomalo.com": 38,
-  "bd-pratidin.com": 33
+  "bd-pratidin.com": 33,
+  "somoynews.com.bd": 11
  },
  "items": [
   {
@@ -55,10 +56,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T10:31:04+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -71,7 +74,7 @@
    "trending": true,
    "trend_term": "প্রেম",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -107,6 +110,19 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T09:03:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কঙ্গনার ‘কুইন’ খেতাব পাওয়ার পর যে বার্তা দিলেন শ্রদ্ধা",
+   "url": "https://somoynews.com.bd/news/entertainment/b2b29b020941",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/523633-1798187954.jpg",
+   "published": "2026-12-25T08:40:42+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -324,6 +340,32 @@
    "mw": []
   },
   {
+   "title": "‘পাঠান প্রো ম্যাক্স’ শাহরুখের ‘কিং’, অ্যাকশন আর আবেগে জমজমাট সিনেমা",
+   "url": "https://somoynews.com.bd/news/entertainment/cfaa34243fcf",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/222-1798140769.jpg",
+   "published": "2026-12-24T19:34:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মুক্তির প্রথম দিনেই আলোচনায় ‘কিং’, শাহরুখ-সুহানার অভিনয়ে মুগ্ধ দর্শক",
+   "url": "https://somoynews.com.bd/news/entertainment/9020da2ec477",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/22-1798138236.jpg",
+   "published": "2026-12-24T18:51:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "প্রশ্ন তুলেছেন মামিথা বাইজু",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vclpUSjFNV29heU1jM3ZBT1hIUkFEZTZ6a19DTGtiOEtVRHEtSTVWSTVWczdybHBjdy1QTDdiXzYzcTdhOW1QbWdoRy1aemJaUVh4RDNyeUdQbU03cXZ2UGw2Tk5QaUVsZ1JLTWlEVzZLQms?oc=5",
    "source": "bd-pratidin.com",
@@ -382,6 +424,19 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.LCiFAbrncdnwC6Zm4N63tg&pid=News",
    "published": "2026-12-24T14:20:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সানি লিওনকে হুমকি, বলিউডে আতঙ্ক",
+   "url": "https://somoynews.com.bd/news/entertainment/47fc09703f86",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/236332333-1798118910.jpg",
+   "published": "2026-12-24T13:30:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -529,10 +584,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-24T07:46:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -702,10 +759,12 @@
    "category": "বলিউড",
    "image": null,
    "published": "2026-12-23T23:48:59+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -800,6 +859,19 @@
    "mw": []
   },
   {
+   "title": "ঢাকা বিশ্ববিদ্যালয়ে হতে যাচ্ছে ‘সঞ্জীব উৎসব’",
+   "url": "https://somoynews.com.bd/news/entertainment/f8e0354eefc9",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/1-1798035470.jpg",
+   "published": "2026-12-23T14:19:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "অ্যাভেঞ্জার্সের দাপটের মাঝে বড়দিনে নতুন চমক ‘জুমানজি’",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50VFBOT25BcV80VkxPdG4tWUprTFBZZ2lSU19wQnVqclpfZEpSQkRDZ3pfMV8zYTJNRTk5Nkkydm5Bdnl4bmgyTXVIa0E5eEw1b19uSUJJMVFXSW1SandN0gFSQVVfeXFMTXZHQThySFhFbUhZM1ZVSGtFRExWeXNOR3UzQktqMkNDOEQ1TllJZncya2ZXVEZhaWZLdFZsNk9nbFRYcHFoWVVqWlU3OVVmTHpnZw?oc=5",
    "source": "risingbd.com",
@@ -839,6 +911,21 @@
    "mw": []
   },
   {
+   "title": "ডাকাতিয়া বাঁশি: তিন ডাকাত ভাইয়ের জীবনে সুন্দরী ক্যামেলিয়া",
+   "url": "https://somoynews.com.bd/news/entertainment/d043a78e89f3",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/62-1798028850.jpg",
+   "published": "2026-12-23T12:29:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "হারিয়ে যাওয়া তারা",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RTUpZUUdvaEtMV1VLaFVTRURCR29xdlBLVzZEU3BheTRic3p1WThIMktLS2NUcDFGZmF2OXYyOENVekVLQmg4SE9YeGRrQzdEeEJOVHBRaUtka2QwVlhZ0gFSQVVfeXFMTmg3X1R1enZyREtWc21TdWNLcV9UdURzV3g0RjFfZzU0NmZITjR5TmZzajJST3JiZTh3YjZheHpWUWJLcjJnUlBNbXFDbWxqWWVKZw?oc=5",
    "source": "risingbd.com",
@@ -871,6 +958,19 @@
    "category": "ঢালিউড",
    "image": null,
    "published": "2026-12-23T11:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "লন্ডনের আলোকোজ্জ্বল রাস্তায় নজর কাড়লেন পূর্ণিমা",
+   "url": "https://somoynews.com.bd/news/entertainment/17b97ce11aab",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/545-1798024426.jpg",
+   "published": "2026-12-23T11:17:59+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1036,6 +1136,19 @@
    "mw": []
   },
   {
+   "title": "দক্ষিণ কোরিয়ার ‘কে-হিপহপ কালচার অ্যাওয়ার্ডস’ পেলেন বাংলাদেশের নৃত্যশিল্পী মোফাসসাল আলিফ",
+   "url": "https://somoynews.com.bd/news/entertainment/591d51a3c7b8",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/333-1798003705.jpg",
+   "published": "2026-12-23T05:30:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "ব্যাংককের মন্দিরে থাই পোশাকে প্যারিস হিলটনের সন্তানদের ছবি ভাইরাল",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PcnpMTmRPbDdvOVVPRjcwckFuLWtNZ2FDcGMyZHJaa0x5LVdjOXdVclZJWjNWMFJfbVp4c1k5ZUlhemJiNHRaYjJoYzN5bmhoZGhXQndudVBUc1ZvNXpVVERHLTJUcEtFWTJVbg?oc=5",
    "source": "bd-pratidin.com",
@@ -1083,12 +1196,10 @@
    "category": "হলিউড",
    "image": null,
    "published": "2026-12-23T03:05:42+00:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "risingbd.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
