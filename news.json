@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:40:09.502045+00:00",
+ "generated_at": "2026-12-25T17:33:26.388420+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
   "risingbd.com": 23,
@@ -7,7 +7,7 @@
   "bd-pratidin.com": 35,
   "somoynews.com.bd": 19,
   "jamuna.tv": 7,
-  "atnnewstv.com": 0
+  "atnnewstv.com": 11
  },
  "items": [
   {
@@ -945,11 +945,12 @@
    "image": null,
    "published": "2026-12-23T23:48:59+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "atnnewstv.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -1489,7 +1490,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mU2JKMzl4Rmd2M1JpWXUyTDFJUS04SUFaTVFIN1VhNGo2Z0FLa1dDVHltNng5NFVGblR3RzRFN0l0a2pkeXY1OFdjSEhvRTU5MldzTG1KMnpDWnA5RHpfZDlKUXpjRm_SAXRBVV95cUxNMGdxRXlRWFh0bFd2eVNIWWNGN3pDeW1mNGNzeXNYSGU3X3M4VWFvSktpNFZnNkdjZTFLUk83dGFKeEx4UXg4VHZzcFJvODg0SmV0aFRpZGk0VEdlZlRERDQyTmtMNE5VdTUxZC11MlhvUkd2bQ?oc=5",
    "source": "prothomalo.com",
    "category": "গান",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.5ImjLVWBjbuJsykzjQo2Zg&pid=News",
    "published": "2026-12-23T04:00:00+00:00",
    "trending": false,
    "trend_term": null,
