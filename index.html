@@ -91,6 +91,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 .kwbtn{margin-right:8px;background:var(--accent2)!important}
 .sup{padding:6px 10px 8px;margin-bottom:4px;border-bottom:1px solid var(--line);color:var(--muted);font-size:12px}
 @media(max-width:980px){.wrap{grid-template-columns:minmax(0,1fr)}aside{order:-1}.side{order:-2;position:static;flex-direction:row}.mainbtn{text-align:center}}
+.ph{display:flex;align-items:center;justify-content:center}.ph::after{content:"ছবি পাওয়া যায়নি";font-size:11px;opacity:.55;text-align:center}
 </style></head><body>
 <header>
   <div class="top">
@@ -182,7 +183,7 @@ function renderOk(){
     var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+ago(i.published);d.appendChild(m);
     a.appendChild(d);row.appendChild(a);
     var u=document.createElement("button");u.className="undo";u.textContent="ফেরত";u.onclick=function(){undo(k)};row.appendChild(u);
-    box.appendChild(row)})}
+    box.appendChild(row)});}
 function renderLost(list){
   $("lostn").textContent=list.length;
   var box=$("lostlist");box.textContent="";
@@ -199,7 +200,7 @@ function chip(label,cls,on,fn){var b=document.createElement("button");b.classNam
 function img(url,cls){
   if(!url){var d=document.createElement("div");d.className=cls+" ph im";return d}
   var i=document.createElement("img");i.className=cls;i.loading="lazy";i.referrerPolicy="no-referrer";i.src=url;
-  i.onerror=function(){i.style.visibility="hidden"};return i}
+  i.onerror=function(){i.replaceWith(img("",cls))};return i}
 function load(){
   $("stat").textContent="Loading…";
   fetch("news.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){DATA=d;if(!pressing)render()})

@@ -40,8 +40,8 @@ MOST_WORK = [(n, words(p)) for n, p in [
 def most_work(text):
     return [name for name, pat in MOST_WORK if re.search(pat, text, re.I)]
 
-def since():
-    first = dt.datetime.now(BD).date() - dt.timedelta(days=KEEP_DAYS - 1)
+def since(days=KEEP_DAYS):
+    first = dt.datetime.now(BD).date() - dt.timedelta(days=days - 1)
     return dt.datetime.combine(first, dt.time.min, tzinfo=BD)
 
 def get(url):
