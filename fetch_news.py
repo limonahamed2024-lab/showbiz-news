@@ -140,6 +140,13 @@ def bangla_date(text):
     if s and s.group(2) in months:
         d, y, h, mi = (int(s.group(i)) for i in (1, 3, 4, 5))
         return dt.datetime(y, months.index(s.group(2)) + 1, d, h, mi, tzinfo=BD).isoformat()
+    # যমুনার পাতায় আগে "প্রিন্ট: আজকের তারিখ" থাকে, তাই "প্রকাশ:" লেখা তারিখটি আগে খোঁজা হয়
+    ampm = r"(\d{1,2})\s+(\S+)\s+(\d{4}),\s*(\d{1,2}):(\d{2})\s*(এএম|পিএম)"
+    j = re.search(nfc(r"প্রকাশ\s*:\s*" + ampm), nfc(text)) or re.search(nfc(ampm), nfc(text))
+    if not m and j and j.group(2) in months:
+        d, y, h, mi = (int(j.group(i)) for i in (1, 3, 4, 5))
+        h = h % 12 + (12 if j.group(6) == nfc("পিএম") else 0)
+        return dt.datetime(y, months.index(j.group(2)) + 1, d, h, mi, tzinfo=BD).isoformat()
     if not m or m.group(4) not in months:
         return None
     h, mi, d, y = (int(m.group(i)) for i in (1, 2, 3, 5))
@@ -367,6 +374,48 @@ def quintype_news(site):
     print(f"   collection {slug}: {len(out)} stories")
     return out
 
+def feed_time(s):
+    """এটিএন-এর ডেটায় তারিখ "দিন/মাস/বছর ঘণ্টা:মিনিট" ধরনে থাকে।"""
+    m = re.match(r"\s*(\d{1,2})/(\d{1,2})/(\d{4})\s+(\d{1,2}):(\d{2})", s)
+    if not m:
+        return parse_dt(s)
+    d, mo, y, h, mi = map(int, m.groups())
+    try:
+        return dt.datetime(y, mo, d, h, mi, tzinfo=BD)
+    except ValueError:
+        return None
+
+def feed_news(site):
+    """json_feed নিয়ম থাকলে সাইটের বিনোদন ডেটা-ফাইল থেকে খবর (এটিএন নিউজ)।"""
+    f = SITE_RULES.get(host_of(site), {}).get("json_feed")
+    r = get(f["url"]) if f else None
+    if not r:
+        return []
+    try:
+        posts = r.json()["posts"]
+        posts = list(posts.values()) if isinstance(posts, dict) else posts
+    except Exception as e:
+        print("   feed পড়া যায়নি:", e)
+        return []
+    out = []
+    for p in posts:
+        url = f["link"] + str(p["post_id"])
+        when = feed_time(str(p.get("publish_time") or ""))
+        if not when:
+            info = article_info(url)
+            when = info and info["when"]
+        if p.get("title") and when:
+            out.append((url, {"title": p["title"].strip(), "when": when, "section": "বিনোদন", "summary": "",
+                              "image": f["image"] + p["img_path"] if p.get("img_path") else None}))
+    print(f"   feed: {len(posts)} posts, {len(out)} used")
+    return out
+
+def more_pages(site):
+    lm = SITE_RULES.get(host_of(site), {}).get("load_more")
+    r = get(site) if lm else None
+    m = re.search(lm["pattern"], r.text) if r else None
+    return [f"{m[1]}{p}{m[2]}{m[3]}" for p in range(1, lm["pages"] + 1)] if m else []
+
 def add_images(items, site):
     """ছবি নেই এমন খবরের জন্য Bing News-এর প্রকাশ্য RSS থেকে থাম্বনেইল মেলায় (সব খবরে না-ও পাওয়া যেতে পারে)।"""
     host = host_of(site)
@@ -403,10 +452,10 @@ def main():
             site = site["url"]
         try:
             host = host_of(site)
-            found = quintype_news(site)
+            found = quintype_news(site) or feed_news(site)
             links = [u for u, _ in found]
-            if not any(e["when"] >= since() for _, e in found):
-                links = listing_links(section_pages(site) + SITE_RULES.get(host, {}).get("extra_pages", []))
+            if not SITE_RULES.get(host, {}).get("json_feed") and not any(e["when"] >= since() for _, e in found):
+                links = listing_links(section_pages(site) + SITE_RULES.get(host, {}).get("extra_pages", []) + more_pages(site))
                 found = []
                 rule = SITE_RULES.get(host, {})
                 queued = set(links)

@@ -1,6 +1,57 @@
 {
-  "somoynews.com.bd": {"article_path": "^/news/entertainment/[0-9a-f]{12}$", "max_links": 300, "link_pattern": "/news/entertainment/[0-9a-f]{12}", "extra_pages": ["https://somoynews.com.bd/news-sitemap.xml", "https://somoynews.com.bd/rss.xml", "https://somoynews.com.bd/entertainment/film", "https://somoynews.com.bd/entertainment/drama", "https://somoynews.com.bd/entertainment/ott", "https://somoynews.com.bd/entertainment/music", "https://somoynews.com.bd/entertainment/entertainment-others", "https://somoynews.com.bd/latest", "https://somoynews.com.bd/most-read"], "crawl_related": true},
-  "risingbd.com": {"article_path": "^/entertainment/news/\\d+$"},
-  "bd-pratidin.com": {"not_news_titles": ["শোবিজ"], "title_images": "news_images", "list_pages": ["https://www.bd-pratidin.com/entertainment", "https://www.bd-pratidin.com/entertainment-news"], "pages": 6, "follow": "^/entertainment-news/\\d{4}/\\d{2}/\\d{2}/\\d+$", "max_links": 240, "article_path": "^/entertainment(-news)?/\\d{4}/\\d{2}/\\d{2}/\\d+$"},
-  "prothomalo.com": {"article_path": "^/entertainment/(?:[^/]+/)?(?!dhallywood$|television$)[a-z0-9]{10}$", "quintype_collection": "entertainment", "image_base": "https://media.prothomalo.com/"}
+  "somoynews.com.bd": {
+    "article_path": "^/news/entertainment/[0-9a-f]{12}$",
+    "max_links": 300,
+    "link_pattern": "/news/entertainment/[0-9a-f]{12}",
+    "extra_pages": [
+      "https://somoynews.com.bd/news-sitemap.xml",
+      "https://somoynews.com.bd/rss.xml",
+      "https://somoynews.com.bd/entertainment/film",
+      "https://somoynews.com.bd/entertainment/drama",
+      "https://somoynews.com.bd/entertainment/ott",
+      "https://somoynews.com.bd/entertainment/music",
+      "https://somoynews.com.bd/entertainment/entertainment-others",
+      "https://somoynews.com.bd/latest",
+      "https://somoynews.com.bd/most-read"
+    ],
+    "crawl_related": true
+  },
+  "risingbd.com": {
+    "article_path": "^/entertainment/news/\\d+$"
+  },
+  "bd-pratidin.com": {
+    "not_news_titles": [
+      "শোবিজ"
+    ],
+    "title_images": "news_images",
+    "list_pages": [
+      "https://www.bd-pratidin.com/entertainment",
+      "https://www.bd-pratidin.com/entertainment-news"
+    ],
+    "pages": 6,
+    "follow": "^/entertainment-news/\\d{4}/\\d{2}/\\d{2}/\\d+$",
+    "max_links": 240,
+    "article_path": "^/entertainment(-news)?/\\d{4}/\\d{2}/\\d{2}/\\d+$"
+  },
+  "prothomalo.com": {
+    "article_path": "^/entertainment/(?:[^/]+/)?(?!dhallywood$|television$)[a-z0-9]{10}$",
+    "quintype_collection": "entertainment",
+    "image_base": "https://media.prothomalo.com/"
+  },
+  "jamuna.tv": {
+    "article_path": "^/entertainment/\\d+$",
+    "link_pattern": "/entertainment/\\d{5,}",
+    "max_links": 100,
+    "load_more": {
+      "pattern": "(https://www\\.jamuna\\.tv/ajax/load/categorynews/\\d+/\\d+/)'\\+paginate\\+'(/\\d+)'\\+'(\\?lastID=\\d+)'",
+      "pages": 5
+    }
+  },
+  "atnnewstv.com": {
+    "json_feed": {
+      "url": "https://www.atnnewstv.com/assets/section/entertainment.json",
+      "link": "https://www.atnnewstv.com/details/",
+      "image": "https://www.atnnewstv.com/assets/img/news/"
+    }
+  }
 }
