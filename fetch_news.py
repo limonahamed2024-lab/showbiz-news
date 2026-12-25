@@ -94,6 +94,14 @@ def section_pages(site):
             found.append(u)
     return found[:3]
 
+def embedded_links(html, base):
+    """site_rules.json-এ link_pattern থাকলে পাতার ভেতরের ডেটা থেকেও খবরের লিংক নেয়।"""
+    pat = SITE_RULES.get(host_of(base), {}).get("link_pattern")
+    if not pat:
+        return []
+    text = re.sub(r"\\u002[fF]", "/", html).replace("\\/", "/")
+    return list(dict.fromkeys(urljoin(base, p) for p in re.findall(pat, text)))
+
 def listing_links(pages):
     links = []
     for page in pages:
@@ -114,10 +122,11 @@ def listing_links(pages):
             if host_of(u) != host_of(page) or not (rule or re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
                 continue
             (ent if ENT_URL.search(path) else other).append(u)
-        for u in ent + other:
+        for u in ent + other + embedded_links(r.text, page):
             if u not in links and u not in pages:
                 links.append(u)
-    return links[:MAX_ARTICLES]
+    limit = SITE_RULES.get(host_of(pages[0]), {}).get("max_links", MAX_ARTICLES) if pages else MAX_ARTICLES
+    return links[:limit]
 
 MONTHS = "জানুয়ারি ফেব্রুয়ারি মার্চ এপ্রিল মে জুন জুলাই আগস্ট সেপ্টেম্বর অক্টোবর নভেম্বর ডিসেম্বর".split()
 
@@ -168,7 +177,7 @@ def article_info(url):
     return {"title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").split("|")[0].strip(),
             "url": url, "when": parse_dt(raw) if raw else None, "image": meta("og:image", "twitter:image"),
             "section": section, "summary": (meta("og:description", "description") or "")[:300],
-            "related": [urljoin(url, a["href"]).split("#")[0].split("?")[0] for a in soup.find_all("a", href=True)]}
+            "related": embedded_links(html, url) + [urljoin(url, a["href"]).split("#")[0].split("?")[0] for a in soup.find_all("a", href=True)]}
 
 # ---------- Shared ----------
 STOP = set("এবং কিন্তু থেকে জন্য নিয়ে করে করা করলেন করেছেন হয়ে হলো হলেন হবে ছিল আছে তার তিনি এই সেই যে যা কী কেন কবে আর না নতুন এবার যখন সঙ্গে সাথে পর আগে বলে বললেন জানালেন অভিনেতা অভিনেত্রী তারকা".split())
