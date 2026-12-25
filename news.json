@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T13:12:41.113473+00:00",
+ "generated_at": "2026-12-25T13:22:01.738545+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
-  "risingbd.com": 21,
-  "prothomalo.com": 39,
-  "bd-pratidin.com": 33,
-  "somoynews.com.bd": 13
+  "risingbd.com": 0,
+  "prothomalo.com": 0,
+  "bd-pratidin.com": 0,
+  "somoynews.com.bd": 18
  },
  "items": [
   {
@@ -201,19 +201,6 @@
    "category": "ঢালিউড",
    "image": "https://www.bing.com/th?id=ONUT.8blDgktpXK4E-SK56kNbCw&pid=News",
    "published": "2026-12-25T05:17:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘ধুম ৪’-এ প্রধান চরিত্রে রণবীর কাপুর!",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pOThSVDM4cGUyZktudWVWeERWbEFPOVROM1M0ckpCWmVYdUZaZVRKakYyWmRxREdKZlVNdHkyQi0yenZvdFgwNDE5Y2pwUV9senNNZG5vbkk4NHdyUHEzb2lLOTFPWUZkZnNxdQ?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-25T04:56:21+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -565,6 +552,34 @@
    "mw": []
   },
   {
+   "title": "‘ধুম ৪’ সিনেমায় প্রধান চরিত্রে রণবীর কাপুর",
+   "url": "https://somoynews.com.bd/news/entertainment/474c4a4139e7",
+   "source": "somoynews.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/653322-1798104828.jpg",
+   "published": "2026-12-24T09:34:45+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-pratidin.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "অনিল কাপুরের জন্মদিনে নজর কাড়লেন হৃতিক",
+   "url": "https://somoynews.com.bd/news/entertainment/bc9198967ce9",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/365233-1798103474.jpg",
+   "published": "2026-12-24T09:12:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "লজ্জায় ঈদে খুলনায় ফেরেননি ‘অবুঝ দুটি মন’–এর নায়ক আমিন খান",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xelZYRkI4SHFFbjBGWVRPMWZMLXJJUy11Uzd5bzFFa2h3S2lBMnN5VUhXOFdzNENkQW16Tmo3bjlhcFFLc0xCMzhhbGdrY1R3SWVEOE5uRWtMX2xFMTBiVlY2SzlFeTBrNWlseGttONIBfEFVX3lxTFBPOVdxNHhXMUlMdVdzZWh6U3NINHpVdU5xRU1ldlpFQlFLdUl1b1FXQWJoQW5fcEFhcWp2Sko2ZGlCYzdPTVlvd2xJTS1TREIwZTZjbFZlWFlYVURCOFR6cEExMkJxTS1ZcFhJWlh2LUF6Q2xUQXpxS3BsNzA?oc=5",
    "source": "prothomalo.com",
@@ -872,6 +887,21 @@
    "mw": []
   },
   {
+   "title": "মাহি ১৭ সপ্তাহের অন্তঃসত্ত্বা, আদালতে পুলিশের প্রতিবেদন",
+   "url": "https://somoynews.com.bd/news/entertainment/c3a22065d330",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/mahi-1798034234.jpg",
+   "published": "2026-12-23T13:57:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "অ্যাভেঞ্জার্সের দাপটের মাঝে বড়দিনে নতুন চমক ‘জুমানজি’",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50VFBOT25BcV80VkxPdG4tWUprTFBZZ2lSU19wQnVqclpfZEpSQkRDZ3pfMV8zYTJNRTk5Nkkydm5Bdnl4bmgyTXVIa0E5eEw1b19uSUJJMVFXSW1SandN0gFSQVVfeXFMTXZHQThySFhFbUhZM1ZVSGtFRExWeXNOR3UzQktqMkNDOEQ1TllJZncya2ZXVEZhaWZLdFZsNk9nbFRYcHFoWVVqWlU3OVVmTHpnZw?oc=5",
    "source": "risingbd.com",
@@ -991,6 +1021,21 @@
    "mw": []
   },
   {
+   "title": "ইংরেজিতে কথা বলার অনুরোধ, হিন্দিতে অনড় থেকে বিতর্কিত অনিল কাপুর",
+   "url": "https://somoynews.com.bd/news/entertainment/4c6057921d44",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/65-1798023107.jpg",
+   "published": "2026-12-23T10:53:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "নাসিরুদ্দিনের ‘লাথি মেরে বের করে দেব’ মন্তব্যকে ‘অস্কারজয়ী নাটক’ বললেন ভাঙ্গা",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWk55SUg4M2thbHFWeWxfN0FFYjZDaWRwY2Q1ODVZclg1VnFJRHhXcXc3ZWRLZ3ZFbWFqdDVaM1ctVndCcTlrdHFwZ3ZDV0pDWV9Pb1JBaWYtNmcxcUttQV9lSldzM254RjZWRQ?oc=5",
    "source": "bd-pratidin.com",
@@ -1036,6 +1081,19 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-23T09:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাহরুখ-সালমান-রজনীকান্তকে পেছনে ফেলে পারিশ্রমিকের দৌড়ে এগিয়ে কে?",
+   "url": "https://somoynews.com.bd/news/entertainment/be2c8e26e138",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/6-1798014436.jpg",
+   "published": "2026-12-23T08:27:41+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1207,14 +1265,10 @@
    "category": "হলিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/2365222222-1797993475.jpg",
    "published": "2026-12-23T02:33:13+00:00",
-   "trending": true,
-   "trend_term": "4টি সাইটে",
-   "also": [
-    "bd-pratidin.com",
-    "prothomalo.com",
-    "risingbd.com"
-   ],
-   "trend_score": 4000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "মৃত্যু"
    ]
