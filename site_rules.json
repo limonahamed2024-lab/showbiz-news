@@ -1,0 +1,4 @@
+{
+  "risingbd.com": {"article_path": "^/entertainment/news/\\d+$"},
+  "bd-pratidin.com": {"article_path": "^/entertainment/\\d{4}/\\d{2}/\\d{2}/\\d+$"}
+}

@@ -40,6 +40,16 @@ MOST_WORK = [(n, words(p)) for n, p in [
 def most_work(text):
     return [name for name, pat in MOST_WORK if re.search(pat, text, re.I)]
 
+def load_rules():
+    """সাইটভিত্তিক বিশেষ নিয়ম। ফাইল না থাকলে বা ভুল হলে সাধারণ নিয়মে চলে।"""
+    try:
+        return json.load(open("site_rules.json", encoding="utf-8"))
+    except Exception as e:
+        print("site_rules.json পড়া যায়নি:", e)
+        return {}
+
+SITE_RULES = load_rules()
+
 def since(days=KEEP_DAYS):
     first = dt.datetime.now(BD).date() - dt.timedelta(days=days - 1)
     return dt.datetime.combine(first, dt.time.min, tzinfo=BD)
@@ -96,11 +106,9 @@ def listing_links(pages):
             path = unquote(urlparse(u).path).rstrip("/")
             last = path.split("/")[-1]
             # খবরের লিংকে সাধারণত আইডি নম্বর বা লম্বা শিরোনাম থাকে
-            # bd-pratidin: শুধু /entertainment/বছর/মাস/দিন/আইডি ধরনের লিংক নাও
-            if host_of(u) == "bd-pratidin.com" and not re.match(r"/entertainment/\d{4}/\d{2}/\d{2}/\d+$", path):
-                continue
-            # risingbd: শুধু বিনোদন বিভাগের খবর
-            if host_of(u) == "risingbd.com" and not re.match(r"/entertainment/news/\d+$", path):
+            # নির্দিষ্ট সাইটের বিশেষ নিয়ম আছে কিনা (site_rules.json)
+            rule = SITE_RULES.get(host_of(u), {}).get("article_path")
+            if rule and not re.match(rule, path):
                 continue
             if host_of(u) != host_of(page) or not (re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
                 continue
@@ -332,32 +340,35 @@ def main():
     for site in sites:
         if isinstance(site, dict):
             site = site["url"]
-        host = host_of(site)
-        links = listing_links(section_pages(site))
-        found = []
-        for u in links:
-            found.append((u, article_info(u)))
-            time.sleep(0.3)
-        if not any(e and e["when"] and e["title"] and e["when"] >= since() for _, e in found):
-            print("   direct fetch gave nothing, trying Google News")
-            found = google_news(site)
-        kept = 0
-        for u, e in found:
-            if not e or not e["when"] or not e["title"]:
-                continue
-            when = e["when"]
-            if when < since() or when > now + dt.timedelta(hours=1):
-                continue
-            if norm_url(u) in seen_urls:
-                continue
-            seen_urls.add(norm_url(u))
-            items.append({"title": e["title"], "url": u, "source": host,
-                          "category": classify(f"{e['title']} {e['section']}"),
-                          "image": e["image"], "published": when.isoformat(),
-                          "trending": False, "trend_term": None, "_s": e["summary"]})
-            kept += 1
-        status[host] = status.get(host, 0) + kept
-        print(f"{host}: links={len(links)} kept={kept}")
+        try:
+            host = host_of(site)
+            links = listing_links(section_pages(site))
+            found = []
+            for u in links:
+                found.append((u, article_info(u)))
+                time.sleep(0.3)
+            if not any(e and e["when"] and e["title"] and e["when"] >= since() for _, e in found):
+                print("   direct fetch gave nothing, trying Google News")
+                found = google_news(site)
+            kept = 0
+            for u, e in found:
+                if not e or not e["when"] or not e["title"]:
+                    continue
+                when = e["when"]
+                if when < since() or when > now + dt.timedelta(hours=1):
+                    continue
+                if norm_url(u) in seen_urls:
+                    continue
+                seen_urls.add(norm_url(u))
+                items.append({"title": e["title"], "url": u, "source": host,
+                              "category": classify(f"{e['title']} {e['section']}"),
+                              "image": e["image"], "published": when.isoformat(),
+                              "trending": False, "trend_term": None, "_s": e["summary"]})
+                kept += 1
+            status[host] = status.get(host, 0) + kept
+            print(f"{host}: links={len(links)} kept={kept}")
+        except Exception as e:          # এই সাইট বাদ দিয়ে পরেরটিতে যাও
+            print("site failed:", site, e)
     # Keep stories saved by earlier runs (feeds only show the newest posts), drop anything from before the 3-day window.
     try:
         old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
