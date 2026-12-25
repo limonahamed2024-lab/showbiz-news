@@ -1,13 +1,41 @@
 {
- "generated_at": "2026-12-25T13:22:01.738545+00:00",
+ "generated_at": "2026-12-25T13:37:55.193304+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
-  "risingbd.com": 0,
-  "prothomalo.com": 0,
-  "bd-pratidin.com": 0,
-  "somoynews.com.bd": 18
+  "risingbd.com": 22,
+  "prothomalo.com": 39,
+  "bd-pratidin.com": 34,
+  "somoynews.com.bd": 18,
+  "jamuna.tv": 7,
+  "atnnewstv.com": 11
  },
  "items": [
+  {
+   "title": "দুই সিজনের পর প্রিয়াঙ্কা চোপড়ার ‘সিটাডেল’ বাতিল",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ebmx1NHZ2QVMxekJkZmxUUjM0bWxMU1N0dnM0Q2pRTVpDOEw0MW80YUpEZmp1TG9RUEx6eEtkLV93NXBnUUx1bVFqanlrX1NEVG4tUkg2QWxZUkIyakVUUWthQTVUbXJ1T0dFVQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T13:21:35+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রতিবাদ করলেই আমাকে আলাদা করে দেওয়া হয়: মম",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtS3BTbTJ4MUMxbW12NUE0QXFiY3BObWxaLWxYLVlNd2tPdDFUaDJiNkNZcDZ2dkN2Qy1BVlRQejVqdG5INl8yRi03VFZtaERpZ2tMYkpjSFZ4VDFCT2pJ0gFSQVVfeXFMTWJyNUJQRFJfanJWRm04ajktMXRVcEQtRzhMS1ZtbTVRaTBSVnVOQk80emFSdFVlUkgxaGFFU2tNZlM1TWFfZGJSenFRby1CUmxSdw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T13:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "ধার করা ক্যামেরা থেকে ‘ছায়াবন্দনা’, নাসির আলী মামুনের পাঁচ দশকের শিল্পযাত্রা",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zam90OFl4Y0pHWm1uMUZUUGpuZV9yMzVDRUZ1M0RHUzkyUmpYVklxU2FhNHFTdGhxT1Y5ZTIxRTNqUG9EY2h1SG16QzRNa3BTdk1YRDd6dkpNcGJZZjBvMk5Ybll1eTdsLTBuVGRrVdIBfEFVX3lxTE9BY240M011aHo0TnE0MzF0M1FfdnozdXJUZ1loVG81aURGTm96cVhXX1NvV2t6Rk9vUVJxUFdSNW9jOURhX3lKX3QyYlhmbFhUNDNrQjRVbUROZl9ZeHN1YjVDRUcxbUlDVzR5QzNqUHFZUmF0NmxoUXRmMlI?oc=5",
@@ -70,11 +98,12 @@
    "image": null,
    "published": "2026-12-25T10:31:04+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "jamuna.tv",
     "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -117,12 +146,12 @@
    "mw": []
   },
   {
-   "title": "মাহিয়া মাহিকে ফের ৭ দিনের রিমান্ডে চায় পুলিশ",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13SjV6S2JXa3pESE1nRnBldHVNNkRqQXQwb2xwd01hbkpzQ3V6Rl9Ndm9BaGZDNGlNT1N3MFVnWDFlNGE0ZUtKclZhQmpBcVBLNHhfb29WQWhPYVdweV9rZU56dmlCQlhsbnJWcw?oc=5",
-   "source": "bd-pratidin.com",
+   "title": "আটক নয়, দেরিতে বাসা থেকে বের হওয়ায় ফ্লাইট মিস: নুসরাত ফারিয়া",
+   "url": "https://www.atnnewstv.com/details/34750",
+   "source": "atnnewstv.com",
    "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-25T09:03:30+00:00",
+   "image": "https://www.atnnewstv.com/assets/img/news/35374.webp",
+   "published": "2026-12-25T15:10:00+06:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -156,16 +185,18 @@
    "mw": []
   },
   {
-   "title": "বিমানবন্দরে আমাকে আটকে দেওয়া হয়নি: নুসরাত ফারিয়া",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85S05ET29GVkhYYWt3OUJwajc0QzM4SGVDbVo5RXpuaDR5ZXlCTVNUYUZ2d2FXNHlnZmh6anQxVUExSG92THljdm1zcTRrZU9GQThxQS1UTnFvZktOUzBn0gFSQVVfeXFMT1R0Qm8xaFpVdXRRR2psUjBjWXY3Z3ZQemNhMzhRQ2ZDV0tfX2EwZzdjNXJUaGZwT1NCa0NwREdmV21uSGNvTHQwMmpDQmE5NDcwQQ?oc=5",
-   "source": "risingbd.com",
+   "title": "মাহিকে ফের রিমান্ডে নিতে পুলিশের আবেদন",
+   "url": "https://www.atnnewstv.com/details/34747",
+   "source": "atnnewstv.com",
    "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-25T08:12:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "image": "https://www.atnnewstv.com/assets/img/news/35371.webp",
+   "published": "2026-12-25T14:16:00+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-pratidin.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -192,6 +223,21 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিমানবন্দরে অফলোড নুসরাত ফারিয়া",
+   "url": "https://www.atnnewstv.com/details/34739",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35363.webp",
+   "published": "2026-12-25T11:59:00+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "risingbd.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -299,19 +345,6 @@
    "mw": []
   },
   {
-   "title": "২০২৬ সালে আলো ছড়ালেন যে ১০ তরুণ",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XS29VTkkwZnlRcE5lOVVVWnFVWkJ2SkktdEdPcUpocWk4UF9UM3hrcEVkVmllREIxWjBYRWlyYWVsRzM4a3daQkdmNHlpbkloZWZIQlREeDYzQ2x5M0pzbdIBbkFVX3lxTE5pNkxGYXBReU9JVUZKdThnaThTTTFPUHBsbUpTVWZjS1drQnBfek1KeGlBTlUyZTVNdDFhaHgtZU9JOGJ1NS1SM1pDenJ6VHA4a3ZaTlN4ckxpeThBUGRMcnJyOU52ajdrVFJWU2NR?oc=5",
-   "source": "prothomalo.com",
-   "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.PxEWQM_UuvBm7frn8qmgQQ&pid=News",
-   "published": "2026-12-25T01:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "‘কর্মফলে বিশ্বাস করি’, হঠাৎ কেন বললেন মিমি?",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oQnJON24tRDdoVllDQ2NmRzB4dXk0QXRGaHdiUnZnbTRZaDdZZk8tMnNOekZSYXdxNnVJaGhuU3NfME94WFZudG5TT1lqMEhMT3d2blRKS0k4ZVo0UThVdGNVeFZESFUybE5vVA?oc=5",
    "source": "bd-pratidin.com",
@@ -346,19 +379,6 @@
    "category": "বলিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/222-1798140769.jpg",
    "published": "2026-12-24T19:34:04+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "মুক্তির প্রথম দিনেই আলোচনায় ‘কিং’, শাহরুখ-সুহানার অভিনয়ে মুগ্ধ দর্শক",
-   "url": "https://somoynews.com.bd/news/entertainment/9020da2ec477",
-   "source": "somoynews.com.bd",
-   "category": "বলিউড",
-   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/22-1798138236.jpg",
-   "published": "2026-12-24T18:51:16+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -485,6 +505,19 @@
    "mw": []
   },
   {
+   "title": "বর্ণাঢ্য আয়োজনে স্টেপ ফুটওয়্যারের এক যুগ পূর্তি উদ্‌যাপন, ব্র্যান্ড অ্যাম্বাসেডর হলেন নুসরাত ফারিয়া",
+   "url": "https://www.atnnewstv.com/details/34708",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35330.webp",
+   "published": "2026-12-24T17:45:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "ভোর সাড়ে পাঁচটায় প্রদর্শনী, ৫৪ বছরের রেকর্ড ভাঙল শাহরুখের ‘কিং’",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xckFFcWpaX1Z2UmF3anV4d3ZIcnNaTkYzdHBvUEk2Smx1aUJMOW05OUlTX2tjSTdWSGRkUS0xcDRuNnc5c05sRlpDRVRPTDc0N0ZnNzcxVlM4VmVnZ29mZ3Npam90VTZIb0hrbmhB0gF7QVVfeXFMTmZZU0ViMTRSbm5MREhNclRJSjZpSlJRSjRKb1FmUkFLY3RZcC1IOFlOVGRZd2x6UExFZGY1YXJtbFRFNHp1Z0tmRlFka0lZU2kwRWRjallnVGtzLXBWcTZDdGtCOXpCY080QXpsTzFQS2EwME5OUmRhTFBn?oc=5",
    "source": "prothomalo.com",
@@ -552,21 +585,6 @@
    "mw": []
   },
   {
-   "title": "‘ধুম ৪’ সিনেমায় প্রধান চরিত্রে রণবীর কাপুর",
-   "url": "https://somoynews.com.bd/news/entertainment/474c4a4139e7",
-   "source": "somoynews.com.bd",
-   "category": "ঢালিউড",
-   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/653322-1798104828.jpg",
-   "published": "2026-12-24T09:34:45+00:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "bd-pratidin.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
    "title": "অনিল কাপুরের জন্মদিনে নজর কাড়লেন হৃতিক",
    "url": "https://somoynews.com.bd/news/entertainment/bc9198967ce9",
    "source": "somoynews.com.bd",
@@ -577,6 +595,21 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালে স্টার সিনেপ্লেক্সে সবচেয়ে বেশি দর্শক টেনেছে যে ১০ সিনেমা",
+   "url": "https://www.atnnewstv.com/details/34702",
+   "source": "atnnewstv.com",
+   "category": "ঢালিউড",
+   "image": "https://www.atnnewstv.com/assets/img/news/35324.webp",
+   "published": "2026-12-24T15:06:00+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "prothomalo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -603,6 +636,37 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘ধুম ৪’-এ নতুন ‘চোর’ রণবীর কাপুর!",
+   "url": "https://www.atnnewstv.com/details/34699",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35320.webp",
+   "published": "2026-12-24T14:36:00+06:00",
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "bd-pratidin.com",
+    "somoynews.com.bd"
+   ],
+   "trend_score": 3000,
+   "mw": []
+  },
+  {
+   "title": "মুক্তির প্রথম দিনেই আলোচনায় ‘কিং’, শাহরুখ-সুহানার অভিনয়ে মুগ্ধ দর্শক",
+   "url": "https://www.atnnewstv.com/details/34693",
+   "source": "atnnewstv.com",
+   "category": "বলিউড",
+   "image": "https://www.atnnewstv.com/assets/img/news/35315.webp",
+   "published": "2026-12-24T13:57:00+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -788,11 +852,12 @@
    "image": null,
    "published": "2026-12-23T23:48:59+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "atnnewstv.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -880,10 +945,12 @@
    "category": "অন্যান্য",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/1-1798035470.jpg",
    "published": "2026-12-23T14:19:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "jamuna.tv"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -908,6 +975,19 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.kj_G7Eqwa5l2y4JwTnVS2Q&pid=News",
    "published": "2026-12-23T13:35:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ক্লিন্ট ইস্টউড: পর্দায় যিনি দাঁড়ালে পৃথিবী চুপ হয়ে যেত, আজ তার নীরবতার পালা!",
+   "url": "https://www.jamuna.tv/entertainment/670260",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/23/Clint-Eastwood-life-6b2bd2d66395a.jpg",
+   "published": "2026-12-23T18:58:29+06:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1114,6 +1194,19 @@
    "mw": []
   },
   {
+   "title": "রহস্য আর ভালোবাসার গল্প নিয়ে আসছে তৌসিফ-শ্রেয়সীর ‘প্রাণভোমরা’",
+   "url": "https://www.atnnewstv.com/details/34651",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35275.webp",
+   "published": "2026-12-23T14:11:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "৫৩ দেশের ২২৬ সিনেমা নিয়ে ঢাকায় ৫ দিনের চলচ্চিত্র উৎসব",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HYmFoUUdsOFpJSUt4LTNyYTltRzd1M1UxanJJVVNDM1I1YzlPTktvSkx1eHJpV0F6bXZBc1hDQkpXNGduMXBxdXV1NGYya1BjMElySVJsRnNXUTV2ZXY40gFSQVVfeXFMT3JJWUVMZDlpbGFMdFd5WFlETk0zR2o5QVJZWmdFUGJ6LXhNLWE5aHhfcl9tMWJJNXliN0tEdVFTdHk1cnlVakRHUXNhalJYdXBkZw?oc=5",
    "source": "risingbd.com",
@@ -1166,6 +1259,32 @@
    "mw": []
   },
   {
+   "title": "ক্লিন্ট ইস্টউডের অভিনয় দেখেই নায়ক হওয়ার স্বপ্ন দেখেছিলেন আর্নল্ড শোয়ার্জেনেগার",
+   "url": "https://www.jamuna.tv/entertainment/670234",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/23/xxxx-6b2b70441f204.jpg",
+   "published": "2026-12-23T12:55:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রেসিডেন্ট নির্বাচনের সময় খালি চেয়ারের সামনে ওবামাকে ইঙ্গিত করে ইস্টউডের বিদ্রূপ",
+   "url": "https://www.jamuna.tv/entertainment/670231",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/23/g-6b2b744579a5a.jpg",
+   "published": "2026-12-23T12:46:39+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "মারা গেলেন সঙ্গীতশিল্পী ফ্র্যাঙ্কি ভ্যালি",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlRDlfV2ZVdlk0d25vNGpXTjY5bVdQbFVhNDR4Rjl6MnVxVkxWWDUxQTVQMnVoc3RwcmM5Zng2ZTVaT2JVYVZCa3QxdHcyX2JCMzFZVEtRbHdIbTAzTDF5VDNadWVrUTlUdUJ2Sw?oc=5",
    "source": "bd-pratidin.com",
@@ -1179,6 +1298,19 @@
    "mw": [
     "মৃত্যু"
    ]
+  },
+  {
+   "title": "বক্স অফিসে ১৮০ কোটি ডলারের ইতিহাস, ৯৬ বছরে থামল ইস্টউডের পথচলা",
+   "url": "https://www.jamuna.tv/entertainment/670228",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/23/eastwood-2-6b2b66db445ff.jpg",
+   "published": "2026-12-23T12:14:51+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "‘বিগ বস ২০’-এ সবচেয়ে বেশি আয় কার?",
@@ -1218,6 +1350,34 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "রোজার ঈদে মুক্তির অপেক্ষায় ফয়সাল রদ্দির মিউজিক্যাল সিনেমা ‘যাযাবর’",
+   "url": "https://www.atnnewstv.com/details/34640",
+   "source": "atnnewstv.com",
+   "category": "ঢালিউড",
+   "image": "https://www.atnnewstv.com/assets/img/news/35263.webp",
+   "published": "2026-12-23T11:22:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ছয় দশকের বর্ণাঢ্য ক্যারিয়ারের অবসান, না ফেরার দেশে ক্লিন্ট ইস্টউড",
+   "url": "https://www.atnnewstv.com/details/34639",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35262.webp",
+   "published": "2026-12-23T11:14:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
   },
   {
    "title": "ব্যাংককের মন্দিরে থাই পোশাকে প্যারিস হিলটনের সন্তানদের ছবি ভাইরাল",
@@ -1265,10 +1425,15 @@
    "category": "হলিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/2365222222-1797993475.jpg",
    "published": "2026-12-23T02:33:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "5টি সাইটে",
+   "also": [
+    "bd-pratidin.com",
+    "jamuna.tv",
+    "prothomalo.com",
+    "risingbd.com"
+   ],
+   "trend_score": 5000,
    "mw": [
     "মৃত্যু"
    ]
