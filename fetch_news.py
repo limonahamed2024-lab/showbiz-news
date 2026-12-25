@@ -307,6 +307,51 @@ def google_news(site):
             out.append((link, {"title": title, "when": when, "image": None, "section": "", "summary": ""}))
     return out[:MAX_ARTICLES]
 
+def quintype_news(site):
+    """যে সাইটের নিয়মে quintype_collection আছে (যেমন প্রথম আলো), তার নিজস্ব JSON থেকে ছবি ও আসল লিংকসহ খবর আনে।"""
+    rule = SITE_RULES.get(host_of(site), {})
+    slug = rule.get("quintype_collection")
+    if not slug:
+        return []
+    base = "https://" + urlparse(site).netloc
+    out, seen = [], set()
+
+    def walk(node):
+        if isinstance(node, list):
+            for x in node:
+                walk(x)
+            return
+        if not isinstance(node, dict):
+            return
+        title, stamp = node.get("headline"), node.get("published-at") or node.get("first-published-at")
+        link = node.get("url") or (f"{base}/{node['slug']}" if node.get("slug") else None)
+        if title and stamp and link:
+            if link not in seen:
+                seen.add(link)
+                key = node.get("hero-image-s3-key")
+                out.append((link, {"title": title.strip(), "when": dt.datetime.fromtimestamp(stamp / 1000, BD),
+                                   "image": rule["image_base"] + quote(key) + "?w=640&auto=format%2Ccompress" if key else None,
+                                   "section": " ".join(s.get("name") or "" for s in node.get("sections") or []),
+                                   "summary": node.get("subheadline") or ""}))
+            return
+        for x in node.values():
+            walk(x)
+
+    for offset in range(0, 200, 50):
+        r = get(f"{base}/api/v1/collections/{slug}?limit=50&offset={offset}")
+        if not r:
+            break
+        try:
+            before = len(out)
+            walk(r.json().get("items", []))
+        except Exception as e:
+            print("   collection পড়া যায়নি:", e)
+            break
+        if len(out) == before:
+            break
+    print(f"   collection {slug}: {len(out)} stories")
+    return out
+
 def add_images(items, site):
     """ছবি নেই এমন খবরের জন্য Bing News-এর প্রকাশ্য RSS থেকে থাম্বনেইল মেলায় (সব খবরে না-ও পাওয়া যেতে পারে)।"""
     host = host_of(site)
@@ -343,11 +388,14 @@ def main():
             site = site["url"]
         try:
             host = host_of(site)
-            links = listing_links(section_pages(site))
-            found = []
-            for u in links:
-                found.append((u, article_info(u)))
-                time.sleep(0.3)
+            found = quintype_news(site)
+            links = [u for u, _ in found]
+            if not any(e["when"] >= since() for _, e in found):
+                links = listing_links(section_pages(site))
+                found = []
+                for u in links:
+                    found.append((u, article_info(u)))
+                    time.sleep(0.3)
             if not any(e and e["when"] and e["title"] and e["when"] >= since() for _, e in found):
                 print("   direct fetch gave nothing, trying Google News")
                 found = google_news(site)
@@ -383,6 +431,10 @@ def main():
         if not w or not o.get("url") or norm_url(o["url"]) in seen_urls:
             continue
         if w < since():
+            continue
+        # আগে Google News থেকে আসা ছবিহীন কপি থাকলে, আসল লিংকের খবরটিই রাখা হবে
+        if "news.google." in o["url"] and any(i["source"] == o["source"] and norm(i["title"]) == norm(o.get("title"))
+                                              for i in items):
             continue
         seen_urls.add(norm_url(o["url"]))
         items.append(o)
