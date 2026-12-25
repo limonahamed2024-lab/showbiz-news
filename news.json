@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T15:38:46.127666+00:00",
+ "generated_at": "2026-12-25T16:40:09.502045+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
   "risingbd.com": 23,
   "prothomalo.com": 41,
-  "bd-pratidin.com": 36,
+  "bd-pratidin.com": 35,
   "somoynews.com.bd": 19,
   "jamuna.tv": 7,
-  "atnnewstv.com": 11
+  "atnnewstv.com": 0
  },
  "items": [
   {
@@ -30,6 +30,19 @@
    "category": "ওটিটি",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/32522-1798210775.jpg",
    "published": "2026-12-25T15:03:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অবশেষে ব্যাংককে পৌঁছেছেন ফারিয়া, বললেন, ‘কাজ শেষে তাড়াতাড়ি ফিরব’",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNVZ1dHFmdmJVVi1hNkUxMnFwakNwRGNKSFk2eHVnZl9GUlNjVXlpX1hSMWZQN1kzcmZnNVFQTUVHa0NSUnEyNUR5a3pYcDdiMlNtd3gtaXBRZkowOXJGdEVTdnBjbWw1OXpTZE44MNIBfEFVX3lxTE1iRUZVWEt6S19wR18yeno0S190UnRMeTdXUE1OSW4tLUFmWHY5LWVuNWhTV3YzYmVLY0RDeHV5RTU5dmp4am1qNjlUVEtBTlpMUGttSTJfR1NWNVoteGxIYVlnc0dqZlRaTTFoemY4N29CdzhfSjB1VVVWRUk?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T15:02:53+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -932,12 +945,11 @@
    "image": null,
    "published": "2026-12-23T23:48:59+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "2টি সাইটে",
    "also": [
-    "atnnewstv.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 3000,
+   "trend_score": 2000,
    "mw": []
   },
   {
