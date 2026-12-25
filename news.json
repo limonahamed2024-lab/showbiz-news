@@ -1,15 +1,54 @@
 {
- "generated_at": "2026-12-25T14:42:50.921399+00:00",
+ "generated_at": "2026-12-25T15:38:46.127666+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
-  "risingbd.com": 0,
-  "prothomalo.com": 40,
-  "bd-pratidin.com": 35,
-  "somoynews.com.bd": 18,
+  "risingbd.com": 23,
+  "prothomalo.com": 41,
+  "bd-pratidin.com": 36,
+  "somoynews.com.bd": 19,
   "jamuna.tv": 7,
-  "atnnewstv.com": 0
+  "atnnewstv.com": 11
  },
  "items": [
+  {
+   "title": "‘কিং’ ছবিতে দীপিকার চরিত্রটির ধরণে হতাশ ভক্তরা",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42bXc3QXdVNWoxQXdGdVR4UmNUNDlOR0hweFd4ejFsWnZWSmpVVTB6bFlxcDQ1VU52X1p3LTJHSXVTZlFGVWlPVExBeDhwUTNmLUFRaEZqOWpURXBzTVpZanhhbGtTWHlEdHJoQQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-25T15:22:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "টিভি-ওটিটিতে দাঁপিয়ে বেড়াচ্ছে ‘সানশাইন থ্রো দ্য রেইন’",
+   "url": "https://somoynews.com.bd/news/entertainment/ad607aa45ce3",
+   "source": "somoynews.com.bd",
+   "category": "ওটিটি",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/32522-1798210775.jpg",
+   "published": "2026-12-25T15:03:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অবশেষে ব্যাংককে পৌঁছেছেন ফারিয়া, বললেন, ‘কাজ শেষে তাড়াতাড়ি ফিরব’",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNVZ1dHFmdmJVVi1hNkUxMnFwakNwRGNKSFk2eHVnZl9GUlNjVXlpX1hSMWZQN1kzcmZnNVFQTUVHa0NSUnEyNUR5a3pYcDdiMlNtd3gtaXBRZkowOXJGdEVTdnBjbWw1OXpTZE44MA?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T15:02:53+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "নিজের অফিসেই জন্মদিনের কেক কাটলেন দেব",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LMDdnX0daQV9MWDlpYnZ3WlNudGRxN09Vd0o3Qjg0ZHZpOHl5M2ViRzZSTFpHWWdQaEQ0QUdDRXFIOUI4WnNqdVZjS2EwWWhySk1sOHM2alBMQml4RlBDYmZfcHFzVlp6M1d4Mg?oc=5",
@@ -39,6 +78,19 @@
    ]
   },
   {
+   "title": "ভিউয়ের দৌড়ে জোভান-তটিনীর রেকর্ড",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oT0RPelhOUTVfbUFpZ3VVZUNudlpQZ3ViSVZ2UE8wVzVmTDhwVUFMcFhHUnp3ZWdvRi1VSVZBNTBXTzBoczJFc0t1NGF0VDJySkhLcmpRbURKamdfdGZv?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T13:59:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "দুই সিজনের পর প্রিয়াঙ্কা চোপড়ার ‘সিটাডেল’ বাতিল",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ebmx1NHZ2QVMxekJkZmxUUjM0bWxMU1N0dnM0Q2pRTVpDOEw0MW80YUpEZmp1TG9RUEx6eEtkLV93NXBnUUx1bVFqanlrX1NEVG4tUkg2QWxZUkIyakVUUWthQTVUbXJ1T0dFVQ?oc=5",
    "source": "bd-pratidin.com",
@@ -52,9 +104,9 @@
    "mw": []
   },
   {
-   "title": "ধার করা ক্যামেরা থেকে ‘ছায়াবন্দনা’, নাসির আলী মামুনের পাঁচ দশকের শিল্পযাত্রা",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zam90OFl4Y0pHWm1uMUZUUGpuZV9yMzVDRUZ1M0RHUzkyUmpYVklxU2FhNHFTdGhxT1Y5ZTIxRTNqUG9EY2h1SG16QzRNa3BTdk1YRDd6dkpNcGJZZjBvMk5Ybll1eTdsLTBuVGRrVdIBfEFVX3lxTE9BY240M011aHo0TnE0MzF0M1FfdnozdXJUZ1loVG81aURGTm96cVhXX1NvV2t6Rk9vUVJxUFdSNW9jOURhX3lKX3QyYlhmbFhUNDNrQjRVbUROZl9ZeHN1YjVDRUcxbUlDVzR5QzNqUHFZUmF0NmxoUXRmMlI?oc=5",
-   "source": "prothomalo.com",
+   "title": "প্রতিবাদ করলেই আমাকে আলাদা করে দেওয়া হয়: মম",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtS3BTbTJ4MUMxbW12NUE0QXFiY3BObWxaLWxYLVlNd2tPdDFUaDJiNkNZcDZ2dkN2Qy1BVlRQejVqdG5INl8yRi03VFZtaERpZ2tMYkpjSFZ4VDFCT2pJ0gFSQVVfeXFMTWJyNUJQRFJfanJWRm04ajktMXRVcEQtRzhMS1ZtbTVRaTBSVnVOQk80emFSdFVlUkgxaGFFU2tNZlM1TWFfZGJSenFRby1CUmxSdw?oc=5",
+   "source": "risingbd.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T13:00:00+00:00",
@@ -65,9 +117,9 @@
    "mw": []
   },
   {
-   "title": "প্রতিবাদ করলেই আমাকে আলাদা করে দেওয়া হয়: মম",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtS3BTbTJ4MUMxbW12NUE0QXFiY3BObWxaLWxYLVlNd2tPdDFUaDJiNkNZcDZ2dkN2Qy1BVlRQejVqdG5INl8yRi03VFZtaERpZ2tMYkpjSFZ4VDFCT2pJ0gFSQVVfeXFMTWJyNUJQRFJfanJWRm04ajktMXRVcEQtRzhMS1ZtbTVRaTBSVnVOQk80emFSdFVlUkgxaGFFU2tNZlM1TWFfZGJSenFRby1CUmxSdw?oc=5",
-   "source": "risingbd.com",
+   "title": "ধার করা ক্যামেরা থেকে ‘ছায়াবন্দনা’, নাসির আলী মামুনের পাঁচ দশকের শিল্পযাত্রা",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zam90OFl4Y0pHWm1uMUZUUGpuZV9yMzVDRUZ1M0RHUzkyUmpYVklxU2FhNHFTdGhxT1Y5ZTIxRTNqUG9EY2h1SG16QzRNa3BTdk1YRDd6dkpNcGJZZjBvMk5Ybll1eTdsLTBuVGRrVdIBfEFVX3lxTE9BY240M011aHo0TnE0MzF0M1FfdnozdXJUZ1loVG81aURGTm96cVhXX1NvV2t6Rk9vUVJxUFdSNW9jOURhX3lKX3QyYlhmbFhUNDNrQjRVbUROZl9ZeHN1YjVDRUcxbUlDVzR5QzNqUHFZUmF0NmxoUXRmMlI?oc=5",
+   "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T13:00:00+00:00",
@@ -141,10 +193,10 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T10:30:00+00:00",
-   "trending": true,
-   "trend_term": "প্রেম",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -880,11 +932,12 @@
    "image": null,
    "published": "2026-12-23T23:48:59+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "atnnewstv.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -1424,7 +1477,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mU2JKMzl4Rmd2M1JpWXUyTDFJUS04SUFaTVFIN1VhNGo2Z0FLa1dDVHltNng5NFVGblR3RzRFN0l0a2pkeXY1OFdjSEhvRTU5MldzTG1KMnpDWnA5RHpfZDlKUXpjRm_SAXRBVV95cUxNMGdxRXlRWFh0bFd2eVNIWWNGN3pDeW1mNGNzeXNYSGU3X3M4VWFvSktpNFZnNkdjZTFLUk83dGFKeEx4UXg4VHZzcFJvODg0SmV0aFRpZGk0VEdlZlRERDQyTmtMNE5VdTUxZC11MlhvUkd2bQ?oc=5",
    "source": "prothomalo.com",
    "category": "গান",
-   "image": "https://www.bing.com/th?id=ONUT.5ImjLVWBjbuJsykzjQo2Zg&pid=News",
+   "image": null,
    "published": "2026-12-23T04:00:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1453,13 +1506,14 @@
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/2365222222-1797993475.jpg",
    "published": "2026-12-23T02:33:13+00:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
     "bd-pratidin.com",
     "jamuna.tv",
-    "prothomalo.com"
+    "prothomalo.com",
+    "risingbd.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 5000,
    "mw": [
     "মৃত্যু"
    ]
