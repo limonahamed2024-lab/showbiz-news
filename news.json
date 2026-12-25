@@ -1,10 +1,23 @@
 {
- "generated_at": "2026-12-25T06:55:05.347549+00:00",
+ "generated_at": "2026-12-25T08:00:09.003141+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
-  "risingbd.com": 17
+  "risingbd.com": 16
  },
  "items": [
+  {
+   "title": "৩ বছর পর প্রেক্ষাগৃহে শাহরুখ: ‘কিং’ নিয়ে কী বলছেন দর্শক-সমালোচকরা?",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wODJoYUNuOHE4TUJXUXhpMld5VzlvSXQyRnExSXdFd2JUWnF6WnhEZHhYbmdQR2V3YlN2NDlQUlhodVhXaS03UmFHTUhXUlFzWkdPanc4NFFtdTA4X0pB0gFSQVVfeXFMT1VLdzRFQWRPVnlCS0V2RXVtRjlrRnpoTGVvV2R3dk9WSTY0cy1GcFI3WUs3bnVhaHAyVXhVWF9HLVBGZXN2eHV3Q3V6Mm1KREtlUQ?oc=5",
+   "source": "risingbd.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-25T07:06:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "বড়দিনে বাজিমাত করা পাঁচ সিনেমা",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wcXpqM3NsbjRPRktFRHk0cHRYUktpRHgtTTRpNHR5UF9oWllTem01Z1JMN1RXTXotX0dOS2kzNTd5c2RWa1JCTE9IWEw2Vko1c2NPQXJqRzFPcmxlaGtr0gFSQVVfeXFMT2xod2lxallELUNJOEE5RUNyNld6eTBYbDF4VFU0eHFLeE9FSUJtWlNQOVdpN3FmRHZSTTN0U3p2NGhTVkVmSFJqbzItNHdKMnBBUQ?oc=5",
@@ -205,32 +218,6 @@
    "mw": [
     "মৃত্যু"
    ]
-  },
-  {
-   "title": "৫৩ দেশের ২২৬ সিনেমা নিয়ে ঢাকায় ৫ দিনের চলচ্চিত্র উৎসব",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HYmFoUUdsOFpJSUt4LTNyYTltRzd1M1UxanJJVVNDM1I1YzlPTktvSkx1eHJpV0F6bXZBc1hDQkpXNGduMXBxdXV1NGYya1BjMElySVJsRnNXUTV2ZXY40gFSQVVfeXFMT3JJWUVMZDlpbGFMdFd5WFlETk0zR2o5QVJZWmdFUGJ6LXhNLWE5aHhfcl9tMWJJNXliN0tEdVFTdHk1cnlVakRHUXNhalJYdXBkZw?oc=5",
-   "source": "risingbd.com",
-   "category": "ঢালিউড",
-   "image": "https://www.bing.com/th?id=ONUT.S_sniH3VDm0ECznLRx6A2A&pid=News",
-   "published": "2026-12-23T07:26:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "কান্নার সময় চেহারা নিয়ে কটাক্ষ—মুখ খুললেন মামিথা",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pN2VGZU5tbnVzcERUX25NUmdwNWtSR3pRRkVRXzU2dzJnZFhJbVVwenpCUFJPQ2cza3FNR0JhTjJOSExCY1ZwTFoyclpVWkQ3R3dsYm9uSHpseFdrLWhF0gFSQVVfeXFMTUw3R0FOLVR0QUFsMU5RZDVCZl9iOWNmTktGdDJhWXZuczdUeXFRNkRJR2dmR2xKQWZzQnpBVnpQN0l6Tm9HamZhSjhfdU5mUm9XQQ?oc=5",
-   "source": "risingbd.com",
-   "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.toQDmzusf95Icp6QiI52cw&pid=News",
-   "published": "2026-12-23T07:04:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
   }
  ]
 }
