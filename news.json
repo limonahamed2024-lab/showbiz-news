@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T02:45:07.821119+00:00",
+ "generated_at": "2026-12-25T03:45:23.439391+00:00",
  "date_bd": "2026-12-25",
  "per_site": {
-  "risingbd.com": 15
+  "risingbd.com": 14
  },
  "items": [
   {
@@ -187,19 +187,6 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.toQDmzusf95Icp6QiI52cw&pid=News",
    "published": "2026-12-23T07:04:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "চেনা ছক ভাঙা দক্ষিণের ১০ সিনেমা",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tRHNBSFBabVVvZzB0cUQ1bVZnV2NDMldwWVJNc29sUURtOHNFNl9odWRVN3JNY3FDWXVYdDRLRFh4dlAyYzNFeEZmTWFvdHY1MTN5MlM0MTN1UnV3N2Fv0gFSQVVfeXFMTzRsOTVhNXVFX2pITnJvU3FoMFdITzZ0T24wTGNnLWIwNHhaWDNJN3FBeVRqQ283VEtNTzRSQWtpU050d1BvNFpsNGxJN2NJWVVWdw?oc=5",
-   "source": "risingbd.com",
-   "category": "ঢালিউড",
-   "image": null,
-   "published": "2026-12-23T03:00:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
