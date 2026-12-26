@@ -63,8 +63,14 @@
     "max_links": 40
   },
   "sangbad.net": {
+    "link_scope": "#news-container",
+    "load_more_post": {
+      "url": "https://sangbad.net/ajax_master/load-post/",
+      "data": {"data_id": "3", "data_type": "ttcp"},
+      "pages": 5
+    },
     "article_path": "^/news/\\d+$",
-    "max_links": 40
+    "max_links": 60
   },
   "manobkantha.com.bd": {
     "article_path": "^/news/entertainment/\\d+$",

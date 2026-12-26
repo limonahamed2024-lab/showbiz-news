@@ -131,14 +131,33 @@ def embedded_links(html, base):
     text = re.sub(r"\\u002[fF]", "/", html).replace("\\/", "/")
     return list(dict.fromkeys(urljoin(base, p) for p in re.findall(pat, text)))
 
+def post_pages(rule):
+    """"আরো পড়ুন" বোতাম POST দিয়ে খবর আনলে (সংবাদ) সেই অংশগুলো আনে।"""
+    lm = rule.get("load_more_post")
+    for p in range(1, lm["pages"] + 1) if lm else []:
+        try:
+            r = requests.post(lm["url"], data={"page": p, **lm["data"]},
+                              headers={**UA, "X-Requested-With": "XMLHttpRequest"}, timeout=20)
+            r.raise_for_status()
+        except Exception as e:
+            print("   fail: load more", p, str(e)[:80])
+            return
+        yield BeautifulSoup(r.content.decode("utf-8", "replace"), "html.parser")
+
 def listing_links(pages):
     links = []
-    for page in pages:
-        r, soup = soup_of(page)
-        if not soup:
-            continue
+    site_rule = SITE_RULES.get(host_of(pages[0]), {}) if pages else {}
+    scope = site_rule.get("link_scope")          # শুধু মূল তালিকার ভেতরের লিংক (পাশের অন্য বিভাগ বাদ)
+    def sources():
+        for page in pages:
+            r, soup = soup_of(page)
+            if soup:
+                yield page, r, soup.select(scope + " a[href]") if scope else soup.find_all("a", href=True)
+        for part in post_pages(site_rule):
+            yield pages[0], None, part.find_all("a", href=True)
+    for page, r, anchors in sources():
         ent, other = [], []
-        for a in soup.find_all("a", href=True):
+        for a in anchors:
             u = clean_url(page, a["href"])
             path = unquote(urlparse(u).path).rstrip("/")
             last = path.split("/")[-1]
@@ -151,7 +170,7 @@ def listing_links(pages):
             if host_of(u) != host_of(page) or not (rule or re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
                 continue
             (ent if ENT_URL.search(path) else other).append(u)
-        for u in ent + other + embedded_links(r.text, page):
+        for u in ent + other + ([] if scope else embedded_links(r.text, page)):
             if u not in links and u not in pages:
                 links.append(u)
     limit = SITE_RULES.get(host_of(pages[0]), {}).get("max_links", MAX_ARTICLES) if pages else MAX_ARTICLES
@@ -563,6 +582,7 @@ def main():
     today = dt.datetime.now(BD).date()
     now = dt.datetime.now(dt.timezone.utc)
     items, status, seen_urls = [], {}, set()
+    scoped = {}                                  # link_scope সাইটে এবার তালিকায় পাওয়া লিংক
     for site in sites:
         if isinstance(site, dict):
             site = site["url"]
@@ -574,6 +594,8 @@ def main():
                 links = listing_links(section_pages(site) + SITE_RULES.get(host, {}).get("extra_pages", []) + more_pages(site))
                 found = []
                 rule = SITE_RULES.get(host, {})
+                if rule.get("link_scope") and links:
+                    scoped[host] = {norm_url(u) for u in links}
                 queued = set(links)
                 pool = ThreadPoolExecutor(max_workers=6)   # একসঙ্গে ৬টি খবরের পাতা পড়া
                 for u, e in zip(links, pool.map(article_info, links)) if not rule.get("crawl_related") else []:
@@ -625,6 +647,9 @@ def main():
         if not w or not o.get("url") or norm_url(o["url"]) in seen_urls:
             continue
         if w < since():
+            continue
+        # আগে পাশের তালিকা থেকে ঢুকে পড়া অন্য বিভাগের পুরোনো খবর বাদ
+        if o["source"] in scoped and norm_url(o["url"]) not in scoped[o["source"]]:
             continue
         # আগে Google News থেকে আসা ছবিহীন কপি থাকলে, আসল লিংকের খবরটিই রাখা হবে
         if "news.google." in o["url"] and any(i["source"] == o["source"] and norm(i["title"]) == norm(o.get("title"))
