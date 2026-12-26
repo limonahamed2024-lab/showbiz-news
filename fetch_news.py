@@ -320,14 +320,17 @@ def dedupe(items):
                 twin = k
                 break
         if twin is None:
+            it.pop("dup", None)
             it.setdefault("also", [])
             kept.append(it)
         else:
             dropped += 1
             also = set(twin.get("also", [])) | set(it.get("also", [])) | {fam(it["source"])}
             twin["also"] = sorted(also - {fam(twin["source"])})
-    print("duplicates removed:", dropped)
-    return kept
+            it["dup"] = True      # "সব উৎস"-এ লুকানো, সাইট বেছে নিলে দেখাবে
+            it["also"] = []
+    print("duplicates hidden:", dropped)
+    return kept + [i for i in items if i.get("dup")]
 
 def norm_url(u):
     q = urlparse(u or "")

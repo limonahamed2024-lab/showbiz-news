@@ -70,7 +70,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 .dd{position:relative;display:inline-block}
 .ddm{position:absolute;top:calc(100% + 6px);left:0;z-index:30;min-width:260px;max-height:70vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .mi{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:8px 10px;border:0;border-radius:8px;background:transparent;color:var(--text);text-align:left;font-size:14px}
-.mi:hover{background:var(--bg)}.mi.on{background:var(--accent2);color:#fff}
+a.mi{box-sizing:border-box;text-decoration:none}.mi:hover{background:var(--bg)}.mi.on{background:var(--accent2);color:#fff}
 .mi b{font-size:12px;opacity:.8}.mi.pend{color:var(--muted);cursor:default}
 .mi.add{margin-top:6px;border-top:1px solid var(--line);border-radius:0 0 8px 8px;color:var(--accent);font-weight:700}
 .fld{display:block;margin:12px 0 4px;font-size:13px;color:var(--muted)}
@@ -227,7 +227,8 @@ async function ghPutKw(L,repo,token){
 function nk(t){return String(t||"").toLowerCase().replace(/[^a-z0-9\u0980-\u09FF]+/g," ").trim()}
 function kwMatch(i){var L=readKw();if(!L.length)return false;var p="";try{p=decodeURIComponent(new URL(i.url).pathname)}catch(e){}
   var t=" "+nk(i.title+" "+p)+" ";return L.some(function(k){var n=nk(k);return n&&t.indexOf(" "+n)>=0})}
-function pass(i){return !isDone(i)&&(src==="All"||i.source===src)&&(mode==="All"||kwMatch(i))&&(cat==="All"||i.category===cat)&&(mwCat==="All"||hasMW(i,mwCat))}
+function shown(i){return src==="All"?!i.dup:i.source===src}
+function pass(i){return !isDone(i)&&shown(i)&&(mode==="All"||kwMatch(i))&&(cat==="All"||i.category===cat)&&(mwCat==="All"||hasMW(i,mwCat))}
 function hasMW(i,c){return !!(i.mw&&i.mw.indexOf(c)>=0)}
 function isMW(i){return !!(i.mw&&i.mw.length)}
 function statRender(){var s=$("stat");s.textContent="";
@@ -243,7 +244,7 @@ function setHH(){document.documentElement.style.setProperty("--hh",document.quer
 window.addEventListener("resize",setHH);
 function mainRender(){
   var box=$("mainbtns");box.textContent="";
-  var wn=DATA.items.filter(function(i){return !isDone(i)&&kwMatch(i)}).length;
+  var wn=DATA.items.filter(function(i){return !isDone(i)&&shown(i)&&kwMatch(i)}).length;
   [["All","সব খবর"],["Work","কাজ ("+wn+")"]].forEach(function(m){
     var b=document.createElement("button");b.className="mainbtn"+(m[0]==="Work"?" work":"")+(mode===m[0]?" on":"");
     b.textContent=m[1];b.setAttribute("aria-pressed",mode===m[0]);
@@ -251,14 +252,14 @@ function mainRender(){
     box.appendChild(b)})}
 function render(){
   imgN=0;
-  var f=$("filters");f.textContent="";
-  f.appendChild(dropdown());
+  var f=$("filters");var old=f.querySelector(".ddm"),top=old?old.scrollTop:0;f.textContent="";
+  f.appendChild(dropdown());var now=f.querySelector(".ddm");if(now)now.scrollTop=top;
   var sp=document.createElement("span");sp.className="sep";sp.textContent="|";f.appendChild(sp);
   ["ঢালিউড","বলিউড","হলিউড","টেলিভিশন","ওটিটি","গান","অন্যান্য"].forEach(function(c){
     f.appendChild(chip(c,"cat",c===cat,function(){cat=(cat===c?"All":c);render()}))});
   var sp2=document.createElement("span");sp2.className="sep";sp2.textContent="|";f.appendChild(sp2);
   MWCATS.forEach(function(c){
-    var n=DATA.items.filter(function(i){return !isDone(i)&&(mode==="All"||kwMatch(i))&&hasMW(i,c)}).length;
+    var n=DATA.items.filter(function(i){return !isDone(i)&&shown(i)&&(mode==="All"||kwMatch(i))&&hasMW(i,c)}).length;
     f.appendChild(chip(c+" ("+n+")","cat mwc",c===mwCat,function(){mwCat=(mwCat===c?"All":c);render()}))});
   mainRender();
   prune();setHH();$("kwbtn").hidden=(mode!=="Work");$("kwn").textContent=readKw().length;
@@ -333,18 +334,19 @@ function dropdown(){
   w.appendChild(chip((src==="All"?"সব সাইট":src)+" ▾","",true,function(e){e.stopPropagation();ddOpen=!ddOpen;render()}));
   if(!ddOpen)return w;
   var m=document.createElement("div");m.className="ddm";var c=srcCounts();
-  function item(label,count,on,fn,cls){var x=document.createElement("button");x.className="mi"+(on?" on":"")+(cls?" "+cls:"");
+  m.onclick=function(e){e.stopPropagation()};
+  function item(label,count,on,fn,cls,href){var x=document.createElement(href?"a":"button");x.className="mi"+(on?" on":"")+(cls?" "+cls:"");
+    if(href){x.href=href;x.target="_blank";x.rel="noopener noreferrer"}
     var s=document.createElement("span");s.textContent=label;x.appendChild(s);
     if(count!=null){var n=document.createElement("b");n.textContent=count;x.appendChild(n)}
-    x.onclick=function(e){e.stopPropagation();fn()};m.appendChild(x)}
-  item("সব উৎস",DATA.items.length,src==="All",function(){src="All";ddOpen=false;render()});
+    x.onclick=function(e){e.stopPropagation();if(href&&(e.ctrlKey||e.metaKey||e.shiftKey))return;e.preventDefault();fn()};m.appendChild(x)}
+  item("সব উৎস",DATA.items.filter(function(i){return !i.dup}).length,src==="All",function(){src="All";render()});
   // বাম ক্লিক: মূল পেজে শুধু সেই সাইটের খবর। ডান ক্লিক: সাইটটি নতুন ট্যাবে খোলে।
   Object.keys(DATA.per_site).forEach(function(s){
-    item(s,c[s]||0,src===s,function(){src=s;ddOpen=false;render()});
-    var x=m.lastChild;x.title="বাম ক্লিক: শুধু এই সাইটের খবর · ডান ক্লিক: সাইট খুলুন";
-    x.oncontextmenu=function(e){e.preventDefault();e.stopPropagation();window.open(SITE_URL[s]||"https://"+s,"_blank","noopener,noreferrer");ddOpen=false;render()}});
+    item(s,c[s]||0,src===s,function(){src=s;render()},"",SITE_URL[s]||"https://"+s);
+    m.lastChild.title="বাম ক্লিক: শুধু এই সাইটের খবর · ডান ক্লিক: নতুন ট্যাবে খোলার অপশন"});
   pendSites().filter(function(h){return !(h in DATA.per_site)}).forEach(function(h){item(h+" (waiting for update)",null,false,function(){},"pend")});
-  item("＋ নতুন ওয়েবসাইট",null,false,function(){ddOpen=false;render();openAdd()},"add");
+  item("＋ নতুন ওয়েবসাইট",null,false,function(){openAdd()},"add");
   w.appendChild(m);return w}
 function ghCfg(){try{return JSON.parse(localStorage.getItem("bn_ghcfg")||"{}")||{}}catch(e){return{}}}
 function guessRepo(){var h=location.hostname;if(/\.github\.io$/.test(h)){var p=location.pathname.split("/")[1];return h.split(".")[0]+"/"+(p||h)}return""}
@@ -396,7 +398,6 @@ $("addurl").onkeydown=function(e){if(e.key==="Enter")addGo()};
 $("addclose").onclick=function(){$("addpanel").hidden=true};
 $("addpanel").onclick=function(e){if(e.target===this)this.hidden=true};
 $("addcopy").onclick=function(){var t=$("addjson");t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand("copy")}};
-document.addEventListener("click",function(){if(ddOpen){ddOpen=false;if(DATA)render()}});
 DONE=readDone();reindex();
 function safeRender(){if(DATA&&!pressing)render()}
 document.addEventListener("pointerdown",function(e){if(e.target.closest&&e.target.closest(".tick"))pressing=true},true);
