@@ -1,28 +1,41 @@
 {
- "generated_at": "2026-12-26T03:43:04.568659+00:00",
+ "generated_at": "2026-12-26T04:44:53.042741+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
   "risingbd.com": 15,
-  "prothomalo.com": 31,
+  "prothomalo.com": 32,
   "bd-pratidin.com": 28,
   "somoynews.com.bd": 10,
   "jamuna.tv": 2,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 8,
   "ittefaq.com.bd": 0,
-  "kalerkantho.com": 10,
+  "kalerkantho.com": 11,
   "dailynayadiganta.com": 10,
   "amarsangbad.com": 7,
   "protidinersangbad.com": 1,
-  "jugantor.com": 19,
+  "jugantor.com": 21,
   "dailysangram.com": 0,
   "mzamin.com": 19,
   "dainikamadershomoy.com": 0,
   "bonikbarta.com": 19,
-  "samakal.com": 26,
+  "samakal.com": 25,
   "dailyjanakantha.com": 0,
   "bhorerkagoj.net": 10
  },
  "items": [
+  {
+   "title": "বয়স নিয়ে শুনেছেন নানা কথা, ৫২-তে আবার মা হলেন হিলারি সোয়াঙ্ক",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zekxES0JMTHdqQUxCZVM4cml2VTVjclFxNEpnbFZfbmthQzVEWjcyR0VDc2ZqY0wwS1BoN3NBUHNpX19OaTZGZ3RXN3JMVi1vVHRFcC0xY3l1NVdZaDJvdU0yREVWQWlZZ0c0M0J30gF7QVVfeXFMT2NZZlZKRDhQOWcyYzZqQjFEQi1DZi1WOTR4dkdvbkJMTFNNOGp6d0F2Si1iZ1hPSktSSDc5c0o1bzZsVUlMMXpPeUdYZTlSZXJiLVNJckdwbzBFSWFJYVh6VlJVb0ZUejlEV3cwRGFUY3hBQVRFcVRzanVn?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T04:23:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "মিরর সেলফিতে স্বামীর সঙ্গে মিমি, হানিমুনে কোথায় গেলেন নায়িকা",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15Q093T0NpUkZNTjBQNjFESDRhOEktZ004aFNFUG9vVDBDU25vdENuYkN6ZTd3SGM1VWhmeUs4MmxjM25KZXVmc3pUNUJJVFN5V3BjZWh5TGNmcmtEUC1fNHZzd3h0aWdVeHdLSmZB0gF7QVVfeXFMUGlRd05NUDE4d28wM1RkdzJVdkNVSmh2d0VQYVdDQWJlNmRULWk3YWdyb1JSRHRXdmZBa0FvcXJXemdBd2c4ZFJDTnltSHhjZ1NSLXFzdXpRUXR3eUNuQ3k1NHRJcVhpYXR0V0V5MHM3MTNtaHRvcUtkZnVv?oc=5",
@@ -305,10 +318,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T15:02:53+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "jugantor.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -582,10 +597,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T12:39:46+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "jugantor.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -741,6 +758,19 @@
    "mw": []
   },
   {
+   "title": "ক্রিসমাসে ‘হাওয়ায় আনন্দ’ নিয়ে হাজির কুসুম",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdVVMNTJtcGdJZGdfbGlyTG1TZER5VkktZDRSRml1LUtyMFh5c1N3NWtFODhLZFdhYXJHSzY5bUdrMktVbnczUVoyc3FPVUVVUGxGclB4bm5BdVFKSmJyNmoxbmR3QnFQcXRkclNRQ3lRX2NoSXc?oc=5",
+   "source": "kalerkantho.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T09:53:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "দেশে ফিরলেন শাকিব খান, ‘রাজ্য’ ঘিরে বাড়ছে ধোঁয়াশা",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUcXV4b2xiWDJMUC1WLS10UjVrOFcyUzVIdjFkQnRrYWk5QjJBVlZJM1dKWk9jVVFBQjJOZFg1NHdqZnlQOGZUNmxOSmFUYWNUOGItdm51SmhiQQ?oc=5",
    "source": "jugantor.com",
@@ -836,7 +866,7 @@
    "trending": true,
    "trend_term": "নাটক",
    "also": [],
-   "trend_score": 100,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -1058,7 +1088,7 @@
    "trending": true,
    "trend_term": "নাটক",
    "also": [],
-   "trend_score": 100,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -1107,10 +1137,10 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-24T23:52:22+00:00",
-   "trending": true,
-   "trend_term": "মিমি চক্রবর্তী",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -1410,7 +1440,7 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HeEVHRkNLZjNmTVE3dzNzRGFsVjdTR2UzeWR2SERYRURTTHlXc1lCT3NiZkRkY0RYWUNEUmE4NjF2SjlPN21EdjZuUUhzY3ROLXJZVWFsWnl2dw?oc=5",
    "source": "jugantor.com",
    "category": "ঢালিউড",
-   "image": "https://www.bing.com/th?id=ONUT.VDqCERsExtTADtYyqMLN0g&pid=News",
+   "image": null,
    "published": "2026-12-24T14:14:10+00:00",
    "trending": false,
    "trend_term": null,
@@ -1751,11 +1781,12 @@
    "image": "https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-Design---2026-12-24T145419002-20261224085426.jpg",
    "published": "2026-12-24T14:54:26+06:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "atnnewstv.com",
     "prothomalo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -2189,11 +2220,12 @@
    "image": null,
    "published": "2026-12-23T23:48:59+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "atnnewstv.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
