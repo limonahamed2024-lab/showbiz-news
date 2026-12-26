@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-26T16:32:27.419531+00:00",
+ "generated_at": "2026-12-26T17:29:52.236719+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
   "risingbd.com": 25,
   "prothomalo.com": 42,
-  "bd-pratidin.com": 32,
+  "bd-pratidin.com": 34,
   "somoynews.com.bd": 21,
   "jamuna.tv": 3,
   "atnnewstv.com": 11,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 13,
+  "dailyinqilab.com": 14,
   "sangbad.net": 19,
   "manobkantha.com.bd": 0,
   "suprobhat.com": 0,
-  "bd-journal.com": 0,
+  "bd-journal.com": 8,
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 9,
   "khoborpatrabd.com": 4,
-  "kalbela.com": 0,
+  "kalbela.com": 23,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 9,
@@ -32,12 +32,83 @@
  },
  "items": [
   {
+   "title": "পরিচালক সমিতির সভাপতি শাহীন, মহাসচিব রানা",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UbzM4dDNrNTVQcXkzUUZHNnF3bW1IeDJtWEF4NzNKOFR4WFgtY0xfa2daWlZ5WmRwb09wMWFWOEdVNlFvTTI0MFR1YlQxZmhiNGhEcTZoSnJGaWliUHp4TXc4UEJNdS1yNXhPTg?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T17:18:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘কিং’ সিনেমার বিতর্কিত দুর্গাপূজার দৃশ্য বাদ দেওয়ার ঘোষণা, নীরবতা ভাঙলেন শাহরুখ খান",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KSUVyTUxYdHFMLTV0RlZvVjFBRHRZM3VnRVlIZTBwenZsZUs5VF9vY1o3Qk8yVi1CZ2NLMTRJdGpuQnB1b0hHSEdLMGRmTmFpTk5OdEUzWTU5OFFUMzYtd24wczBGZw?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-26T16:57:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "পরিচালক সমিতির নির্বাচনে সভাপতি শাহীন সুমন, মহাসচিব অপূর্ব রানা",
+   "url": "https://news.google.com/rss/articles/CBMi7wVBVV95cUxPaDhiZUhsRFRXbGtLTlhJTlo1aE42cTdwVWh1UmdTOWdNQUlXN200TVMwSjQyS0RrRHNaQXRGdVByR3hPWUZqMFZRTXRUVXdVY2txV1lfUW9zWVNTUlhsbWVMMC1nMkhRY3JESGU4M1RtYTNtMUpEbm90TXlIWGM5ZUg3M2M4SjVHb3Vyb0o4R19MU3ZHNTVzZTNfX2FyTjQ0LUVWMDRyTFA2aVBIdFh4U0JtRkVNX1pibFliUC1PWndLYlpqcUxtQXA3c3FoYmNVX290Y2ZMUlVLQWRXREY5M0g1eGpqcnQ3elA0TkZjTVdUZzRGZldqSEJ3RnNzblc1eWRVUGZGZHB6bUNwZjNEZno5YmpYS2ZBMWI0R25xUndHaEM0cEJMUW9EclhNMjBkNGlteDhmTXN2UGxoak9lYnVpNzhqWm1FQmVpVVQ3d0YyNjgxaU9SLVlqR1ZXYkF0bnYzbG1BbU5GRHREOTBGbGxWaHNjV2UtVHZlYUVIWUt1NFgzNXlqT3JGaDBMUXlua1NNMDEzT2tBNWl6VkZJWmFheFJhcXozb1VHMTg0QWhvSlJ0TU9GM0taMzhLZFFvMGFqbnBMa3VLeWhEWjlZWnRwdVl6dUZ5alVtSThFWXh1cG9WME9jWjkydzZVM2ZacDI5cHlzLVF0UUR0WTVtTlVOazhPS2Q3Xzh4aDFwQm8yTWJnSElTcHJxUkczMEpaRV9yX2NCX1psQ2VLVjRaYy00VjJiejNpeHpyVnJCcU1jMnVXTnk5ZER1dHpmU0FTeTlIcFJCaUpMdzk1eERETWlEMTY1S0NhWjhlWm1EU1ZxZ01nc0t5T29vcWtyS0RGcEVhdEhhY01zYUtGakFubWhSWE91RW4waUNTZUdzdDY3YmZORmhNNnlMbzZYSU45MWNQTGMxYktWUGNNa002VVFhVTAyZWZwT09qSXJEMUQ5RHo3V3l1V2I2V2ppNWZjeFYwTnBOdjgwaXU1RHVR?oc=5",
+   "source": "bd-journal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T16:49:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "দুর্গার সাজে নারীদের মারামারির দৃশ্য, আইনি নোটিস পেল শাহরুখের ‘কিং’",
+   "url": "https://news.google.com/rss/articles/CBMi_AVBVV95cUxPVlk2VUJwVDVOS3NLN2tIQUltUW9kMDRJWFctcnp1b0dpOWN0MUhCX0d5Njh5QUU2SjZ6b1RuenZjdzFjV1NBQ1ZPS3FnWjNuY2Rray1sT3BibldCQXQxbTVvSWVBMURBcFc4OTN2SV9ZMFl5UmYzODZMaWNaSWVLbGdiX3BXQ3JIZmJ4Q25VTTdnbGlhYzB3LWtaTFdCaEdPclozdzJYV2pTTGtrWGdMZlhQMGFpdU5hUGRRZ2xPV3lCNHJyVFpDUFNfc01kSVNYbGZKVjd1eUlhUW1CdThjR0V1MHNQcEFYTnM5OU9OeEpDSlg0WU42dk5kSkx0MTZFYWxMMzQ1aGp4eU1jLVlpekdDMGFUSzhxcnpnbjdXQ0Riekx0YmtuakNsaDM2Q3pyT3k4SFRtQ2hkeHdXeXpvcVlLWDhFZDlvVTQ3WGdMdTltMy1JWXg3bEp3aE1jRldDZDZ2R2E0MVhaWkxmY1otSnFISVFVdDdMdGZSXzZvWC1relRDaFNUQWphUnJQMjNwZktvbXpQRWtlZXBsUmpJYWpVM2Vad2NtaDhxUEh5ZW1rRThqS0M1QVotN2ZfWXJwcFJwbDZHSzRrUTRiNzlXbHFvUnhFcjBhVzR4cWtfb1JFWktYQlRtUmFwQU1aa2V3bERvZVctZEtQYXljWlFWVHgyZ1RON1l5UlZVUG1YOWcwV20yTU15TWxJQjFOMmg5dWp0TFUxUGJHNFBOQmVENEhfNkhpUzlZYWZCdHZiR0dRWVkwenpHZDh3TWQ4QTFWWkZLZ3JPYWtPQ3MzUHk4SVQwdFlsaTRxSnJkYXJDM3ZubDZMZVZhY2N3YXZuNEhSQ3A2S0tLMmxfTEJEZGFlOUpmOV9ocEg4dGJCeE5CSVlScWIxQlZKZTFxc1RWRXhjM1Y4Sjd3NWFSQ0J6ZzVESFIxN0NCSngyVWJjYndidDJwZVVzdkllYVFJeDNUMG9LdE4tSVQxZmFFRFA1NFdrd0s2bGhkSVRhNXJUaA?oc=5",
+   "source": "bd-journal.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-26T16:44:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "রাশমিকাকে নিয়ে কেন এত দুশ্চিন্তায় ছিলেন বিজয়?",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EV0dkVkE3cDJDOXY2M3k0aC1EOUM5M0RXYzB4NnROdXh4VTVFeU9tY0docTY5ZEdZSnUwem1FZ0M3UV91blJaOWdBa0UxZno5Y2x2MXBuWV9wS1NuenJ6STVUMTFZSERmX29XSQ?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-26T15:51:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিশেষ দিনটি যেভাবে কাটাবেন সালমান",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54QlF6NWVVaWJqV3dkMWtxYkJhUVlnV191TmRuOThVZ0x6UV9uRGJNb0NiMzJmMWk4ZHRKRVRqcjNkWDJVdGNDdF9JTkhIa0VfeDBadENIQ0FjWFdxSktBal9vRnRtV2gxRWtFSg?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T15:42:10+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -64,10 +135,13 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.evfGTHAnqqfJ81Wfisf6Qw&pid=News",
    "published": "2026-12-26T15:17:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "bd-journal.com",
+    "bd-pratidin.com"
+   ],
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -366,7 +440,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MmE0ZVc0Sm5RWWlsUTl1dk1vcVVvUlBiUVpTbEwwUFBQZi1STnhVa2pQX0R4ajZDcXMxZ1dJWTBXVVoxSWdLZkNOcW0za0FGNUJ1azdGNHg2aFBSaWJrZC1YMTRtMUZIMERyUDln0gF7QVVfeXFMT3IyaEh0UUpiTG1zQkY2Rm94VVRnaEw5c0lnM2JzMTAtVnE3UmJ6YldNbWdKU0Q1ZlNaZGtJc2xaRllyR1ZRLUlWeV8zc1FSRnNRMWMtY0YxNmJHWlBlVW1lc0JwM3NFbTkwR2loOHQ5dGZxVlV3ZFc3LTNR?oc=5",
    "source": "prothomalo.com",
    "category": "গান",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.O2f625YC4Ci3krkpUQ3Dig&pid=News",
    "published": "2026-12-26T10:30:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -480,11 +554,12 @@
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982759546154_social.jpg",
    "published": "2026-12-26T15:04:00+06:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "dailyinqilab.com",
     "dainikbangla.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "আলোচিত"
    ]
@@ -629,11 +704,12 @@
    "image": "https://www.bing.com/th?id=ONUT._r8FKMCpYzKq_jfoaBaikQ&pid=News",
    "published": "2026-12-26T07:30:00+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "bd-journal.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -1794,7 +1870,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBNDhTRExzWExTQTRPRlZ2UWM0azJVQVlyN1lfSWdrVU1xb3QwRXJhYnVxRExUV09jYmRBck5saGsxQkJGa1pKZVZaMGtORElfTTdRVEM5eEFsVmtsSVBoQ1Y0T0FaY1U?oc=5",
    "source": "dailyinqilab.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.fUvcpR-pD2n3uiBr3QpxvA&pid=News",
+   "image": null,
    "published": "2026-12-25T06:09:09+00:00",
    "trending": false,
    "trend_term": null,
@@ -2903,7 +2979,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90ZUUwbjVZdy1HSERjYXhDMTVyUnoxb1FOcXp1djQ5M0Y1YXNZNDItdU9Ka3BZTW1WZzZic2ZoZVVtM2QwRnd6WFJNd0VEWVBnTmVnQnZqcU5LdERwRndhVzhsclU?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.pM1DvMdV8l0j-20OpePnYA&pid=News",
+   "image": null,
    "published": "2026-12-24T08:50:16+00:00",
    "trending": false,
    "trend_term": null,
