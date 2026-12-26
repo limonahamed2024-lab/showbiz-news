@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-26T09:32:42.086518+00:00",
+ "generated_at": "2026-12-26T09:45:36.706739+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
-  "risingbd.com": 0,
+  "risingbd.com": 20,
   "prothomalo.com": 36,
-  "bd-pratidin.com": 31,
+  "bd-pratidin.com": 32,
   "somoynews.com.bd": 15,
   "jamuna.tv": 2,
-  "atnnewstv.com": 9,
+  "atnnewstv.com": 10,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 13,
   "sangbad.net": 12,
@@ -15,7 +15,7 @@
   "suprobhat.com": 0,
   "bd-journal.com": 3,
   "alokitobangladesh.com": 0,
-  "sorejominbarta.com": 5,
+  "sorejominbarta.com": 6,
   "khoborpatrabd.com": 0,
   "kalbela.com": 23,
   "sharebiz.net": 0,
@@ -31,6 +31,46 @@
   "dainikbangla.com.bd": 17
  },
  "items": [
+  {
+   "title": "হলিউডে আলোড়ন তুলেও সিনেমায় জায়গা হয়নি এআই অভিনেত্রী টিলির",
+   "url": "https://www.atnnewstv.com/details/34782",
+   "source": "atnnewstv.com",
+   "category": "হলিউড",
+   "image": "https://www.atnnewstv.com/assets/img/news/35406.webp",
+   "published": "2026-12-26T15:33:42+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘বিলেত রাজা’ থেকে ‘বড়াই করে’: ২০২৬ সালে জনপ্রিয় সিনেমার গান",
+   "url": "https://sorejominbarta.com/entertainment/article/1005624",
+   "source": "sorejominbarta.com",
+   "category": "গান",
+   "image": "https://sorejominbarta.com/news-share/1005624/c679173081c5b7d7.jpg",
+   "published": "2026-12-26T09:32:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৫২ বছর বয়সে তৃতীয় সন্তানের মা হলেন অস্কারজয়ী অভিনেত্রী হিলারি",
+   "url": "https://somoynews.com.bd/news/entertainment/88336ef23542",
+   "source": "somoynews.com.bd",
+   "category": "হলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/255-1798275851.jpg",
+   "published": "2026-12-26T09:05:36+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "দুর্গাপূজার দৃশ্য নিয়ে বিতর্কে শাহরুখের ‘কিং’",
    "url": "https://sangbad.net/news/26641/",
@@ -70,6 +110,20 @@
    "published": "2026-12-26T08:50:06+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিমানবন্দরে আটকের খবর গুজব, ফ্লাইট মিস করেছি: নুসরাত ফারিয়া",
+   "url": "https://sangbad.net/news/26639/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982752711061_social.jpg",
+   "published": "2026-12-26T14:50:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -140,6 +194,19 @@
    "mw": []
   },
   {
+   "title": "‘রাকা’ সিনেমা ঘিরে পরিচালকের বড়সড় পরিকল্পনা",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Tb21BbWJ2X1NoaURVMWctZEpGTl82ZS0yTFRVbExLV0xaZ3h5YzVPSldJZzdQSm81UDB2UVFDdUNGZ1phQm9zNXVQdlVuYlJmaWRmaEc3LUZ6RS16TW5VeXVEYWEzUjJ4ZE5KMg?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-26T08:18:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "বছরজুড়ে কনসার্ট সংস্কৃতিতে নতুন মাত্রা",
    "url": "https://somoynews.com.bd/news/entertainment/17dc9b81daf9",
    "source": "somoynews.com.bd",
@@ -181,19 +248,6 @@
    "mw": []
   },
   {
-   "title": "জঘন্য অভিনয় পেরিয়ে ‘কিং’–এ বাজিমাত সুহানার",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qT2JTZ0FCNTRfQjQwOFU5ZVlpUVhLT3E2enloWGY2SjlVNFFqdFdaTjJNUjF6SVB2VVpxS1g0el9wOElxejdWNG1iTUxfeXZUZF95V2VRRTV0ZVktQU1LN3ZOZVpxUGoyVWFJbWdB0gF7QVVfeXFMTTYyYURxVG9IOHE1bnkwdy1kNWpjbHRXRTZhTDg0T1Ztcm4wNllYUDlEYldqRGZ2T1J1aFBVTWIydzBGelZJNldrbUUyT0YwdVRic01wRmJkRENjR0xTWmZhYjR0RWRSR1ZlLTJXV09nZ282cnRCU0Y3Qm5n?oc=5",
-   "source": "prothomalo.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-26T07:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "যে কারণে আইনি নোটিশ পেল শাহরুখের ‘কিং’",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWnF3S0pxMWhjSEpDSThvVVFQN3JSSkYwR1Q0bVFlSll0RGM2NFBsVWc4N1Jmbm1qNjlNUWJfM1hXVWpORUhfRXFiV3NyRXdnQllWaTVZMUVaOU9DSzdn0gFSQVVfeXFMTVNkSzNyNWg1THg5ZzZVdmo2bF9oR3Nfa0NnUGVlbl9keW43Z3NTalhHNGpNamgyWW8yLXVYQmx6VXJUaHhuazlUQ3d1MmJJMWYtQQ?oc=5",
    "source": "risingbd.com",
@@ -207,6 +261,33 @@
    "mw": []
   },
   {
+   "title": "জঘন্য অভিনয় পেরিয়ে ‘কিং’–এ বাজিমাত সুহানার",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qT2JTZ0FCNTRfQjQwOFU5ZVlpUVhLT3E2enloWGY2SjlVNFFqdFdaTjJNUjF6SVB2VVpxS1g0el9wOElxejdWNG1iTUxfeXZUZF95V2VRRTV0ZVktQU1LN3ZOZVpxUGoyVWFJbWdB0gF7QVVfeXFMTTYyYURxVG9IOHE1bnkwdy1kNWpjbHRXRTZhTDg0T1Ztcm4wNllYUDlEYldqRGZ2T1J1aFBVTWIydzBGelZJNldrbUUyT0YwdVRic01wRmJkRENjR0xTWmZhYjR0RWRSR1ZlLTJXV09nZ282cnRCU0Y3Qm5n?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T07:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পাকিস্তানে মুক্তি না পেয়েও নুসরাতের গানে আলোচনায় শাহরুখের ‘কিং’",
+   "url": "https://sangbad.net/news/26612/",
+   "source": "sangbad.net",
+   "category": "বলিউড",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982668146010_social.jpg",
+   "published": "2026-12-26T13:28:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "বাবা শাহরুখ খানের ছবি পুড়িয়ে ‘কিং ২’ সিনেমায় আসছেন আরিয়ান খান!",
    "url": "https://somoynews.com.bd/news/entertainment/46b10743349f",
    "source": "somoynews.com.bd",
@@ -215,6 +296,20 @@
    "published": "2026-12-26T07:16:52+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘না’ বলেই প্রশংসায় রুনা লায়লা",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aRXc2Rm9TdVhSdmtqRWcwQjJZZVV1VkNUNVBLUkNtRmgtU2FwWVVQVk02d3dNNDl2d3dSdW81QzZyZDNPQ3o2N0RsYmZGYXIwZUVNSzJHTzVWMUUtREM40gFSQVVfeXFMT2s1ZWl3U1RCMS1UMlpwRmJaTVhEbW00eGd2VV84ZlZpYzJfVkJ1ZEt1aDRVOHlkZ1Y1SlRwcEgwU0dFM1hrUkhCTHRPb2s1dHFEdw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T06:43:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -257,6 +352,36 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "বড়দিনে তৃতীয়বার মা হলেন হিলারি সোয়াঙ্ক, বয়স ৫২",
+   "url": "https://sangbad.net/news/26603/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982637713732_social.jpg",
+   "published": "2026-12-26T12:33:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পূজামণ্ডপে অ্যাকশন দৃশ্য ঘিরে বিতর্ক, ‘কিং’ বয়কটের দাবি",
+   "url": "https://www.atnnewstv.com/details/34769",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35393.webp",
+   "published": "2026-12-26T12:14:51+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
   },
   {
    "title": "পূজামণ্ডপের অ্যাকশন দৃশ্য ঘিরে ‘কিং’ বিতর্ক",
@@ -310,6 +435,34 @@
    "published": "2026-12-26T11:30:00+06:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "হানিমুনে কোথায় গেলেন মিমি",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iZGFfeEFJWnNsU1BBZlBYRHpjNVBJeTJMYWctWlJrdEtaS2ZPZlJ0R3pQOHRSVGlYMTMwT0RVWnpubEdtekR6N3F1VzE4eFJMQWMxRTdjcUxuYk50VGZGY19iYng2Z3dSQzJjUQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T05:24:54+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আইনি জটে শাহরুখ খানের ‘কিং’",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSRS1fcExZM0xNRWpFYllTY0hyV09rT05ZbFJPRS03cE16TEVKdVZXcll2NHliYkd0QlZnajhyUndWMGhfNTYzM0RzMXg2SkJUUm0wZUFhWVZiaVI1RldfdmpuZ3lzbnA1M1h4NA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-26T05:23:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -378,10 +531,12 @@
    "category": "গান",
    "image": "https://images.ajkerpatrika.com/og-images/Apas-Runa-Laila-(3)-56a8f4.og-image-overlay-04a878.jpg",
    "published": "2026-12-26T03:44:48.545886+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "risingbd.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -545,6 +700,78 @@
    "mw": []
   },
   {
+   "title": "অভিনেত্রী বললেন ‘ফ্লাইট মিস করেছি’",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94VDVLZDlOOVZUVnBNd0VFTnJ3czAwNWFzd1NQME1wRDEtcVI5Ujh4VFJkRVlLUHNFb1FJejVQdWFzQ0UtZ3F4a0RTWXZfSWJERUlhaHZZQWF5U1lLSTNMaGJ6U3FLdWtTWk92VkE2SkFnb1k?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সানি লিওনকে হুমকি",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxZzc5c05CSDlXVWdUQ3RhblM0X0s5eTNFV1dCRktORnlWd19CZV9HMzNoektma3l4aUdLYzF0TVdNNHZKeXVuWFVmeDJwUGNIV0lSLWpDd09ncWxmZzJRRDJnMTUyYmwtaHhMenA1OUZJbzQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "দুর্গাপুজোর দৃশ্য নিয়ে আইনি নোটিশের মুখে শাহরুখ খানের ‘কিং’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92032",
+   "source": "dainikbangla.com.bd",
+   "category": "বলিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/26/_Image__23.jpg",
+   "published": "2026-12-26T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ডিজনি প্লাসে রেকর্ড গড়ল কোরিয়ান সিরিজ ‘দ্য রিম্যারিড এমপ্রেস’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92031",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/26/_Image__21.jpg",
+   "published": "2026-12-26T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালে সবচেয়ে বেশি ভিউ হওয়া ১০ গান",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PU05KYXNfRDAyMEFJdWRNRHFXcU82ejMxMGFJdGx1SlY0RVVzWHpZeVR0dnYzMGk3TFk4bnY1Ym8tRWx0SkdiRE5EY1JoVDJNLWI3djdBRDZ0dGMzYXg1YjZXZE1KM0XSAXRBVV95cUxON2Y0ZW1nQUpTd1haVUZVOGdNcXgxR1dyNm9iTk5ndUFtd0FTbTZhdWJvYUFmeWVpYzFmR2RPVzMza1Zva1VDWGlKd0xXZm5TYmU3alFhQnhaQm5Bb3kwR1MyWlpFYk1lY01VR2wwTzFtajB1aw?oc=5",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-25T16:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "‘কিং’-এর প্রথম দিনের বিশ্বব্যাপী আয় ১০০ কোটি রুপি ছাড়াল",
    "url": "https://sorejominbarta.com/entertainment/article/1005403",
    "source": "sorejominbarta.com",
@@ -609,6 +836,20 @@
     "jugantor.com"
    ],
    "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "মাহিকে ফের রিমান্ডে নিতে চায় পুলিশ",
+   "url": "https://www.ajkalerkhobor.net/news/210941",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/25/ak_1798186605.jpg",
+   "published": "2026-12-25T14:15:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -679,9 +920,25 @@
    "mw": []
   },
   {
-   "title": "ধার করা ক্যামেরা থেকে ‘ছায়াবন্দনা’, নাসির আলী মামুনের পাঁচ দশকের শিল্পযাত্রা",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zam90OFl4Y0pHWm1uMUZUUGpuZV9yMzVDRUZ1M0RHUzkyUmpYVklxU2FhNHFTdGhxT1Y5ZTIxRTNqUG9EY2h1SG16QzRNa3BTdk1YRDd6dkpNcGJZZjBvMk5Ybll1eTdsLTBuVGRrVdIBfEFVX3lxTE9BY240M011aHo0TnE0MzF0M1FfdnozdXJUZ1loVG81aURGTm96cVhXX1NvV2t6Rk9vUVJxUFdSNW9jOURhX3lKX3QyYlhmbFhUNDNrQjRVbUROZl9ZeHN1YjVDRUcxbUlDVzR5QzNqUHFZUmF0NmxoUXRmMlI?oc=5",
-   "source": "prothomalo.com",
+   "title": "সানি লিওনের কাছে ১০ কোটি রুপি চাঁদা দাবি",
+   "url": "https://www.bd-bulletin.com/entertainment/18312",
+   "source": "bd-bulletin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/25/resize-600x315x1x0-image-18312-1798204294.webp",
+   "published": "2026-12-25T19:11:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "প্রতিবাদ করলেই আমাকে আলাদা করে দেওয়া হয়: মম",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtS3BTbTJ4MUMxbW12NUE0QXFiY3BObWxaLWxYLVlNd2tPdDFUaDJiNkNZcDZ2dkN2Qy1BVlRQejVqdG5INl8yRi03VFZtaERpZ2tMYkpjSFZ4VDFCT2pJ0gFSQVVfeXFMTWJyNUJQRFJfanJWRm04ajktMXRVcEQtRzhMS1ZtbTVRaTBSVnVOQk80emFSdFVlUkgxaGFFU2tNZlM1TWFfZGJSenFRby1CUmxSdw?oc=5",
+   "source": "risingbd.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T13:00:00+00:00",
@@ -692,9 +949,9 @@
    "mw": []
   },
   {
-   "title": "প্রতিবাদ করলেই আমাকে আলাদা করে দেওয়া হয়: মম",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtS3BTbTJ4MUMxbW12NUE0QXFiY3BObWxaLWxYLVlNd2tPdDFUaDJiNkNZcDZ2dkN2Qy1BVlRQejVqdG5INl8yRi03VFZtaERpZ2tMYkpjSFZ4VDFCT2pJ0gFSQVVfeXFMTWJyNUJQRFJfanJWRm04ajktMXRVcEQtRzhMS1ZtbTVRaTBSVnVOQk80emFSdFVlUkgxaGFFU2tNZlM1TWFfZGJSenFRby1CUmxSdw?oc=5",
-   "source": "risingbd.com",
+   "title": "ধার করা ক্যামেরা থেকে ‘ছায়াবন্দনা’, নাসির আলী মামুনের পাঁচ দশকের শিল্পযাত্রা",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zam90OFl4Y0pHWm1uMUZUUGpuZV9yMzVDRUZ1M0RHUzkyUmpYVklxU2FhNHFTdGhxT1Y5ZTIxRTNqUG9EY2h1SG16QzRNa3BTdk1YRDd6dkpNcGJZZjBvMk5Ybll1eTdsLTBuVGRrVdIBfEFVX3lxTE9BY240M011aHo0TnE0MzF0M1FfdnozdXJUZ1loVG81aURGTm96cVhXX1NvV2t6Rk9vUVJxUFdSNW9jOURhX3lKX3QyYlhmbFhUNDNrQjRVbUROZl9ZeHN1YjVDRUcxbUlDVzR5QzNqUHFZUmF0NmxoUXRmMlI?oc=5",
+   "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T13:00:00+00:00",
@@ -763,6 +1020,22 @@
    ]
   },
   {
+   "title": "চিত্রনায়িকা মাহিয়া মাহি ফের ৩ দিনের রিমান্ডে",
+   "url": "https://www.jamuna.tv/entertainment/670358",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/25/Mahiya-Mahi-pic-6b2e5039bf4a3.jpg",
+   "published": "2026-12-25T17:09:23+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "নোলান থেকে মার্ভেল, এক বছরেই বড় বাজেটের ৩ সিনেমায় জেন্ডায়া",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85SHgxd3EwSzd6cm1zNWVtcHluV041T254eE9fYV9PR0gtamlhZDNwbjRwd1pLbDZxaUpRRkIta0F0a1lNMHpfQXBGQkxJdEt0X1BQNWhUOUVBZHYySTlFNjNqWVFKOUVKcTZtRA?oc=5",
    "source": "bd-pratidin.com",
@@ -784,6 +1057,20 @@
    "published": "2026-12-25T10:59:39+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মাহিয়া মাহি ফের তিন দিনের রিমান্ডে",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tT2dGME0wS3ZWMC1HbVV3Z3dKeXQ4S2NuekJqUFdqVUJ5T3FtZldxRjdkR0QwTEc2Z1BhZ05lNjRqMXg3dUFkR0FWNm5Ybk9jcWhONHRXZ2hyUHpIeU42RWljVVN5S3U4ZExJXw?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T10:31:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -871,6 +1158,34 @@
    "mw": []
   },
   {
+   "title": "ফ্লাইট মিস করেছিলাম, বিমানবন্দরে আটকে দেওয়া হয়নি: নুসরাত ফারিয়া",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tRkphdlVZUVhpbzI0QlEzd0xpak1wX3dzZlpNY0I0VG5iTjFYWUdLVjA2MkdtLXVpVEM0Y0tOeG0xZzF4dWlOSzRMZFdjZ3Zhd1dIc2lnYTZnWm9UcHhiUWY4MHZTdw?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.CDQqilrxyzpWAFeJx7fXfQ&pid=News",
+   "published": "2026-12-25T09:06:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মাহিয়া মাহিকে ফের ৭ দিনের রিমান্ডে চায় পুলিশ",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13SjV6S2JXa3pESE1nRnBldHVNNkRqQXQwb2xwd01hbkpzQ3V6Rl9Ndm9BaGZDNGlNT1N3MFVnWDFlNGE0ZUtKclZhQmpBcVBLNHhfb29WQWhPYVdweV9rZU56dmlCQlhsbnJWcw?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T09:03:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "আদালতের অনুমতি নিয়েই বিদেশ যাচ্ছিলাম, দেরিতে পৌঁছানোয় ফ্লাইট মিস: নুসরাত ফারিয়া",
    "url": "https://www.ajkerpatrika.com/entertainment/cinema/ajp7z1s3ec1il",
    "source": "ajkerpatrika.com",
@@ -879,6 +1194,20 @@
    "published": "2026-12-25T08:56:06.255083+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘রাজ্য’র শুটিং স্থগিত, ঢাকায় ফিরছেন শাকিব খান",
+   "url": "https://sorejominbarta.com/entertainment/article/1005214",
+   "source": "sorejominbarta.com",
+   "category": "ঢালিউড",
+   "image": "https://sorejominbarta.com/news-share/1005214/941f20cca620944f.jpg",
+   "published": "2026-12-25T08:50:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -910,6 +1239,22 @@
    "mw": []
   },
   {
+   "title": "কনসার্টে পাকিস্তানি অভিনেত্রীকে চুমু খেয়ে ফের বিতর্কে উদিত নারায়ণ",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15M2hGNUZJU213LU1nRGFOOVEtZmF4b3ZWZS1aMW9PR3ZHWm1IdVM1MU9mcnh1WHhQNDdTc1NkbHFBQzJBWHprUG8zZnlkbmVoNGRkMnktYzRCR3drd2kzYzE3MEtSUzNpcHZfdA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-25T08:29:19+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "‘কী যে গেল তিন ঘণ্টা’, বিমানবন্দরের ঘটনা জানালেন নুসরাত ফারিয়া",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FM1ZPdXZnSnVOOU4zYjlxZ1c3T3Y2NkdySklBMlc5ZjVrZ1VpY0VSQ0dSMktySEdVS3ZIWE5EdDR6aHNIZ3lTYWNHYTY1aERXUmFSOXo3TmtLQk5SU2JtQlk2aHlQZ0V4Zk0xWDFyMNIBfEFVX3lxTFBlRE83NGd0TWtiYVY3SDNMdElNa1ZUdS1Sb0lxTExDSVdwT2NUZVVLajI3RWhfaERXYWNEWDQ5OHRxdWFLcGRnTUZVdEJ0d1ZWR016X3BoOGRlYnVSdExrRkNhYUg1QXVLSk03NHhkMTN6TkpPbzF5eDJyUTY?oc=5",
    "source": "prothomalo.com",
@@ -936,6 +1281,20 @@
     "bd-pratidin.com"
    ],
    "trend_score": 3000,
+   "mw": []
+  },
+  {
+   "title": "বিমানবন্দরে আমাকে আটকে দেওয়া হয়নি: নুসরাত ফারিয়া",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85S05ET29GVkhYYWt3OUJwajc0QzM4SGVDbVo5RXpuaDR5ZXlCTVNUYUZ2d2FXNHlnZmh6anQxVUExSG92THljdm1zcTRrZU9GQThxQS1UTnFvZktOUzBn0gFSQVVfeXFMT1R0Qm8xaFpVdXRRR2psUjBjWXY3Z3ZQemNhMzhRQ2ZDV0tfX2EwZzdjNXJUaGZwT1NCa0NwREdmV21uSGNvTHQwMmpDQmE5NDcwQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T08:12:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1020,6 +1379,34 @@
    "mw": []
   },
   {
+   "title": "‘অতিথি’ হয়ে প্রথমবার হইচইয়ে তৌসিফ মাহবুব, সঙ্গী সাদিয়া আয়মান",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SRlFyNGVjVlBQYjhfUkwxOEVVbXFjU2JCbzFnT3haR1FMY0piYnlrUi12SFEyZklDdXVyYzFBUVpLRUgtY3VHbXBBRzZ6cEhxTy1PNW5lNUhqWDFZ?oc=5",
+   "source": "kalbela.com",
+   "category": "ওটিটি",
+   "image": "https://www.bing.com/th?id=ONUT.bvP_jo-QhB5b6vLPAHmSOA&pid=News",
+   "published": "2026-12-25T06:49:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিমানবন্দরে আটকে দেওয়া হলো নুসরাত ফারিয়াকে, ফ্লাইট মিসের দাবি অভিনেত্রীর",
+   "url": "https://news.google.com/rss/articles/CBMi0AZBVV95cUxPTVpGaTdtazdDWjZqMHdVaG9aWHJGVEFaLXdUSTNFQXFTOFFuaGFlRUZLdU1heGV0Mnp5czItRDFXY1RPdEktZDFhZTJfYS1uS3dPb3drc0VrWnFCZVlQTjFmZ0ZKRUx6amFUZi1RSWxubG5MUkM3ZlBKcDJ4MnlMZnhIYUxfaHNuWkdNdHJ2U29veE56TnJfaHpndmIxRFlEN2RvUUE3T1VLeDRkb1p0QktfWHZIS3h5X1pTQzFzcmZYODFXeTJtNGx6RWgzZGtsR1hOcmxaV0R0Q1BRWWhaZEJoTXZLb0ViNGNrekxndk9vajc1NjdQNVhnU0kwSFlvelpSM01GZjdpOU9aYkVWdldMY0ZQZDV5UzJ4ZThJa191OG9NNGxuRG13cEppSHRpSGpXSm82SHUtM083bktDZ2Roa1BZR3huVlkteEtHMG1DVXd0cllDOFhLRDVYZWN1SW1VSmVkSEptbmgxa2xaWFVuMXY3VS1aWEFIdlZQMV8xVU1DNUppeU9hWmxXeWpSYzVPVkY5VndkZUtJb21PT1RLc0RRUDA5U3FNTzBUZXVtczhKSUhfT0UyeEVmYzFKUVcxMnJ4aEpaWU53ak9lelk3LWp3WjFIREFXNGgwVUF4dUpNZVNVcGtwMGU1dFdCcW5EbnYtUXRpb19LWVZpX05SRzdmdTFrY3dyTFk3SFltVEI3SUtvQzRFVlp3a0pCZlA4N3gyal9MZnlmejRtZ0dnVmZvblZ2eFFPWjVBa05XcHFLTnE4VER1Ykg0YU9YU0VBRGNlcE5MTEU1VjNyWUlxQy0tMVZ5RFFLdmRxZzJwdmVDTXJRWjBDOEFYVVp4R2s0MF93MWRfaElTVlBya2QwZWRhZ29aN2kyLWY4RGtwenZRbVNhbFhubkpuMDFOZ0J6VFJiQ000LTdHaElXUWF4X0ZfUXpRYXpnZEJwSEJVdWRFdkg5SWJoQ0dueXItNEIwZHNHNmhMYzBvU2t2bW41U1pveUV2STJfNnpCLWZlQzFYamtLZ0Z4ZzhhdVRvVzloaEJibnZ1S0wxR25iaDVveTh3cWQ3eGRPbjkyOE1kdjdkdjA3NGRLNGpSOUpYenpTR2FzQnU0bmVDWHFHUg?oc=5",
+   "source": "bd-journal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T06:31:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "সৌরভ গাঙ্গুলীর সঙ্গে প্রেমের গুঞ্জন, সালমান–শাহরুখের নায়িকা নাগমা এখন কোথায়",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkVndDQzBwSDB5WG5ndm1mYjZoMnBLSnhLczVRcHoyUzBEYWtiN2p3bmpVZEh4aThtRHVWUG1DT3VGMjVBVV9JbTdLendIemVsak9nWXotM1JjOVdiQ1JoVEM1N3FiZ3dxZmY4aU130gF7QVVfeXFMTlVUNTI3OEhaMnZSQzJKVXRURVZFS1V1REhmV09TM1BuYVhZOUNZd3kwN0dQU1VyTllaSTNyVU9KV1FGS0FxLVJVOW1FNTVTdUFjMnV1MWJ4MXZ6QUI3aUdSc1Zkb3NYQS11UlV5QjREUnh6RUVpYk0yVlNR?oc=5",
    "source": "prothomalo.com",
@@ -1028,6 +1415,20 @@
    "published": "2026-12-25T06:20:56+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ব্যাংকক যাওয়ার পথে বিমানবন্দরে আটকে দেওয়া হলো অভিনেত্রী নুসরাত ফারিয়াকে",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBNDhTRExzWExTQTRPRlZ2UWM0azJVQVlyN1lfSWdrVU1xb3QwRXJhYnVxRExUV09jYmRBck5saGsxQkJGa1pKZVZaMGtORElfTTdRVEM5eEFsVmtsSVBoQ1Y0T0FaY1U?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.fUvcpR-pD2n3uiBr3QpxvA&pid=News",
+   "published": "2026-12-25T06:09:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1053,13 +1454,14 @@
    "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/25/resize-600x315x1x0-image-18239-1798177784.webp",
    "published": "2026-12-25T11:49:00+06:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
     "bd-journal.com",
     "dailyinqilab.com",
-    "kalbela.com"
+    "kalbela.com",
+    "risingbd.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -1089,6 +1491,20 @@
    "mw": []
   },
   {
+   "title": "আজ বাংলাদেশের প্রেক্ষাগৃহে মুক্তি পাচ্ছে ‘জুমানজি’",
+   "url": "https://sangbad.net/news/26537/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981326877734_social.jpg",
+   "published": "2026-12-25T11:16:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "২৩ অনিয়মের সব সমাধান হয়নি, তবু খুলল গৌরী খানের রেস্তোরাঁ ‘তোরি’",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OZTBiVTlHQjZaazh0NHl6Z1luUDRGbDhBZ09wNnZ3NXN5MTBzX3RacXBHQlpPU0JvOWY4RlZyWVotZ0F2ZTdkaEJLTVlVOHo3dFFhMGxNOHFZQzl5cmFyd1ZsN08?oc=5",
    "source": "kalbela.com",
@@ -1097,6 +1513,34 @@
    "published": "2026-12-25T05:14:31+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘ধুম ৪’-এ প্রধান চরিত্রে রণবীর কাপুর!",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pOThSVDM4cGUyZktudWVWeERWbEFPOVROM1M0ckpCWmVYdUZaZVRKakYyWmRxREdKZlVNdHkyQi0yenZvdFgwNDE5Y2pwUV9senNNZG5vbkk4NHdyUHEzb2lLOTFPWUZkZnNxdQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T04:56:21+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিশ্বজুড়ে ১০০ কোটির পথে কিং!",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDNHEzc3pCUElRZ19SM09ZQmhTVVdMcmxBaXAza0x2YzlaVlhCS2FzMTRmUmxWM0NOY0s3VDl2S3VIVkVXSGxQSDBLRnA0a1JLcHRaVVNSaWFMWWlaVnFDNWZBODBROTFCVU1sOA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T04:41:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1128,6 +1572,20 @@
    "mw": []
   },
   {
+   "title": "সিনেমা হলে কিং, ভারতে শাহরুখ উন্মাদনা",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Wa09GWUNfaFpaTHVicXRZRHdnWVF2QXlWdC1CaVZCQ2o0UTNnRXRxdFh1XzVGT1JSU1RhNjVUeldGMTNvSFVrbXpIRkRhZWhZV0dEQlRObDBtRndLNW83RTZCeC0wb09ldUxUVw?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-25T04:25:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "মনস্টার সিনেমায় গান গাওয়ার সুযোগ পেয়েছেন কাজী",
    "url": "https://sorejominbarta.com/entertainment/article/1005135",
    "source": "sorejominbarta.com",
@@ -1149,6 +1607,20 @@
    "published": "2026-12-25T04:03:01+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অনন্ত জলিলকে ঋণ পরিশোধে আরো ঋণ দেয়া হোক: কাজী মারুফ",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WFA4ZTg2LVdqWXFVbXBPVFp2em9PSEpULWtXZkJmVkdXZThmZThDSnNVT0R5MGhSWWdKTVVSR0FrMXozR2ozWjl1T1JzUmRvX3dmaEltN1hsamhuRlJob3k2OUNmOWM?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T03:39:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1247,6 +1719,34 @@
    "mw": []
   },
   {
+   "title": "কলকাতায় শাকিব খানের ‘রাজ্য’ সিনেমার শুটিং স্থগিত, ঈদে মুক্তি নিয়ে শঙ্কা",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MTGpkdTBZNHA3VGdXUkJDTUJlMWZjalk3dERDY1c0c0RzQkYzOWhHbERCck96THBPNU9odERiR1lsa0UwNnE2Nkp6UzhaUWdnbE1hckFhSzdSWXpQMV9jR0ZCMG9pUQ?oc=5",
+   "source": "kalbela.com",
+   "category": "ঢালিউড",
+   "image": "https://www.bing.com/th?id=ONUT.bnt-BGpPZrmGe_t-62hwrw&pid=News",
+   "published": "2026-12-25T02:18:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নতুন গান নিয়ে ফিরল ‘মেট্রোলাইফ’",
+   "url": "https://sangbad.net/news/26536/",
+   "source": "sangbad.net",
+   "category": "গান",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981325702942_social.jpg",
+   "published": "2026-12-25T07:15:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "মুক্তি পাচ্ছে তৌসিফ-শ্রেয়সীর ‘প্রাণভোমরা’",
    "url": "https://sangbad.net/news/26534/",
    "source": "sangbad.net",
@@ -1255,6 +1755,20 @@
    "published": "2026-12-25T07:12:00+06:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালে আলো ছড়ালেন যে ১০ তরুণ",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XS29VTkkwZnlRcE5lOVVVWnFVWkJ2SkktdEdPcUpocWk4UF9UM3hrcEVkVmllREIxWjBYRWlyYWVsRzM4a3daQkdmNHlpbkloZWZIQlREeDYzQ2x5M0pzbdIBbkFVX3lxTE5pNkxGYXBReU9JVUZKdThnaThTTTFPUHBsbUpTVWZjS1drQnBfek1KeGlBTlUyZTVNdDFhaHgtZU9JOGJ1NS1SM1pDenJ6VHA4a3ZaTlN4ckxpeThBUGRMcnJyOU52ajdrVFJWU2NR?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1288,6 +1802,20 @@
    "mw": []
   },
   {
+   "title": "নতুন বছরে তৌসিফ-সাদিয়ার ‘অতিথি’",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxSlRwNUV6M2VYMENVNDdqVlVScXNUSG9ROFNONzRidzNTbWpRTHR1Q25GejduQzBYOWQtbkRqZGF6cnJXRks1SnZSNHRRNTkxMGNfUFVrZmVyOHZlQWFSY2RkNFlmRVZlSERMdA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T21:53:19+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "আমিত্ব বিবর্জিত ‘কলমীলতা’ সিনেমার বঞ্চনার ৪৫ বছর",
    "url": "https://www.ajkalerkhobor.net/news/210930",
    "source": "ajkalerkhobor.net",
@@ -1309,6 +1837,20 @@
    "published": "2026-12-24T19:34:04+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মুক্তির প্রথম দিনেই আলোচনায় ‘কিং’, শাহরুখ-সুহানার অভিনয়ে মুগ্ধ দর্শক",
+   "url": "https://somoynews.com.bd/news/entertainment/9020da2ec477",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/22-1798138236.jpg",
+   "published": "2026-12-24T18:51:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1364,6 +1906,65 @@
    "trending": false,
    "trend_term": null,
    "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "চিত্রনায়িকা মাহিয়া মাহি পুনরায় ৩ দিনের রিমান্ডে",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91967",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/25/_Image__54.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "জাপানের প্রেক্ষাগৃহে মুক্তি পাচ্ছে আমির খানের ‘সিতারে জমিন পার’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91954",
+   "source": "dainikbangla.com.bd",
+   "category": "বলিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_3_1.%5B25%5D.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "হইচইয়ে মুক্তি পাচ্ছে তৌসিফ-সাদিয়ার নতুন সিনেমা",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91953",
+   "source": "dainikbangla.com.bd",
+   "category": "ওটিটি",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_2_1.%5B29%5D.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ঈদে মুক্তি পাচ্ছে নুহাশ হুমায়ূনের প্রথম পূর্ণদৈর্ঘ্য সিনেমা ‘মুভিং বাংলাদেশ’",
+   "url": "https://somoynews.com.bd/news/entertainment/0e0b0c12bb22",
+   "source": "somoynews.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/75-1798132618.jpg",
+   "published": "2026-12-24T17:19:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1517,6 +2118,20 @@
    "mw": []
   },
   {
+   "title": "‘বাংলাদেশ ৫৫ পেরিয়ে’: জুরি সভাপতি অমিতাভ রেজা, বাড়ল কনটেন্ট জমার সময়",
+   "url": "https://www.bd-bulletin.com/entertainment/18197",
+   "source": "bd-bulletin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/24/resize-600x315x1x0-image-18197-1798117703.webp",
+   "published": "2026-12-24T19:08:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "চীনের কাছ থেকে ২০টি জে-১০সিই যুদ্ধবিমান কিনতে বাংলাদেশের চুক্তি সই",
    "url": "https://www.ajkalerkhobor.net/news/210878",
    "source": "ajkalerkhobor.net",
@@ -1597,6 +2212,36 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "আরও ঋণ দেওয়া হোক,  অনন্ত জলিল অসম্ভবকে সম্ভব করতে পারবেন: কাজী মারুফ",
+   "url": "https://somoynews.com.bd/news/entertainment/f923bd407b2b",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/23633-1798112265.jpg",
+   "published": "2026-12-24T11:42:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পাকিস্তানি অভিনেত্রীকে চুমু, ফের বিতর্কে উদিত নারায়ণ",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0bmU0VGt3cFNhUFVVRERibGxRZFc2cGh6LUpLbUNpMFRvVEgxNzVzZi15S1NBbUNvR0MzdXRHZU5ZSFdqdWJhTElyQ1ZsbkRCOXl3cHlEYzlOSDlWV1N2Z21WVUo?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T11:19:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
   },
   {
    "title": "ভোর সাড়ে পাঁচটায় প্রদর্শনী, ৫৪ বছরের রেকর্ড ভাঙল শাহরুখের ‘কিং’",
@@ -1693,6 +2338,20 @@
    "published": "2026-12-24T09:51:00+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘ধুম ৪’ সিনেমায় প্রধান চরিত্রে রণবীর কাপুর",
+   "url": "https://somoynews.com.bd/news/entertainment/474c4a4139e7",
+   "source": "somoynews.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/653322-1798104828.jpg",
+   "published": "2026-12-24T09:34:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1818,6 +2477,34 @@
    "published": "2026-12-24T08:10:54+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ঈদে মুক্তি পাচ্ছে নুহাশ হুমায়ূনের প্রথম পূর্ণদৈর্ঘ্য সিনেমা ‘মুভিং বাংলাদেশ’",
+   "url": "https://www.atnnewstv.com/details/34695",
+   "source": "atnnewstv.com",
+   "category": "ঢালিউড",
+   "image": "https://www.atnnewstv.com/assets/img/news/35317.webp",
+   "published": "2026-12-24T14:05:39+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাহরুখের ‘কিং’ মুক্তি নিয়ে তথ্যমন্ত্রী বললেন, ‘আমার পর্যন্ত ফাইল আসেনি’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oREExWHJKRFZVcy1hSHdGVV96bnl0RzVIVk9MX2FlM2JKSnZVYVNHU0N6ZUEtRDM5bENScG95THlzVHExSjJyb2xmMWdGV0RYWXVDTDNubHhPMzZOVjdHTXA2b20?oc=5",
+   "source": "kalbela.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-24T08:02:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -2371,6 +3058,51 @@
    "trending": false,
    "trend_term": null,
    "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মুক্তির প্রথম দিনেই বড় আয়ের পথে শাহরুখ খানের ‘কিং’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91905",
+   "source": "dainikbangla.com.bd",
+   "category": "বলিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_5_1.%5B23%5D.jpg",
+   "published": "2026-12-24T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আসছে ঈদে মুক্তি পাচ্ছে নুহাশ হুমায়ূনের প্রথম সিনেমা ‘মুভিং বাংলাদেশ’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91904",
+   "source": "dainikbangla.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_4_1.%5B21%5D.jpg",
+   "published": "2026-12-24T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘ধুম ৪’ সিনেমায় নতুন খলনায়ক হিসেবে থাকছেন রণবীর কাপুর",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91901",
+   "source": "dainikbangla.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_1_1.%5B28%5D.jpg",
+   "published": "2026-12-24T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
