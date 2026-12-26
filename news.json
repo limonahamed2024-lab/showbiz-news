@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-26T10:04:32.247213+00:00",
+ "generated_at": "2026-12-26T10:17:40.055098+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
   "risingbd.com": 20,
   "prothomalo.com": 37,
-  "bd-pratidin.com": 0,
+  "bd-pratidin.com": 31,
   "somoynews.com.bd": 15,
   "jamuna.tv": 2,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 11,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 13,
   "sangbad.net": 12,
@@ -20,7 +20,7 @@
   "kalbela.com": 23,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 9,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,20 @@
   "dainikbangla.com.bd": 17
  },
  "items": [
+  {
+   "title": "‘বিলেত রাজা’ থেকে ‘বড়াই করে’, ২০২৬-এ ঝড় তুলেছে যেসব সিনেমার গান",
+   "url": "https://www.atnnewstv.com/details/34783",
+   "source": "atnnewstv.com",
+   "category": "গান",
+   "image": "https://www.atnnewstv.com/assets/img/news/35407.webp",
+   "published": "2026-12-26T15:45:05+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "বড় সিরিজের মাঝেও সিনেমার দাপট, ২০২৬–এ চরকির ৩৯ অ্যাওয়ার্ড",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPN2tPcjVqdDNGMmNVYnRLcVo4RVBEaDNQb1NZUjctLUF5Qnl3WXgwak1IUDl6U1BQZFZtdEFmLWZ2UHUteDdMYzBvZlhYV2Y0Wmg0QWJfek9zTUVSR1h1U2JsSlEwd9IBc0FVX3lxTE5oamlQVE9wZXJTYVNuZWNUT0VvZV9wekFOamlpQjZxSlp3MGgzakJSZDNLc2pPcUM2a3ZMRzM1SzFIRlNUQkZEV3NmTEVUNDZNZVNzeXg0ZDNmczNBclVyaWhfcEFUVTBtR05zQ0ppR1hESkU?oc=5",
@@ -64,10 +78,12 @@
    "category": "গান",
    "image": "https://sorejominbarta.com/news-share/1005624/c679173081c5b7d7.jpg",
    "published": "2026-12-26T09:32:50+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "atnnewstv.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -713,6 +729,34 @@
    "mw": []
   },
   {
+   "title": "অভিনেত্রী বললেন ‘ফ্লাইট মিস করেছি’",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94VDVLZDlOOVZUVnBNd0VFTnJ3czAwNWFzd1NQME1wRDEtcVI5Ujh4VFJkRVlLUHNFb1FJejVQdWFzQ0UtZ3F4a0RTWXZfSWJERUlhaHZZQWF5U1lLSTNMaGJ6U3FLdWtTWk92VkE2SkFnb1k?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সানি লিওনকে হুমকি",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxZzc5c05CSDlXVWdUQ3RhblM0X0s5eTNFV1dCRktORnlWd19CZV9HMzNoektma3l4aUdLYzF0TVdNNHZKeXVuWFVmeDJwUGNIV0lSLWpDd09ncWxmZzJRRDJnMTUyYmwtaHhMenA1OUZJbzQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "দুর্গাপুজোর দৃশ্য নিয়ে আইনি নোটিশের মুখে শাহরুখ খানের ‘কিং’",
    "url": "https://www.dainikbangla.com.bd/entertainment/92032",
    "source": "dainikbangla.com.bd",
@@ -737,34 +781,6 @@
    "trending": false,
    "trend_term": null,
    "date_only": true,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "অভিনেত্রী বললেন ‘ফ্লাইট মিস করেছি’",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94VDVLZDlOOVZUVnBNd0VFTnJ3czAwNWFzd1NQME1wRDEtcVI5Ujh4VFJkRVlLUHNFb1FJejVQdWFzQ0UtZ3F4a0RTWXZfSWJERUlhaHZZQWF5U1lLSTNMaGJ6U3FLdWtTWk92VkE2SkFnb1k?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-25T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "সানি লিওনকে হুমকি",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxZzc5c05CSDlXVWdUQ3RhblM0X0s5eTNFV1dCRktORnlWd19CZV9HMzNoektma3l4aUdLYzF0TVdNNHZKeXVuWFVmeDJwUGNIV0lSLWpDd09ncWxmZzJRRDJnMTUyYmwtaHhMenA1OUZJbzQ?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-25T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
    "dup": true,
    "also": [],
    "trend_score": 0,
