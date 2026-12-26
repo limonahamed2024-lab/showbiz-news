@@ -197,9 +197,10 @@ function renderLost(list){
 function ago(iso){var m=Math.max(0,Math.round((Date.now()-new Date(iso))/60000));
   var n=function(x){return x.toLocaleString("bn-BD")};if(m<60)return n(m)+" মিনিট আগে";var h=Math.floor(m/60);return n(h)+" ঘণ্টা "+n(m%60)+" মিনিট আগে"}
 function chip(label,cls,on,fn){var b=document.createElement("button");b.className="chip "+cls+(on?" on":"");b.textContent=label;b.onclick=fn;return b}
+var imgN=0;
 function img(url,cls){
   if(!url){var d=document.createElement("div");d.className=cls+" ph im";return d}
-  var i=document.createElement("img");i.className=cls;i.loading="lazy";i.referrerPolicy="no-referrer";i.src=url;
+  var i=document.createElement("img");i.className=cls;i.loading=(++imgN<=30)?"eager":"lazy";i.decoding="async";i.referrerPolicy="no-referrer";i.src=url;
   i.onerror=function(){i.replaceWith(img("",cls))};return i}
 // হাতে বসানো ছবি: কোনো খবরের ছবি না এলে "শিরোনাম":"ছবির লিংক" এখানে যোগ করুন
 var IMAGE_FIX={"চেনা ছক ভাঙা দক্ষিণের ১০ সিনেমা":"https://cdn.risingbd.com/media/imgAll/2026December/movie-top-2612221014.jpg"};
@@ -249,6 +250,7 @@ function mainRender(){
     b.onclick=function(){mode=m[0];cat="All";mwCat="All";render()};
     box.appendChild(b)})}
 function render(){
+  imgN=0;
   var f=$("filters");f.textContent="";
   f.appendChild(dropdown());
   var sp=document.createElement("span");sp.className="sep";sp.textContent="|";f.appendChild(sp);

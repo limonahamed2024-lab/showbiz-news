@@ -4,6 +4,7 @@ from urllib.parse import urljoin, urlparse, unquote
 from zoneinfo import ZoneInfo
 from email.utils import parsedate_to_datetime
 from urllib.parse import quote
+from concurrent.futures import ThreadPoolExecutor
 import requests
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
@@ -94,6 +95,34 @@ def section_pages(site):
             found.append(u)
     return found[:3]
 
+def clean_url(base, href):
+    """লিংক পরিষ্কার করে। keep_query নিয়ম থাকলে ?id=… রাখা হয় (গণকণ্ঠ)।"""
+    u = urljoin(base, href).split("#")[0]
+    return u if SITE_RULES.get(host_of(u), {}).get("keep_query") else u.split("?")[0]
+
+JUNK_IMG = re.compile(r"^data:|logo|placeholder|default|lazy[_-]|artboard|avatar|favicon|sprite|blank\.|spinner|"
+                      r"play[-_ ]?store|google[-_ ]?play|app[-_ ]?store|\.svg(\?|$)|\.gif(\?|$)|/ads?/|advert|banner", re.I)
+
+def pick_image(soup, url):
+    """meta ট্যাগ, JSON-LD, তারপর খবরের লেখার ভেতরের ছবি থেকে প্রথম আসল ছবি।"""
+    found = [m.get("content") for n in ("og:image", "og:image:secure_url", "twitter:image", "twitter:image:src", "image", "thumbnail")
+             for m in soup.find_all("meta", attrs={"property": n}) + soup.find_all("meta", attrs={"name": n}) + soup.find_all("meta", attrs={"itemprop": n})]
+    found += [l.get("href") for l in soup.find_all("link", rel="image_src")]
+    for s in soup.find_all("script", type="application/ld+json"):
+        found += re.findall(r'"(?:image|thumbnailUrl)"\s*:\s*(?:\[\s*)?(?:\{[^{}]*?"url"\s*:\s*)?"([^"]+)"', s.string or "")
+    for img in soup.select('[itemprop="articleBody"] img, article img, figure img'):
+        if not img.find_parent(["header", "footer", "nav", "aside"]):
+            found.append(img.get("data-src") or img.get("data-original") or img.get("src"))
+    gif_ok = SITE_RULES.get(host_of(url), {}).get("allow_gif")
+    for src in found:
+        if not src:
+            continue
+        src = src.replace("\\/", "/").strip()
+        test = re.sub(r"\.gif(?=\?|$)", "", src) if gif_ok else src
+        if not JUNK_IMG.search(test):
+            return urljoin(url, src).replace(" ", "%20")
+    return None
+
 def embedded_links(html, base):
     """site_rules.json-এ link_pattern থাকলে পাতার ভেতরের ডেটা থেকেও খবরের লিংক নেয়।"""
     pat = SITE_RULES.get(host_of(base), {}).get("link_pattern")
@@ -108,15 +137,9 @@ def listing_links(pages):
         r, soup = soup_of(page)
         if not soup:
             continue
-        # stop_at: এই লেখার পরের অংশ (যেমন সব বিভাগের "সর্বশেষ খবর") বাদ
-        mark = SITE_RULES.get(host_of(page), {}).get("stop_at")
-        if mark:
-            head, found_mark, _ = r.content.decode("utf-8", "replace").partition(mark)
-            if found_mark and len(re.findall(r"/article/\d+", head)) >= 5:
-                soup = BeautifulSoup(head, "html.parser")
         ent, other = [], []
         for a in soup.find_all("a", href=True):
-            u = urljoin(page, a["href"]).split("#")[0].split("?")[0]
+            u = clean_url(page, a["href"])
             path = unquote(urlparse(u).path).rstrip("/")
             last = path.split("/")[-1]
             # খবরের লিংকে সাধারণত আইডি নম্বর বা লম্বা শিরোনাম থাকে
@@ -146,14 +169,7 @@ def bangla_date(text):
     if s and s.group(2) in months:
         d, y, h, mi = (int(s.group(i)) for i in (1, 3, 4, 5))
         return dt.datetime(y, months.index(s.group(2)) + 1, d, h, mi, tzinfo=BD).isoformat()
-    # যমুনার পাতায় আগে "প্রিন্ট: আজকের তারিখ" থাকে, তাই "প্রকাশ:" লেখা তারিখটি আগে খোঁজা হয়
-    ampm = r"(\d{1,2})\s+(\S+)\s+(\d{4}),\s*(\d{1,2}):(\d{2})\s*(এএম|পিএম)"
-    j = re.search(nfc(r"প্রকাশ\s*:\s*" + ampm), nfc(text)) or re.search(nfc(ampm), nfc(text))
-    # "প্রকাশ: ২৫ ডিসেম্বর ২০২৬, ২২:০৩" (২৪ ঘণ্টার ঘড়ি; নয়া দিগন্ত, ইত্তেফাক)
-    t = re.search(nfc(r"প্রকাশ\s*:\s*(\d{1,2})\s+(\S+)\s+(\d{4}),\s*(\d{1,2})\s*:\s*(\d{2})(?!\s*(?:এএম|পিএম))"), nfc(text))
-    if not m and t and t.group(2) in months:
-        d, y, h, mi = (int(t.group(i)) for i in (1, 3, 4, 5))
-        return dt.datetime(y, months.index(t.group(2)) + 1, d, h, mi, tzinfo=BD).isoformat()
+    j = re.search(nfc(r"(\d{1,2})\s+(\S+)\s+(\d{4}),\s*(\d{1,2}):(\d{2})\s*(এএম|পিএম)"), nfc(text))
     if not m and j and j.group(2) in months:
         d, y, h, mi = (int(j.group(i)) for i in (1, 3, 4, 5))
         h = h % 12 + (12 if j.group(6) == nfc("পিএম") else 0)
@@ -178,31 +194,16 @@ def article_info(url):
         m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
         t = soup.find("time", attrs={"datetime": True})
         raw = m.group(1) if m else (t["datetime"] if t else None)
-    rule = SITE_RULES.get(host_of(url), {})
-    image = meta("og:image", "twitter:image")
-    if image and "og-image?imgPath=" in image:          # আমার সংবাদ: আসল ছবির ঠিকানা ভেতরে থাকে
-        image = image.split("imgPath=", 1)[1]
-    if not image and rule.get("image_pattern"):
-        m = re.search(rule["image_pattern"], html)
-        image = m.group(0) if m else None
-    if raw and re.fullmatch(r"\d{10}", raw.strip()):     # আমার সংবাদ: Unix সময়
-        raw = dt.datetime.fromtimestamp(int(raw), BD).isoformat()
-    if not raw and rule.get("date_from_image"):         # প্রতিদিনের সংবাদ: তারিখ শুধু ছবির ঠিকানায়, সময় আনুমানিক
-        m = re.search(rule["date_from_image"], image or "")
-        if m:
-            raw = min(dt.datetime(*map(int, m.groups()), 12, tzinfo=BD), dt.datetime.now(BD)).isoformat()
-    if not raw and rule.get("date_pattern"):             # সাইটের নিজস্ব ধরনের তারিখ (বণিক বার্তা)
-        nfc = lambda x: unicodedata.normalize("NFC", x)
-        m = re.search(nfc(rule["date_pattern"]), nfc(soup.get_text(" ", strip=True)))
-        months = [nfc(x) for x in MONTHS]
-        if m and m[2] in months:
-            raw = dt.datetime(int(m[3]), months.index(m[2]) + 1, int(m[1]), int(m[4]), int(m[5]), tzinfo=BD).isoformat()
     if not raw:
         raw = bangla_date(soup.get_text(" ", strip=True))
     if not raw:
         raw = meta("og:updated_time")
     if not raw:                              # শেষ উপায়: লিংকের ভেতরের তারিখ
         m = re.search(r"/(\d{4})/(\d{2})/(\d{2})/", url)
+        raw = "-".join(m.groups()) + "T00:00:00+06:00" if m else None
+    image = pick_image(soup, url)
+    if not raw and image and SITE_RULES.get(host_of(url), {}).get("date_from_image"):
+        m = re.search(r"/(20\d\d)/(\d\d)/(\d\d)/", image)
         raw = "-".join(m.groups()) + "T00:00:00+06:00" if m else None
     section = meta("article:section", "og:article:section", "articleSection") or ""
     if not section:
@@ -211,15 +212,10 @@ def article_info(url):
     # অন্য বিভাগের খবর (সাইডবারের লিংক) বাদ
     if not ENT_URL.search(unquote(url)) and section and not ENT_WORD.search(section):
         return None
-    title = (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").split("|")[0]
-    if rule.get("title_strip"):
-        title = title.split(rule["title_strip"])[0]
-    if image and rule.get("image_replace"):
-        image = image.replace(*rule["image_replace"])
-    return {"title": title.strip(),
+    return {"title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").split("|")[0].strip(),
             "url": url, "when": parse_dt(raw) if raw else None, "image": image,
             "section": section, "summary": (meta("og:description", "description") or "")[:300],
-            "related": embedded_links(html, url) + [urljoin(url, a["href"]).split("#")[0].split("?")[0] for a in soup.find_all("a", href=True)]}
+            "related": embedded_links(html, url) + [clean_url(url, a["href"]) for a in soup.find_all("a", href=True)]}
 
 # ---------- Shared ----------
 STOP = set("এবং কিন্তু থেকে জন্য নিয়ে করে করা করলেন করেছেন হয়ে হলো হলেন হবে ছিল আছে তার তিনি এই সেই যে যা কী কেন কবে আর না নতুন এবার যখন সঙ্গে সাথে পর আগে বলে বললেন জানালেন অভিনেতা অভিনেত্রী তারকা".split())
@@ -333,6 +329,8 @@ def dedupe(items):
 def norm_url(u):
     q = urlparse(u or "")
     path = q.path.rstrip("/")
+    if q.query and SITE_RULES.get(host_of(u or ""), {}).get("keep_query"):
+        path += "?" + q.query
     return q.netloc.lower().replace("www.", "") + (path if "news.google" in q.netloc else path.lower())
 
 def classify(text):
@@ -409,17 +407,6 @@ def quintype_news(site):
     print(f"   collection {slug}: {len(out)} stories")
     return out
 
-def feed_time(s):
-    """এটিএন-এর ডেটায় তারিখ "দিন/মাস/বছর ঘণ্টা:মিনিট" ধরনে থাকে।"""
-    m = re.match(r"\s*(\d{1,2})/(\d{1,2})/(\d{4})\s+(\d{1,2}):(\d{2})", s)
-    if not m:
-        return parse_dt(s)
-    d, mo, y, h, mi = map(int, m.groups())
-    try:
-        return dt.datetime(y, mo, d, h, mi, tzinfo=BD)
-    except ValueError:
-        return None
-
 def feed_news(site):
     """json_feed নিয়ম থাকলে সাইটের বিনোদন ডেটা-ফাইল থেকে খবর (এটিএন নিউজ)।"""
     f = SITE_RULES.get(host_of(site), {}).get("json_feed")
@@ -435,7 +422,7 @@ def feed_news(site):
     out = []
     for p in posts:
         url = f["link"] + str(p["post_id"])
-        when = feed_time(str(p.get("publish_time") or ""))
+        when = parse_dt(str(p.get("publish_time") or ""))
         if not when:
             info = article_info(url)
             when = info and info["when"]
@@ -475,6 +462,23 @@ def add_images(items, site):
         it["image"] = next((img for k, img in pics if t == k or overlap(t, k)), None)
     print("   images added:", sum(1 for i in need if i["image"]), "of", len(need))
 
+def fix_images(items):
+    """একই ছবি ৩ বা বেশি খবরে থাকলে সেটি সাইটের সাধারণ ছবি, তাই বাদ। ছবিহীন খবরের পাতা আবার দেখা হয়।"""
+    count = {}
+    for i in items:
+        if i.get("image"):
+            count[(i["source"], i["image"])] = count.get((i["source"], i["image"]), 0) + 1
+    generic = {k for k, n in count.items() if n >= 3}
+    for i in items:
+        if (i["source"], i.get("image")) in generic:
+            i["image"] = None
+    need = [i for i in items if not i.get("image") and "news.google." not in i["url"]]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for i, e in zip(need, pool.map(article_info, [i["url"] for i in need])):
+            if e and e["image"] and (i["source"], e["image"]) not in generic:
+                i["image"] = e["image"]
+    print("missing images retried:", len(need), "still missing:", sum(1 for i in need if not i.get("image")))
+
 def main():
     sites = json.load(open("sites.json"))
     trends = trends_us()
@@ -494,7 +498,10 @@ def main():
                 found = []
                 rule = SITE_RULES.get(host, {})
                 queued = set(links)
-                for u in links:                       # crawl_related থাকলে তালিকাটি চলার মধ্যে বড় হয়
+                pool = ThreadPoolExecutor(max_workers=6)   # একসঙ্গে ৬টি খবরের পাতা পড়া
+                for u, e in zip(links, pool.map(article_info, links)) if not rule.get("crawl_related") else []:
+                    found.append((u, e))
+                for u in links if rule.get("crawl_related") else []:   # তালিকাটি চলার মধ্যে বড় হয়
                     e = article_info(u)
                     found.append((u, e))
                     if rule.get("crawl_related") and e and e["when"] and e["when"] >= since():
@@ -504,6 +511,7 @@ def main():
                                 queued.add(r)
                                 links.append(r)
                     time.sleep(0.3)
+                pool.shutdown()
             if not any(e and e["when"] and e["title"] and e["when"] >= since() for _, e in found):
                 print("   direct fetch gave nothing, trying Google News")
                 found = google_news(site)
@@ -549,6 +557,7 @@ def main():
     # বিভাগ-পাতার নাম (যেমন "শোবিজ") খবর নয়; site_rules.json-এ সাইট অনুযায়ী লেখা থাকে
     items = [i for i in items
              if i["title"].strip() not in SITE_RULES.get(i["source"], {}).get("not_news_titles", [])]
+    fix_images(items)
     for site in sites:
         add_images(items, site["url"] if isinstance(site, dict) else site)
     items = dedupe(items)   # same story on 2 sites: only the earliest-published copy stays

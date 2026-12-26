@@ -54,77 +54,96 @@
       "image": "https://www.atnnewstv.com/assets/img/news/"
     }
   },
-  "ittefaq.com.bd": {
-    "article_path": "^/\\d{6,}(/[^/]+)?$",
-    "max_links": 50
+  "arthoniteerkagoj.com": {
+    "article_path": "^/category/entertainment/news/\\d+$",
+    "max_links": 40
   },
-  "kalerkantho.com": {
-    "article_path": "^/online/entertainment/\\d{4}/\\d{2}/\\d{2}/\\d+$",
-    "max_links": 100,
-    "crawl_related": true
+  "dailyinqilab.com": {
+    "article_path": "^/entertainment/(news|dhallywood|bollywood|hollywood)/\\d+$",
+    "max_links": 40
   },
-  "dailynayadiganta.com": {
-    "article_path": "^/post/entertainment/\\d+$",
-    "max_links": 50,
-    "title_strip": ": Daily Naya Diganta",
-    "image_pattern": "https://file\\.dailynayadiganta\\.com/assets/img/\\d{6}/(?!thumb_)[\\w.-]+\\.(?:webp|jpe?g|png)"
+  "sangbad.net": {
+    "article_path": "^/news/\\d+$",
+    "max_links": 40
   },
-  "amarsangbad.com": {
+  "manobkantha.com.bd": {
+    "article_path": "^/news/entertainment/\\d+$",
+    "max_links": 40
+  },
+  "suprobhat.com": {
+    "article_path": "^/[^/]{20,}$",
+    "max_links": 40
+  },
+  "bd-journal.com": {
+    "article_path": "^/entertainment/\\d+(/[^/]+)?$",
+    "max_links": 40
+  },
+  "alokitobangladesh.com": {
+    "article_path": "^/entertainment/\\d+(/[^/]+)?$",
+    "max_links": 40
+  },
+  "sorejominbarta.com": {
+    "article_path": "^/entertainment/article/\\d+$",
+    "max_links": 40
+  },
+  "khoborpatrabd.com": {
+    "article_path": "^/news/\\d+$",
+    "max_links": 40
+  },
+  "kalbela.com": {
+    "article_path": "^/entertainment/[a-z-]+/\\d+$",
+    "max_links": 40,
+    "date_from_image": true
+  },
+  "sharebiz.net": {
     "article_path": "^/entertainment/news/\\d+$",
-    "max_links": 50
+    "max_links": 40
   },
-  "protidinersangbad.com": {
-    "article_path": "^/entertainment/\\d+$",
-    "max_links": 50,
-    "date_from_image": "/news_photos/(\\d{4})/(\\d{2})/(\\d{2})/"
+  "dailybartoman.com": {
+    "article_path": "^/news/\\d+$",
+    "max_links": 40,
+    "date_from_image": true
   },
-  "jugantor.com": {
-    "article_path": "^/entertainment/\\d+$",
-    "max_links": 50
+  "ajkalerkhobor.net": {
+    "article_path": "^/news/\\d+$",
+    "max_links": 40,
+    "date_from_image": true
   },
-  "dailysangram.com": {
-    "article_path": "^/literature-culture/films/[A-Za-z0-9]{12}$",
-    "max_links": 50
+  "sangbadkonika.com": {
+    "article_path": "^/entertainment/[^/]+$",
+    "max_links": 40
   },
-  "mzamin.com": {
-    "article_path": "^/article/\\d+$",
-    "max_links": 50,
-    "title_strip": " - MZamin",
-    "stop_at": "সর্বশেষ খবর",
-    "no_related": true,
-    "name_date": true
+  "kholakagojbd.com": {
+    "article_path": "^/news/\\d+$",
+    "max_links": 40,
+    "date_from_image": true
   },
-  "dainikamadershomoy.com": {
-    "article_path": "^(?!)",
-    "no_related": true
+  "gonokantho.com": {
+    "article_path": "^/details\\.php$",
+    "max_links": 40,
+    "keep_query": true
   },
-  "bonikbarta.com": {
-    "article_path": "^/talkies/[A-Za-z0-9]{16}/?$",
-    "max_links": 50,
-    "date_pattern": "প্রকাশ\\s*:\\s*(?:[^\\d০-৯,:]+,?\\s+)?([\\d০-৯]{1,2})\\s+(\\S+)\\s+([\\d০-৯]{4}),\\s*([\\d০-৯]{1,2}):([\\d০-৯]{2})"
+  "deshrupantor.com": {
+    "article_path": "^/\\d{5,}/[^/]+$",
+    "max_links": 40
   },
-  "samakal.com": {
-    "article_path": "^(/index\\.php)?/(entertainment|bollywood|hollywood|dhallywood|tollywood|television|music|ott|nondon)/article/\\d+(/[^/]+)?$",
-    "max_links": 80,
-    "extra_pages": [
-      "https://samakal.com/entertainment/television",
-      "https://samakal.com/entertainment/entertainment-others"
-    ]
+  "bangladesherkhabor.net": {
+    "article_path": "^/entertainment/\\d+(/[^/]+)?$",
+    "max_links": 40,
+    "allow_gif": true
   },
-  "dailyjanakantha.com": {
-    "article_path": "^(/index\\.php)?/entertainment/news/\\d+$",
-    "max_links": 50,
-    "extra_pages": [
-      "https://www.dailyjanakantha.com/index.php/entertainment/song",
-      "https://www.dailyjanakantha.com/index.php/entertainment/others-entertainment"
-    ]
+  "bd-bulletin.com": {
+    "article_path": "^/entertainment/\\d+(/[^/]+)?$",
+    "max_links": 40,
+    "date_from_image": true
   },
-  "bhorerkagoj.net": {
-    "article_path": "^/(entertainment|bollywood|hollywood|dhallywood|tollywood|television|music|ott|drama|song)/\\d+$",
-    "max_links": 60,
-    "image_replace": [
-      "www.bhorerkagoj.com/",
-      "www.bhorerkagoj.net/"
-    ]
+  "ajkerpatrika.com": {
+    "article_path": "^/entertainment/(?:[a-z-]+/)?aj[a-z0-9]{8,}$",
+    "max_links": 40
+  },
+  "dainikbangla.com.bd": {
+    "article_path": "^/entertainment/\\d+(/[^/]+)?$",
+    "max_links": 40,
+    "date_from_image": true
   }
 }
