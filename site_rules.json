@@ -53,5 +53,36 @@
       "link": "https://www.atnnewstv.com/details/",
       "image": "https://www.atnnewstv.com/assets/img/news/"
     }
+  },
+  "ittefaq.com.bd": {
+    "article_path": "^/\\d{6,}(/[^/]+)?$",
+    "max_links": 50
+  },
+  "kalerkantho.com": {
+    "article_path": "^/online/entertainment/\\d{4}/\\d{2}/\\d{2}/\\d+$",
+    "max_links": 50
+  },
+  "dailynayadiganta.com": {
+    "article_path": "^/post/entertainment/\\d+$",
+    "max_links": 50,
+    "title_strip": ": Daily Naya Diganta",
+    "image_pattern": "https://file\\.dailynayadiganta\\.com/assets/img/\\d{6}/(?!thumb_)[\\w.-]+\\.(?:webp|jpe?g|png)"
+  },
+  "amarsangbad.com": {
+    "article_path": "^/entertainment/news/\\d+$",
+    "max_links": 50
+  },
+  "protidinersangbad.com": {
+    "article_path": "^/entertainment/\\d+$",
+    "max_links": 50,
+    "date_from_image": "/news_photos/(\\d{4})/(\\d{2})/(\\d{2})/"
+  },
+  "jugantor.com": {
+    "article_path": "^/entertainment/\\d+$",
+    "max_links": 50
+  },
+  "dailysangram.com": {
+    "article_path": "^/literature-culture/films/[A-Za-z0-9]{12}$",
+    "max_links": 50
   }
 }

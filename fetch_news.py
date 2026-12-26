@@ -143,6 +143,11 @@ def bangla_date(text):
     # যমুনার পাতায় আগে "প্রিন্ট: আজকের তারিখ" থাকে, তাই "প্রকাশ:" লেখা তারিখটি আগে খোঁজা হয়
     ampm = r"(\d{1,2})\s+(\S+)\s+(\d{4}),\s*(\d{1,2}):(\d{2})\s*(এএম|পিএম)"
     j = re.search(nfc(r"প্রকাশ\s*:\s*" + ampm), nfc(text)) or re.search(nfc(ampm), nfc(text))
+    # "প্রকাশ: ২৫ ডিসেম্বর ২০২৬, ২২:০৩" (২৪ ঘণ্টার ঘড়ি; নয়া দিগন্ত, ইত্তেফাক)
+    t = re.search(nfc(r"প্রকাশ\s*:\s*(\d{1,2})\s+(\S+)\s+(\d{4}),\s*(\d{1,2})\s*:\s*(\d{2})(?!\s*(?:এএম|পিএম))"), nfc(text))
+    if not m and t and t.group(2) in months:
+        d, y, h, mi = (int(t.group(i)) for i in (1, 3, 4, 5))
+        return dt.datetime(y, months.index(t.group(2)) + 1, d, h, mi, tzinfo=BD).isoformat()
     if not m and j and j.group(2) in months:
         d, y, h, mi = (int(j.group(i)) for i in (1, 3, 4, 5))
         h = h % 12 + (12 if j.group(6) == nfc("পিএম") else 0)
@@ -167,6 +172,19 @@ def article_info(url):
         m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
         t = soup.find("time", attrs={"datetime": True})
         raw = m.group(1) if m else (t["datetime"] if t else None)
+    rule = SITE_RULES.get(host_of(url), {})
+    image = meta("og:image", "twitter:image")
+    if image and "og-image?imgPath=" in image:          # আমার সংবাদ: আসল ছবির ঠিকানা ভেতরে থাকে
+        image = image.split("imgPath=", 1)[1]
+    if not image and rule.get("image_pattern"):
+        m = re.search(rule["image_pattern"], html)
+        image = m.group(0) if m else None
+    if raw and re.fullmatch(r"\d{10}", raw.strip()):     # আমার সংবাদ: Unix সময়
+        raw = dt.datetime.fromtimestamp(int(raw), BD).isoformat()
+    if not raw and rule.get("date_from_image"):         # প্রতিদিনের সংবাদ: তারিখ শুধু ছবির ঠিকানায়, সময় আনুমানিক
+        m = re.search(rule["date_from_image"], image or "")
+        if m:
+            raw = min(dt.datetime(*map(int, m.groups()), 12, tzinfo=BD), dt.datetime.now(BD)).isoformat()
     if not raw:
         raw = bangla_date(soup.get_text(" ", strip=True))
     if not raw:
@@ -181,8 +199,11 @@ def article_info(url):
     # অন্য বিভাগের খবর (সাইডবারের লিংক) বাদ
     if not ENT_URL.search(unquote(url)) and section and not ENT_WORD.search(section):
         return None
-    return {"title": (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").split("|")[0].strip(),
-            "url": url, "when": parse_dt(raw) if raw else None, "image": meta("og:image", "twitter:image"),
+    title = (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").split("|")[0]
+    if rule.get("title_strip"):
+        title = title.split(rule["title_strip"])[0]
+    return {"title": title.strip(),
+            "url": url, "when": parse_dt(raw) if raw else None, "image": image,
             "section": section, "summary": (meta("og:description", "description") or "")[:300],
             "related": embedded_links(html, url) + [urljoin(url, a["href"]).split("#")[0].split("?")[0] for a in soup.find_all("a", href=True)]}
 
