@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T12:16:07.762363+00:00",
+ "generated_at": "2026-12-26T12:41:45.681095+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
-  "risingbd.com": 21,
+  "risingbd.com": 22,
   "prothomalo.com": 39,
   "bd-pratidin.com": 32,
   "somoynews.com.bd": 18,
@@ -10,10 +10,10 @@
   "atnnewstv.com": 11,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 13,
-  "sangbad.net": 12,
+  "sangbad.net": 19,
   "manobkantha.com.bd": 0,
   "suprobhat.com": 0,
-  "bd-journal.com": 3,
+  "bd-journal.com": 4,
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 7,
   "khoborpatrabd.com": 3,
@@ -32,6 +32,21 @@
  },
  "items": [
   {
+   "title": "আরিফ হত্যা মামলায় মোরশেদুল ইসলামের চার দিনের রিমান্ড",
+   "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxQcWRxa1VNeTEzeVRiVmMydXVSR29rTUJiTXczU19kYlhOWkVqYTRKajRpNGNWNVd2azRkUVV1QTRubEc2NTNHMTZzWmlVZVR5UWRLMDVkVVpVZVN5WkJsMzluTVIyTWJRekdnamhEdTRYeWNYbE8xUWFfVy1FOTZSU3J6SmNEcUM1Nm5oNVZsaGZFR2E4U2ZXbnpfa2dZMDd1cUMzc3YxS2ZYUGJPNkd0RlVIZFVRcUFwb05uZURPSXhBanpjZW8zb3Z3TEpsaGdTeWc0QXFuTnVPdngzOWE4WWFjWkdoTk5Za0lsbHVzX19oWV9JZjQxaUliajlELXZtYmxicE1yT0FJajlsOU5iQllCa29sMkFFbnQxZkc4cWwxSFM0NHF5YlNoWjFVX3VGdW5ONXlRaHRQdEVzdWx3dnFjaXIxMm1hWm8wQU9pWXdzMEd3S1hPX3dTQmNwQmoxYnpMWUtmNTY0SmxFSlFoQkFuOERoQU96clIzdHhhSGRiMjlNd1dUNUc2LTYzLWlsZmR1NEJtUGR3TmNEMG55bVcyM212d2dvbjFjNHM4a3dSbHBfbl9ENzFUUnBrWEZFbU9QUEhiUFhLLVViUmJwdkgyRzE5U245bXR0TTU3VjJlT0RZaXVQeFpGWlhEYnFRZk80aHItaTJKMWJvOFVSejhwZURfb25aWklKeW9FblBzUXRkdXRBQ0YtemkxN0dILUw1VU9zc0Fzb0Jwc21Xc0VFcm1fdWdXU3R4dmVWYzFldVh2MHA4akYwaU5Nb1VVZzI5eksycGFlNnFQdGI1ckJWeHNxeVl3NEJaazF5ZF9KMzdUTmI0MFluOHN1LVduZkE?oc=5",
+   "source": "bd-journal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T12:29:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "পানির নিচে ৮ ঘণ্টা শুটিং রাশমিকার; চিন্তায় ঘুম হারাম বিজয়ের",
    "url": "https://www.jamuna.tv/entertainment/670418",
    "source": "jamuna.tv",
@@ -40,6 +55,20 @@
    "published": "2026-12-26T18:05:25+06:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ব্যাংককে পৌঁছে যা বললেন ফারিয়া",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50ZnNBMTFLaEw5bkFlZHRJemFQSXJnV3pVbkJ3WlJnSGRQa3JFWGhzTk0xVXhxR1FWRHc3U1RGY0FMdVNqdFRYS1dkMU1ESnRzekR4WFVBYVZ6YllzNlN30gFSQVVfeXFMTXBfTXdhM3JrUWhmT3hGemtmU1prc1Z3emlneWpuY2pldTQwUWpXd2RlWWpGVWZXY1kwRTBmLVdSTTF5TVY1SmhPYVM3R0JPdHpxdw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T11:55:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -219,11 +248,11 @@
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982759546154_social.jpg",
    "published": "2026-12-26T15:04:00+06:00",
    "trending": true,
-   "trend_term": "নোটিশ · 2টি সাইটে",
+   "trend_term": "2টি সাইটে",
    "also": [
     "dainikbangla.com.bd"
    ],
-   "trend_score": 2500,
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
@@ -282,19 +311,6 @@
    "mw": []
   },
   {
-   "title": "২০২৭ শিক্ষাবর্ষে সব মাধ্যমিক বিদ্যালয়ে অভিন্ন পাঠ পরিকল্পনা",
-   "url": "https://sangbad.net/news/26635/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982746223996_social.jpg",
-   "published": "2026-12-26T14:40:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "৫৮ দেশে শীর্ষে, ২ কোটি ২১ লাখ ভিউ",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvQ01iZmliUmY2VThLRlM3b1VmSEctdEVlaWxKVGVOUnBmWnprbkVLWnVEYU5hV204NUctcmlRMVJOTHB2ZnpQTVpiRWtKWmtnQnV4T1JZTXdsQmRacjY0Z0JEcXBKZ9IBc0FVX3lxTFBkU19FekRFemhaZV9TTWd2c3Jkc29HY3FDVlNCenZUYmNfZ25nZ09rWWN1YXlmcno5NUxWSWFjaWVONDMwZ0tVdVk5Q2Q3OEJkcjFoaE05M2ZJbDFLSmdWdUdPTlVyc1gyakRXZzlmdjltUkU?oc=5",
    "source": "prothomalo.com",
@@ -325,7 +341,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wWl8wcjlJSjF3eFM4UWU2ZDd0VmxyMFptVG1weGhCazRqRWM1V0EydHVsa3ZRZGVienlTVFd3bWJYdlRIYmF3bnd0Mk11OTFaQ0FVY1UzenRkc1BwQjRV0gFSQVVfeXFMTnVVMlRTLUt1Sk1qRW40UGhtWWx0RWZxXzVZZGNFYUVJdmJya1VOUDJtQ19qVmdoMzFjZTVfQ3pzVjI4bEpOd3VNeGkxczZUYkktUQ?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.2LXaxrrZrO4yb6fyyhgG7Q&pid=News",
    "published": "2026-12-26T08:23:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -394,10 +410,10 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT._r8FKMCpYzKq_jfoaBaikQ&pid=News",
    "published": "2026-12-26T07:30:00+00:00",
-   "trending": true,
-   "trend_term": "নোটিশ",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -481,19 +497,6 @@
    "mw": []
   },
   {
-   "title": "চুয়াডাঙ্গার দর্শনায় কবুতরের রেসিং : ফিরেছে ৪৪টি",
-   "url": "https://sangbad.net/news/26614/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982674041832_social.jpg",
-   "published": "2026-12-26T12:38:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "বড়দিনে তৃতীয়বার মা হলেন হিলারি সোয়াঙ্ক, বয়স ৫২",
    "url": "https://sangbad.net/news/26603/",
    "source": "sangbad.net",
@@ -531,17 +534,17 @@
    "image": "https://sorejominbarta.com/news-share/1005530/fa5f2d39e0e51263.jpg",
    "published": "2026-12-26T05:50:29+00:00",
    "trending": true,
-   "trend_term": "নোটিশ · 2টি সাইটে",
+   "trend_term": "2টি সাইটে",
    "also": [
     "atnnewstv.com"
    ],
-   "trend_score": 2500,
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
   },
   {
-   "title": "‘বনলতা এক্সপ্রেস’, ‘রকস্টার’ থেকে ‘রইদ’, কেমন গেল ঢাকাই সিনেমার বছর",
+   "title": "‘বনলতা এক্সপ্রেস’, ‘দম’, ‘রকস্টার’, ‘বনলতা সেন’ থেকে ‘রইদ’, কেমন গেল ঢাকাই সিনেমার বছর",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSQ0Qtb2xidEtseEFVSm02blFGUnlhNXFFVmtKbU9QVmtoR2JhakJFN0UtcWhCUTZ2Vm5jcVBCcm9PS3ZnTlhzcVMtX29ZWmtOYVB5ZkM0R1Y1UDNQV0d1RDBDUkJ0QzdqWVZPNEdob9IBfEFVX3lxTE9MckIzd0VfUTlzOFc5SlJwdjd2MXQxLUhaNHhBRkk1TlhEZ1ZiaDFsRnFWZjFLeV9Uc205UTdRUnlmWmJadWlkQkNUVEhmb25fNnp2OWVZcHV0U0N0Y1FtT2o1OG9LRnR3eEhrLWk5c2pjSWFmRi1OYjlrS28?oc=5",
    "source": "prothomalo.com",
    "category": "ঢালিউড",
@@ -560,19 +563,6 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-26T05:42:01+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "সরিষার হলুদে মুগ্ধ দর্শনার্থীরা, পতিত জমিতে নতুন ফসলের স্বপ্ন",
-   "url": "https://sangbad.net/news/26599/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982630747179_social.jpg",
-   "published": "2026-12-26T11:30:00+06:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -959,10 +949,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T15:02:53+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "risingbd.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1172,7 +1164,7 @@
    "trend_term": "গ্রেফতার",
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 500,
    "mw": [
     "আলোচিত"
    ]
@@ -1682,11 +1674,10 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T04:41:10+00:00",
-   "trending": true,
-   "trend_term": "নোটিশ",
-   "dup": true,
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1802,12 +1793,11 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.eKuhdRtNcBzUjkUzc91yYw&pid=News",
    "published": "2026-12-25T03:09:15+00:00",
-   "trending": true,
-   "trend_term": "নোটিশ · 2টি সাইটে",
-   "also": [
-    "bd-pratidin.com"
-   ],
-   "trend_score": 2500,
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1918,6 +1908,19 @@
    "mw": []
   },
   {
+   "title": "নতুন গানে জুটি প্রিয়া অনন্যা-আশিক চৌধুরী",
+   "url": "https://sangbad.net/news/26535/",
+   "source": "sangbad.net",
+   "category": "গান",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981325096085_social.jpg",
+   "published": "2026-12-25T06:14:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "‘কর্মফলে বিশ্বাস করি’, হঠাৎ কেন বললেন মিমি?",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oQnJON24tRDdoVllDQ2NmRzB4dXk0QXRGaHdiUnZnbTRZaDdZZk8tMnNOekZSYXdxNnVJaGhuU3NfME94WFZudG5TT1lqMEhMT3d2blRKS0k4ZVo0UThVdGNVeFZESFUybE5vVA?oc=5",
    "source": "bd-pratidin.com",
@@ -1943,6 +1946,21 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কবি নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক হলেন কনক চাঁপা",
+   "url": "https://sangbad.net/news/26533/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981323711318_social.jpg",
+   "published": "2026-12-25T05:09:00+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "khoborpatrabd.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2013,34 +2031,6 @@
    "mw": []
   },
   {
-   "title": "কনকচাঁপার নতুন দায়িত্বে নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক",
-   "url": "https://khoborpatrabd.com/news/21585",
-   "source": "khoborpatrabd.com",
-   "category": "অন্যান্য",
-   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-9.jpg",
-   "published": "2026-12-25T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "সাত বছর পর আগামী ঈদে মুক্তি পাচ্ছে মিউজিক্যাল ফিল্ম ‘যাযাবর’",
-   "url": "https://www.dainikbangla.com.bd/entertainment/91955",
-   "source": "dainikbangla.com.bd",
-   "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_4_1.%5B25%5D.jpg",
-   "published": "2026-12-25T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "‘কিং’ সিনেমায় আরিয়ানের অভিষেক এবং সিক্যুয়েল নিয়ে জল্পনা",
    "url": "https://www.dainikbangla.com.bd/entertainment/91952",
    "source": "dainikbangla.com.bd",
@@ -2084,11 +2074,41 @@
    "mw": []
   },
   {
+   "title": "কনকচাঁপার নতুন দায়িত্বে নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক",
+   "url": "https://khoborpatrabd.com/news/21585",
+   "source": "khoborpatrabd.com",
+   "category": "অন্যান্য",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-9.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "চিত্রনায়িকা মাহিয়া মাহি পুনরায় ৩ দিনের রিমান্ডে",
    "url": "https://www.dainikbangla.com.bd/entertainment/91967",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
    "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/25/_Image__54.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সাত বছর পর আগামী ঈদে মুক্তি পাচ্ছে মিউজিক্যাল ফিল্ম ‘যাযাবর’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91955",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_4_1.%5B25%5D.jpg",
    "published": "2026-12-25T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
@@ -2318,6 +2338,22 @@
    "mw": []
   },
   {
+   "title": "পাকিস্তানি অভিনেত্রী ফিজা আলিকে চুমু, ফের বিতর্কে উদিত নারায়ণ",
+   "url": "https://sangbad.net/news/26501/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981152544931_social.jpg",
+   "published": "2026-12-24T18:26:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "ক্রিকেটার মনসুর পতৌদির সঙ্গে প্রেমের কথা এত দিন কেন গোপন রেখেছিলেন জানালেন সিমি",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53ZVNWM1RFZzF2SzhhQm5xbDd0NWtUU3RXaDlYWldVMU9KdWpBcmNHNGZaRlVIanNPazlYVmRtdXkydzg4QTdNT2d1NzUzS3dKbE1qbUhtRFhzYWR4Mlg2T1ByLWxzQUJESVZ2Q05R0gF7QVVfeXFMTUNnei13enNlUzA2UFU5ZkpqbVZjOVEwVEpTbENjMXFRYXQ4RERkTGV0M3lhNl96eW5SZkxMRWNBUEhkY1hUWE90Wld0VW9HZ0ZnTEtnZzFLNEF6dFU5aFpNS3RoYjhfbzdpbFc4ejlSa3dQeGY1LTdyckZr?oc=5",
    "source": "prothomalo.com",
@@ -2401,6 +2437,35 @@
    "mw": []
   },
   {
+   "title": "শাহরুখের ‘কিং’ ঝড়, প্রথম দিনেই শত কোটির হাতছানি",
+   "url": "https://sangbad.net/news/26437/",
+   "source": "sangbad.net",
+   "category": "বলিউড",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981014972989_social.jpg",
+   "published": "2026-12-24T17:37:00+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "kalbela.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "‘রাজ্য’র শুটিং স্থগিত, ফিরছেন শাকিব",
+   "url": "https://sangbad.net/news/26481/",
+   "source": "sangbad.net",
+   "category": "ঢালিউড",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981124059310_social.jpg",
+   "published": "2026-12-24T17:37:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "পাকিস্তানি অভিনেত্রীকে চুমু, ফের বিতর্কে উদিত নারায়ণ",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0bmU0VGt3cFNhUFVVRERibGxRZFc2cGh6LUpLbUNpMFRvVEgxNzVzZi15S1NBbUNvR0MzdXRHZU5ZSFdqdWJhTElyQ1ZsbkRCOXl3cHlEYzlOSDlWV1N2Z21WVUo?oc=5",
    "source": "kalbela.com",
@@ -2437,12 +2502,13 @@
    "image": null,
    "published": "2026-12-24T11:02:00+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "kalbela.com",
+    "sangbad.net",
     "sorejominbarta.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -2494,12 +2560,13 @@
    "image": "https://www.bing.com/th?id=ONUT.xxrzSi4yN5e2y0FRmrYMSw&pid=News",
    "published": "2026-12-24T10:17:00+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "bd-pratidin.com",
-    "kalbela.com"
+    "kalbela.com",
+    "sangbad.net"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -2641,6 +2708,21 @@
    ],
    "trend_score": 4000,
    "mw": []
+  },
+  {
+   "title": "মেটার বিরুদ্ধে মামলা করলেন অভিনেত্রী মাধুরী",
+   "url": "https://sangbad.net/news/26431/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981003241249_social.jpg",
+   "published": "2026-12-24T14:17:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
   },
   {
    "title": "‘আপনার তো কোনো লজ্জাই নেই’, মালাইকাকে কেন বললেন সময়?",
@@ -2878,6 +2960,35 @@
    "mw": []
   },
   {
+   "title": "প্রকাশিত অপূর্ব-নীহার ‘দূরের মানুষ’",
+   "url": "https://sangbad.net/news/26375/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17980461527369_social.jpg",
+   "published": "2026-12-24T11:09:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ঈদে মুক্তি পাবে ‘যাযাবর’",
+   "url": "https://sangbad.net/news/26371/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17980454383843_social.jpg",
+   "published": "2026-12-24T11:02:00+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
    "title": "সাত দশকের চলচ্চিত্রযাত্রার অবসান, ইস্টউডের প্রয়াণে হলিউডে শোক",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SOFExcnpEM1U2N2hzN1FPdk1sWkRZU0pndWNlOTgwajhUTjNzdVd6ZmtsVzA2NjJfcGtzNU90UXdwNFRqYV9WYlRBakNVUUU5WVY2NGx6QkIxaHdPSnZieElleW0ydEFjVTVGTQ?oc=5",
    "source": "bd-pratidin.com",
@@ -2953,10 +3064,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-24T03:15:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "sangbad.net"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3046,6 +3159,32 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-24T01:58:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অভিনয়ে ফিরেই আলোচনায় শান্তা জাহান",
+   "url": "https://sangbad.net/news/26370/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17980453616132_social.jpg",
+   "published": "2026-12-24T07:58:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘রুহ’ দিয়ে ভৌতিক সিনেমায় ফিরছেন ইমরান হাশমি",
+   "url": "https://sangbad.net/news/26373/",
+   "source": "sangbad.net",
+   "category": "ঢালিউড",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17980456203097_social.jpg",
+   "published": "2026-12-24T07:05:00+06:00",
    "trending": false,
    "trend_term": null,
    "also": [],
