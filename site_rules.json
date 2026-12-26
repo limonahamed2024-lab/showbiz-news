@@ -121,7 +121,13 @@
   "gonokantho.com": {
     "article_path": "^/details\\.php$",
     "max_links": 40,
-    "keep_query": true
+    "keep_query": true,
+    "listing_cards": true,
+    "card": {
+      "item": ".inner",
+      "link": ".title_inner a",
+      "time_from_image": true
+    }
   },
   "deshrupantor.com": {
     "article_path": "^/\\d{5,}/[^/]+$",

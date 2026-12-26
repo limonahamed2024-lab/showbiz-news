@@ -157,7 +157,7 @@ var DATA=null,src="All",mode="All",cat="All",mwCat="All";
 var MWCATS=["মৃত্যু","বিচ্ছেদ","বিয়ে","অসুস্থতা","দুর্ঘটনা","আলোচিত"];
 function $(i){return document.getElementById(i)}
 var DONE={},IDX={},STORE_OK=true,pressing=false;
-function nu(u){try{var p=new URL(u);return "u:"+p.hostname.replace(/^www\./,"").toLowerCase()+p.pathname.replace(/\/+$/,"").toLowerCase()}catch(e){return "u:"+String(u||"").toLowerCase()}}
+function nu(u){try{var p=new URL(u);return "u:"+p.hostname.replace(/^www\./,"").toLowerCase()+p.pathname.replace(/\/+$/,"").toLowerCase()+(/\.php$/.test(p.pathname)?p.search:"")}catch(e){return "u:"+String(u||"").toLowerCase()}}
 function nt(t){var s=String(t||"").toLowerCase().replace(/[^a-z0-9\u0980-\u09FF]+/g,"");return s.length>15?"t:"+s:""}
 function readDone(){try{var s=localStorage.getItem("bn_okwork");return s?(JSON.parse(s)||{}):{}}catch(e){STORE_OK=false;return DONE}}
 function writeDone(){try{localStorage.setItem("bn_okwork",JSON.stringify(DONE))}catch(e){STORE_OK=false}}

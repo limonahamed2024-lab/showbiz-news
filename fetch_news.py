@@ -452,15 +452,20 @@ def timed_cards(site, rule):
             except Exception:
                 continue
         for box in BeautifulSoup(html, "html.parser").select(c["item"]):
-            a, t, pic = box.select_one(c["link"]), box.select_one(c["time"]), box.find("img")
-            when = parse_dt(t.get("data-published", "")) if t else None
+            a, pic = box.select_one(c["link"]), box.find("img")
+            src = pic and (pic.get("data-original") or pic.get("data-src") or pic.get("src"))
+            if c.get("time_from_image"):            # ছবির নামের ইউনিক্স সময় (গণকণ্ঠ)
+                m = re.search(r"_(\d{10})(?=_|\.)", src or "")
+                when = dt.datetime.fromtimestamp(int(m.group(1)), BD) if m else None
+            else:
+                t = box.select_one(c["time"])
+                when = parse_dt(t.get("data-published", "")) if t else None
             if not (a and a.get("href") and when):
                 continue
             url = clean_url(page, a["href"])
             if url in seen:
                 continue
             seen.add(url)
-            src = pic and (pic.get("data-src") or pic.get("src"))
             if src and JUNK_IMG.search(src):
                 src = None                          # ছবি পরে খবরের পাতা থেকে নেওয়া হবে
             out.append((url, {"title": a.get_text(" ", strip=True), "when": when, "section": "বিনোদন", "summary": "",
