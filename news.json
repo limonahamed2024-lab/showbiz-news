@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-26T02:53:39.160243+00:00",
+ "generated_at": "2026-12-26T03:43:04.568659+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
-  "risingbd.com": 14,
-  "prothomalo.com": 30,
-  "bd-pratidin.com": 29,
+  "risingbd.com": 15,
+  "prothomalo.com": 31,
+  "bd-pratidin.com": 28,
   "somoynews.com.bd": 10,
   "jamuna.tv": 2,
-  "atnnewstv.com": 8,
+  "atnnewstv.com": 0,
   "ittefaq.com.bd": 0,
-  "kalerkantho.com": 11,
+  "kalerkantho.com": 10,
   "dailynayadiganta.com": 10,
   "amarsangbad.com": 7,
   "protidinersangbad.com": 1,
@@ -18,11 +18,37 @@
   "mzamin.com": 19,
   "dainikamadershomoy.com": 0,
   "bonikbarta.com": 19,
-  "samakal.com": 25,
+  "samakal.com": 26,
   "dailyjanakantha.com": 0,
   "bhorerkagoj.net": 10
  },
  "items": [
+  {
+   "title": "মিরর সেলফিতে স্বামীর সঙ্গে মিমি, হানিমুনে কোথায় গেলেন নায়িকা",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15Q093T0NpUkZNTjBQNjFESDRhOEktZ004aFNFUG9vVDBDU25vdENuYkN6ZTd3SGM1VWhmeUs4MmxjM25KZXVmc3pUNUJJVFN5V3BjZWh5TGNmcmtEUC1fNHZzd3h0aWdVeHdLSmZB0gF7QVVfeXFMUGlRd05NUDE4d28wM1RkdzJVdkNVSmh2d0VQYVdDQWJlNmRULWk3YWdyb1JSRHRXdmZBa0FvcXJXemdBd2c4ZFJDTnltSHhjZ1NSLXFzdXpRUXR3eUNuQ3k1NHRJcVhpYXR0V0V5MHM3MTNtaHRvcUtkZnVv?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T03:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বলিউডের পুরোনো সুরেই শ্রোতারা বুঁদ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZNWg4ZUFlTVBfdm8ydW1wV1cwZGlJODg5RWktQ0RGUFRDa2JYLWFHd084WHp6Zm1pNFNuVkQ0WFlPZDJEM2UtanprQXByNVAwd0ZrRm1nXzUyN0VNWngw0gFSQVVfeXFMUEhzRDUyMWxIQUU0Nm5BeXNpVUFiTGVpOFVXVTJTMnpzaEdNMGtZa1JVeERlSVJPaTcwYjVFclBTOEtmRzZJVHZVc0tvQXg0TUx6dw?oc=5",
+   "source": "risingbd.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT.IGfWN157e83Fig5jOk7a4w&pid=News",
+   "published": "2026-12-26T03:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "দুই দিনেই ১ কোটি ৬০ লাখ ভিউ! তারকা ছাড়াই আলোচনায় ‘দুই পৃথিবীর রাজা’",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pNVBsZl9DTDVVRjQ3QmZ2dFJTcmRNNXpvVTZuOXBwblhJaUlfMjI3SEtONTlmUFVQdUZiNmlWM3lUVXNHS2lZS2xVUmFWZmRyNHlPRWl0YWh4NmpMVzNZc0ZqLXPSAXJBVV95cUxNRkVqYUNma0xfSkdGUXljdXVaZDE2V3JSS253cDhlMmdtOXlXRU1hc3Jhc3U0SlROWTF0TlpFbkVEWnV4OW5nX25SRkl0SDJzdW11X3dpODRLNVdmYkdkblRkVnZ5OUdVQnJWU0FFdHBDZWc?oc=5",
@@ -43,6 +69,19 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-26T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মায়ার ব্র্যান্ড অ্যাম্বাসেডর হলেন জয়া আহসান",
+   "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQUGJ1RjA2eTEzUXR5RmhaMWVCdnktbmJmWV9pUUg3SllINWJtSVZJX2JMOGRpcURwczBTclhfeEZoMFFfZnB5RGdyZW9uV21iS3U4c0VtcDJibVdYVFNtQldQV24teDVHRDd6VG9HM3lndGl0RXJWUFAxa3NkVTlNWlVzNkVmVEZ5dThydjI5OHdnOXZQVXhKa1NCTG11VklyOVF1Vjg0Sk02emI3SkVUY1pvOWpaZVNwVzlIODdONDE3a2tFeWEwRjM3dzRGU3hTNHZwU3FlYnloZVBjNzFfRVhfXzRlX0pfeWswSXREVkhQeDcyaTlMd29DRF9JU0c3NVQ5Q1NSU0Q4X3o3dzQwdjZWREJTTDE2WTI3cUNqbWpLV1lkZXJyTXB5NjE1clVqQmVraUFITUVTNk9yS0didGNRbFFwVGpSRzJjYW1zY2I5dllEX2IyT3NUZC1BWFBheW4yU2h1eVpxZ01yd19OMnljM0RlMFlfakRscTZIcWw4VHJNemRnc01qc2RRMkRSR3hTSkpiSlBoaU8zd3Zuc3hpRFVkVVFsODFsZTN5MWVmN0MxcDFhQk5rYzExMVBhUHp1LXU5alVJWDAyanBVcFZ2eUJKZnBxZHJlZnVQRUxqOHB5QWxncXFhNGxmaWVkX3VjSnlId21BS2lDZFZJYzJfMVJ5bDVtU2NRVi1nOVdvUnk3UXFlOWY3V010MVdQZl9jVFFPS2J1MUg3ZTJ6TDB0aWJfdw?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T23:16:22+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -794,10 +833,10 @@
    "category": "টেলিভিশন",
    "image": "https://www.bing.com/th?id=ONUT.4hEUcG84SYajzF7NzJ5lFA&pid=News",
    "published": "2026-12-25T08:05:11+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "নাটক",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -1016,10 +1055,10 @@
    "category": "টেলিভিশন",
    "image": null,
    "published": "2026-12-25T04:03:01+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "নাটক",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -1561,7 +1600,7 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BQ3ZJYV9tS2dXSVZ2dlJlTWhEeGlCNlhHV0twQW1id2l5Ym1sbDltdk1wYmRHZlhRdnhPYXJFUExjNWpydTB1V0lrMDNRb2xZcDJZZUlIVW5NUQ?oc=5",
    "source": "jugantor.com",
    "category": "বলিউড",
-   "image": "https://www.bing.com/th?id=ONUT.VW-joUOVn_qfwpIBDX1vmg&pid=News",
+   "image": null,
    "published": "2026-12-24T10:43:08+00:00",
    "trending": false,
    "trend_term": null,
@@ -1712,12 +1751,11 @@
    "image": "https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-Design---2026-12-24T145419002-20261224085426.jpg",
    "published": "2026-12-24T14:54:26+06:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "2টি সাইটে",
    "also": [
-    "atnnewstv.com",
     "prothomalo.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1725,7 +1763,7 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OR0ttc2VRYkYwc3dydnBoUDBYZVRZOHMzVXpock5mdzBYRFVzTmlqQlZHUUc3aS1sLXFFSW9TOVNBd0JKWmhuNHhWeDBjQTBzZkp0eF9MTlVUZw?oc=5",
    "source": "jugantor.com",
    "category": "ঢালিউড",
-   "image": "https://www.bing.com/th?id=ONUT.uqN5EFkjZg8KjQ5wMu686g&pid=News",
+   "image": null,
    "published": "2026-12-24T08:48:16+00:00",
    "trending": false,
    "trend_term": null,
@@ -2151,12 +2189,11 @@
    "image": null,
    "published": "2026-12-23T23:48:59+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "2টি সাইটে",
    "also": [
-    "atnnewstv.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 3000,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2279,8 +2316,8 @@
    "mw": []
   },
   {
-   "title": "বিদায় কিংবদন্তি ক্লিন্ট ইস্টউড",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oOUJSYlBwaUhxc2ZLd2ZVMkhyWl9KTFVkRVViMG9MLXZ1S1NZVVc5NzV0YWFXRUlwVG1Yb1dSMTdETG1Dc0dMNU9vNW1kZTFiS3R3dVQyWGNMU3BtUUxpUktrZFhJTkU0VFhDbF9yemRqQ0E?oc=5",
+   "title": "সোহেল রানার ক্ষোভ",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hUDIzWTVLUEt0VDFkdXFXV1djcUNCZXhROXVMRVNvS01QVVJkS1ZNb2dhS25PeDcyS0ZpeDBYWUNYMlJXQThZN3h2NHRtaWNhbWQ1c1hoWTgxenBnbmV6RFVZUG5ORWhXM2F5R1R4V0RqNHM?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
@@ -2292,8 +2329,8 @@
    "mw": []
   },
   {
-   "title": "সোহেল রানার ক্ষোভ",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hUDIzWTVLUEt0VDFkdXFXV1djcUNCZXhROXVMRVNvS01QVVJkS1ZNb2dhS25PeDcyS0ZpeDBYWUNYMlJXQThZN3h2NHRtaWNhbWQ1c1hoWTgxenBnbmV6RFVZUG5ORWhXM2F5R1R4V0RqNHM?oc=5",
+   "title": "বিদায় কিংবদন্তি ক্লিন্ট ইস্টউড",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oOUJSYlBwaUhxc2ZLd2ZVMkhyWl9KTFVkRVViMG9MLXZ1S1NZVVc5NzV0YWFXRUlwVG1Yb1dSMTdETG1Dc0dMNU9vNW1kZTFiS3R3dVQyWGNMU3BtUUxpUktrZFhJTkU0VFhDbF9yemRqQ0E?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
