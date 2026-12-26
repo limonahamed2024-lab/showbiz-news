@@ -144,6 +144,11 @@
   "dainikbangla.com.bd": {
     "article_path": "^/entertainment/\\d+(/[^/]+)?$",
     "max_links": 40,
-    "date_from_image": true
+    "listing_cards": true,
+    "extra_pages": [
+      "https://www.dainikbangla.com.bd/hollywood",
+      "https://www.dainikbangla.com.bd/Bollywood",
+      "https://www.dainikbangla.com.bd/dhallywood"
+    ]
   }
 }

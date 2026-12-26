@@ -303,7 +303,10 @@ def dedupe(items):
     Stories match if their headlines share 3+ key words (see overlap), or they use the same
     image and share 2+ key words. The kept story remembers the other sites in it['also']."""
     def when(i):
-        return parse_dt(i.get("published", "")) or dt.datetime.max.replace(tzinfo=dt.timezone.utc)
+        d = parse_dt(i.get("published", ""))
+        if d and i.get("date_only"):
+            d += dt.timedelta(hours=23, minutes=59)
+        return d or dt.datetime.max.replace(tzinfo=dt.timezone.utc)
     kept, dropped = [], 0
     for it in sorted(items, key=when):          # oldest first = first uploader wins
         t = toks(it["title"])
@@ -432,6 +435,33 @@ def feed_news(site):
     print(f"   feed: {len(posts)} posts, {len(out)} used")
     return out
 
+def card_news(site):
+    """listing_cards নিয়ম: তালিকার পাতার প্রতিটি কার্ড থেকেই শিরোনাম, তারিখ ও ছবি (দৈনিক বাংলা)।"""
+    rule = SITE_RULES.get(host_of(site), {})
+    if not rule.get("listing_cards"):
+        return []
+    nfc = lambda x: unicodedata.normalize("NFC", x)
+    months = [nfc(x) for x in MONTHS]
+    out, seen = [], set()
+    for page in [site] + rule.get("extra_pages", []):
+        r, soup = soup_of(page)
+        if not soup:
+            continue
+        for a in soup.find_all("a", href=True):
+            url = clean_url(page, a["href"])
+            head, pic = a.find(["h2", "h3", "h4"]), a.find("img")
+            m = re.search(r"(\d{1,2})\s+(\S+)\s+(\d{4})", nfc(a.get_text(" ", strip=True).split(nfc("•"))[-1]))
+            if url in seen or host_of(url) != host_of(site) or not re.match(rule["article_path"], urlparse(url).path) \
+               or not (head and m and m.group(2) in months):
+                continue
+            seen.add(url)
+            when = dt.datetime(int(m.group(3)), months.index(m.group(2)) + 1, int(m.group(1)), tzinfo=BD)
+            src = pic and (pic.get("data-src") or pic.get("src"))
+            out.append((url, {"title": head.get_text(" ", strip=True), "when": when, "section": "বিনোদন", "summary": "",
+                              "image": urljoin(page, src) if src else None, "date_only": True}))
+    print(f"   listing cards: {len(out)} stories")
+    return out
+
 def more_pages(site):
     lm = SITE_RULES.get(host_of(site), {}).get("load_more")
     r = get(site) if lm else None
@@ -491,7 +521,7 @@ def main():
             site = site["url"]
         try:
             host = host_of(site)
-            found = quintype_news(site) or feed_news(site)
+            found = quintype_news(site) or feed_news(site) or card_news(site)
             links = [u for u, _ in found]
             if not SITE_RULES.get(host, {}).get("json_feed") and not any(e["when"] >= since() for _, e in found):
                 links = listing_links(section_pages(site) + SITE_RULES.get(host, {}).get("extra_pages", []) + more_pages(site))
@@ -528,7 +558,8 @@ def main():
                 items.append({"title": e["title"], "url": u, "source": host,
                               "category": classify(f"{e['title']} {e['section']}"),
                               "image": e["image"], "published": when.isoformat(),
-                              "trending": False, "trend_term": None, "_s": e["summary"]})
+                              "trending": False, "trend_term": None, "_s": e["summary"],
+                              **({"date_only": True} if e.get("date_only") else {})})
                 kept += 1
             status[host] = status.get(host, 0) + kept
             print(f"{host}: links={len(links)} kept={kept}")
