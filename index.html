@@ -71,7 +71,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 .ddm{position:absolute;top:calc(100% + 6px);left:0;z-index:30;min-width:260px;max-height:70vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .mi{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:8px 10px;border:0;border-radius:8px;background:transparent;color:var(--text);text-align:left;font-size:14px}
 a.mi{box-sizing:border-box;text-decoration:none}.mi:hover{background:var(--bg)}.mi.on{background:var(--accent2);color:#fff}
-.mi b{font-size:12px;opacity:.8}.mi.pend{color:var(--muted);cursor:default}
+.mi b{font-size:12px;opacity:.8}.mi.old:not(.on) span{color:var(--fresh)}.mi.pend{color:var(--muted);cursor:default}
 .mi.add{margin-top:6px;border-top:1px solid var(--line);border-radius:0 0 8px 8px;color:var(--accent);font-weight:700}
 .fld{display:block;margin:12px 0 4px;font-size:13px;color:var(--muted)}
 .pbox input,.pbox textarea{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text)}
@@ -327,6 +327,8 @@ var ddOpen=false;
 var SITE_URL={};
 function loadSites(){fetch("sites.json?t="+Date.now()).then(function(r){return r.json()}).then(function(list){
   list.forEach(function(x){var u=typeof x==="string"?x:x.url;try{SITE_URL[hostOf(u)]=u}catch(e){}})}).catch(function(){})}
+// আগে থেকে যোগ করা সাইট সবুজ; পরে যোগ হওয়া সাইট সাদা থাকবে
+var OLD_SITES=["risingbd.com", "prothomalo.com", "bd-pratidin.com", "somoynews.com.bd", "jamuna.tv", "atnnewstv.com", "arthoniteerkagoj.com", "dailyinqilab.com", "sangbad.net", "manobkantha.com.bd", "suprobhat.com", "bd-journal.com", "alokitobangladesh.com", "sorejominbarta.com", "khoborpatrabd.com", "kalbela.com", "sharebiz.net", "dailybartoman.com", "ajkalerkhobor.net", "sangbadkonika.com", "kholakagojbd.com", "gonokantho.com", "deshrupantor.com", "bangladesherkhabor.net", "bd-bulletin.com", "ajkerpatrika.com", "dainikbangla.com.bd"];
 function srcCounts(){var c={};DATA.items.forEach(function(i){c[i.source]=(c[i.source]||0)+1});return c}
 function pendSites(){try{return JSON.parse(localStorage.getItem("bn_pendsites")||"[]")||[]}catch(e){return[]}}
 function dropdown(){
@@ -342,8 +344,8 @@ function dropdown(){
     x.onclick=function(e){e.stopPropagation();if(href&&(e.ctrlKey||e.metaKey||e.shiftKey))return;e.preventDefault();fn()};m.appendChild(x)}
   item("সব উৎস",DATA.items.filter(function(i){return !i.dup}).length,src==="All",function(){src="All";render()});
   // বাম ক্লিক: মূল পেজে শুধু সেই সাইটের খবর। ডান ক্লিক: সাইটটি নতুন ট্যাবে খোলে।
-  Object.keys(DATA.per_site).forEach(function(s){
-    item(s,c[s]||0,src===s,function(){src=s;render()},"",SITE_URL[s]||"https://"+s);
+  Object.keys(DATA.per_site).sort(function(a,b){return (c[b]||0)-(c[a]||0)}).forEach(function(s){
+    item(s,c[s]||0,src===s,function(){src=s;render()},OLD_SITES.indexOf(s)<0?"":"old",SITE_URL[s]||"https://"+s);
     m.lastChild.title="বাম ক্লিক: শুধু এই সাইটের খবর · ডান ক্লিক: নতুন ট্যাবে খোলার অপশন"});
   pendSites().filter(function(h){return !(h in DATA.per_site)}).forEach(function(h){item(h+" (waiting for update)",null,false,function(){},"pend")});
   item("＋ নতুন ওয়েবসাইট",null,false,function(){openAdd()},"add");
