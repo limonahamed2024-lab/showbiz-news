@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-26T11:28:38.506074+00:00",
+ "generated_at": "2026-12-26T12:16:07.762363+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
-  "risingbd.com": 0,
-  "prothomalo.com": 38,
+  "risingbd.com": 21,
+  "prothomalo.com": 39,
   "bd-pratidin.com": 32,
   "somoynews.com.bd": 18,
-  "jamuna.tv": 2,
+  "jamuna.tv": 3,
   "atnnewstv.com": 11,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 13,
@@ -31,6 +31,35 @@
   "dainikbangla.com.bd": 17
  },
  "items": [
+  {
+   "title": "পানির নিচে ৮ ঘণ্টা শুটিং রাশমিকার; চিন্তায় ঘুম হারাম বিজয়ের",
+   "url": "https://www.jamuna.tv/entertainment/670418",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/26/rashmika-6b2fad85922b4.jpg",
+   "published": "2026-12-26T18:05:25+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিবাহিত তারকাদের সঙ্গে প্রেম, সম্পর্কে নিয়ে বারবার বিতর্কে জড়িয়েছেন স্মিতা",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S2tjdExSVnBpMnNMQk1PczFMcVU5U3JLTUJpY3pkc2ZHMWw3dEVXRTYtSHRUTXhOX0M0XzFCSXI1U2lCbUlGMHBoT3hRUGY5VEY3R1VJWWRSZVFmTGJNYTViZnpBMHpBQktDRnlR0gF7QVVfeXFMT29TcjVwQWRfdjVwR1lYT2pZajV3Nk5NRFAzeWkwVFpTTkplU0R4dXliY0k1N19jZ2JJWGFDQTFNVjA3ekpHSjMyTkVvWlhYYUp6bXREVzY2WVQ1NjdRbTJtR2VzcXVYR2ZXemhqQVVtTTFTTlJJcTdrMm5B?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T11:48:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিয়ে",
+    "আলোচিত"
+   ]
+  },
   {
    "title": "২০২৬-এ ঢালিউডে রাজত্ব করেছেন কোন নায়ক?",
    "url": "https://somoynews.com.bd/news/entertainment/7976fcbd443f",
@@ -59,6 +88,21 @@
    "mw": []
   },
   {
+   "title": "বিতর্কের মুখে ‘কিং’ থেকে বাদ পড়ল যেসব দৃশ্য",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zX0o0anB3ZWJLaF9YMEJjTUlKRnYyV1UwTkxjd01PYURycGlSN1hFNWhyWjVIUzE1OHYxRU9kNzViUGU4MDdHOUExRGFjNXhRSHIwemhubzVnTVBiWE5J0gFSQVVfeXFMUGpGOHU4OFZvWjBMeVlsUzJIeWlPLXlMZ2k1UHJxS3RNTnI1bVZQMFVtODFQbXhWdG9BVWRsRF85aVFBQXp6czlNZkNqSE5YSkxOdw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.p_unX51rkE-JjpF62n5CQg&pid=News",
+   "published": "2026-12-26T10:54:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "ইউটিউবে নতুন তারকার রাজত্ব, ‘দুই পৃথিবীর রাজা’র ভিউ ৪ কোটির বেশি",
    "url": "https://somoynews.com.bd/news/entertainment/e1224070b94c",
    "source": "somoynews.com.bd",
@@ -67,6 +111,7 @@
    "published": "2026-12-26T10:38:26+00:00",
    "trending": false,
    "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -178,7 +223,7 @@
    "also": [
     "dainikbangla.com.bd"
    ],
-   "trend_score": 2200,
+   "trend_score": 2500,
    "mw": [
     "আলোচিত"
    ]
@@ -343,6 +388,19 @@
    "mw": []
   },
   {
+   "title": "যে কারণে আইনি নোটিশ পেল শাহরুখের ‘কিং’",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWnF3S0pxMWhjSEpDSThvVVFQN3JSSkYwR1Q0bVFlSll0RGM2NFBsVWc4N1Jmbm1qNjlNUWJfM1hXVWpORUhfRXFiV3NyRXdnQllWaTVZMUVaOU9DSzdn0gFSQVVfeXFMTVNkSzNyNWg1THg5ZzZVdmo2bF9oR3Nfa0NnUGVlbl9keW43Z3NTalhHNGpNamgyWW8yLXVYQmx6VXJUaHhuazlUQ3d1MmJJMWYtQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT._r8FKMCpYzKq_jfoaBaikQ&pid=News",
+   "published": "2026-12-26T07:30:00+00:00",
+   "trending": true,
+   "trend_term": "নোটিশ",
+   "also": [],
+   "trend_score": 500,
+   "mw": []
+  },
+  {
    "title": "জঘন্য অভিনয় পেরিয়ে ‘কিং’–এ বাজিমাত সুহানার",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qT2JTZ0FCNTRfQjQwOFU5ZVlpUVhLT3E2enloWGY2SjlVNFFqdFdaTjJNUjF6SVB2VVpxS1g0el9wOElxejdWNG1iTUxfeXZUZF95V2VRRTV0ZVktQU1LN3ZOZVpxUGoyVWFJbWdB0gF7QVVfeXFMTTYyYURxVG9IOHE1bnkwdy1kNWpjbHRXRTZhTDg0T1Ztcm4wNllYUDlEYldqRGZ2T1J1aFBVTWIydzBGelZJNldrbUUyT0YwdVRic01wRmJkRENjR0xTWmZhYjR0RWRSR1ZlLTJXV09nZ282cnRCU0Y3Qm5n?oc=5",
    "source": "prothomalo.com",
@@ -353,19 +411,6 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "যে কারণে আইনি নোটিশ পেল শাহরুখের ‘কিং’",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWnF3S0pxMWhjSEpDSThvVVFQN3JSSkYwR1Q0bVFlSll0RGM2NFBsVWc4N1Jmbm1qNjlNUWJfM1hXVWpORUhfRXFiV3NyRXdnQllWaTVZMUVaOU9DSzdn0gFSQVVfeXFMTVNkSzNyNWg1THg5ZzZVdmo2bF9oR3Nfa0NnUGVlbl9keW43Z3NTalhHNGpNamgyWW8yLXVYQmx6VXJUaHhuazlUQ3d1MmJJMWYtQQ?oc=5",
-   "source": "risingbd.com",
-   "category": "বলিউড",
-   "image": "https://www.bing.com/th?id=ONUT._r8FKMCpYzKq_jfoaBaikQ&pid=News",
-   "published": "2026-12-26T07:30:00+00:00",
-   "trending": true,
-   "trend_term": "নোটিশ",
-   "also": [],
-   "trend_score": 200,
    "mw": []
   },
   {
@@ -490,7 +535,7 @@
    "also": [
     "atnnewstv.com"
    ],
-   "trend_score": 2200,
+   "trend_score": 2500,
    "mw": [
     "আলোচিত"
    ]
@@ -663,16 +708,18 @@
    "mw": []
   },
   {
-   "title": "দুই দিনেই ১ কোটি ৬০ লাখ ভিউ! তারকা ছাড়াই আলোচনায় ‘দুই পৃথিবীর রাজা’",
+   "title": "‘দুই পৃথিবীর রাজা’ তারকা ছাড়াই আলোচনায়",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pNVBsZl9DTDVVRjQ3QmZ2dFJTcmRNNXpvVTZuOXBwblhJaUlfMjI3SEtONTlmUFVQdUZiNmlWM3lUVXNHS2lZS2xVUmFWZmRyNHlPRWl0YWh4NmpMVzNZc0ZqLXPSAXJBVV95cUxNRkVqYUNma0xfSkdGUXljdXVaZDE2V3JSS253cDhlMmdtOXlXRU1hc3Jhc3U0SlROWTF0TlpFbkVEWnV4OW5nX25SRkl0SDJzdW11X3dpODRLNVdmYkdkblRkVnZ5OUdVQnJWU0FFdHBDZWc?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-26T02:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -741,10 +788,10 @@
    "mw": []
   },
   {
-   "title": "‘রাজ্য’ হারালেন শাকিব?",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SNjlyWl8zVDB4N2c1Um5ydk94YUpXTkxwa0dndGphcXZxbE1hNUIwQUYtZ2dvc2FINEhfZjZmdFI2eVYwV2dRdHdrMFhvXy1QeXlRQUVGamNFNFU2MnJrSllCQUJnNUhGak5PX3VmZ0FFSjA?oc=5",
+   "title": "স্ট্যালোনের গোপন কথা ফাঁস",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Rb3lmUkdObUpiV0x4Mk1QZHVaUzBKd0lyZGxqcGFGcnF3Skw0bHJPV1hYbmFMWElHdGtWcl85MUVpaUZwdU41TGMwMVZhS245a1EwdkFaMTNpT2hyNVNfY3NXaDF3QWFVcUM1UG5wcmxWd0k?oc=5",
    "source": "bd-pratidin.com",
-   "category": "ঢালিউড",
+   "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T18:00:00+00:00",
    "trending": false,
@@ -754,10 +801,10 @@
    "mw": []
   },
   {
-   "title": "স্ট্যালোনের গোপন কথা ফাঁস",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Rb3lmUkdObUpiV0x4Mk1QZHVaUzBKd0lyZGxqcGFGcnF3Skw0bHJPV1hYbmFMWElHdGtWcl85MUVpaUZwdU41TGMwMVZhS245a1EwdkFaMTNpT2hyNVNfY3NXaDF3QWFVcUM1UG5wcmxWd0k?oc=5",
+   "title": "‘রাজ্য’ হারালেন শাকিব?",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SNjlyWl8zVDB4N2c1Um5ydk94YUpXTkxwa0dndGphcXZxbE1hNUIwQUYtZ2dvc2FINEhfZjZmdFI2eVYwV2dRdHdrMFhvXy1QeXlRQUVGamNFNFU2MnJrSllCQUJnNUhGak5PX3VmZ0FFSjA?oc=5",
    "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
+   "category": "ঢালিউড",
    "image": null,
    "published": "2026-12-25T18:00:00+00:00",
    "trending": false,
@@ -965,7 +1012,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xVVhWdnhFaW56eGt2NkZMVlUxZDI5V3hXak80Z3VvU2Y0NU9OMV9kTHc4Q3M4TjRHVDNVcFBvSFp1Z0ZHX1NxZldkdFdFckNfd0Z5RTZJdEdfYm13WlprUjYtY1hqRTV0X0RMN0dB0gF7QVVfeXFMTkpqTHlBTE5VdF9mbFQ1eFZ2aC1IZnZDWHlXekUzWnpLZlJKRVB2dVlnclpFb2xnWE9udG9SZkp6QXQzQjFvTEtFbzViaFF3S2hlbFF1X3kzbWZ1NVFDYW9GMHNvRmZHZm1INzN5bFBtR0xkZjJhS1ZqbFVN?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.LCiFAbrncdnwC6Zm4N63tg&pid=News",
    "published": "2026-12-25T14:00:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1031,9 +1078,9 @@
    ]
   },
   {
-   "title": "ধার করা ক্যামেরা থেকে ‘ছায়াবন্দনা’, নাসির আলী মামুনের পাঁচ দশকের শিল্পযাত্রা",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zam90OFl4Y0pHWm1uMUZUUGpuZV9yMzVDRUZ1M0RHUzkyUmpYVklxU2FhNHFTdGhxT1Y5ZTIxRTNqUG9EY2h1SG16QzRNa3BTdk1YRDd6dkpNcGJZZjBvMk5Ybll1eTdsLTBuVGRrVdIBfEFVX3lxTE9BY240M011aHo0TnE0MzF0M1FfdnozdXJUZ1loVG81aURGTm96cVhXX1NvV2t6Rk9vUVJxUFdSNW9jOURhX3lKX3QyYlhmbFhUNDNrQjRVbUROZl9ZeHN1YjVDRUcxbUlDVzR5QzNqUHFZUmF0NmxoUXRmMlI?oc=5",
-   "source": "prothomalo.com",
+   "title": "প্রতিবাদ করলেই আমাকে আলাদা করে দেওয়া হয়: মম",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtS3BTbTJ4MUMxbW12NUE0QXFiY3BObWxaLWxYLVlNd2tPdDFUaDJiNkNZcDZ2dkN2Qy1BVlRQejVqdG5INl8yRi03VFZtaERpZ2tMYkpjSFZ4VDFCT2pJ0gFSQVVfeXFMTWJyNUJQRFJfanJWRm04ajktMXRVcEQtRzhMS1ZtbTVRaTBSVnVOQk80emFSdFVlUkgxaGFFU2tNZlM1TWFfZGJSenFRby1CUmxSdw?oc=5",
+   "source": "risingbd.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T13:00:00+00:00",
@@ -1044,9 +1091,9 @@
    "mw": []
   },
   {
-   "title": "প্রতিবাদ করলেই আমাকে আলাদা করে দেওয়া হয়: মম",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtS3BTbTJ4MUMxbW12NUE0QXFiY3BObWxaLWxYLVlNd2tPdDFUaDJiNkNZcDZ2dkN2Qy1BVlRQejVqdG5INl8yRi03VFZtaERpZ2tMYkpjSFZ4VDFCT2pJ0gFSQVVfeXFMTWJyNUJQRFJfanJWRm04ajktMXRVcEQtRzhMS1ZtbTVRaTBSVnVOQk80emFSdFVlUkgxaGFFU2tNZlM1TWFfZGJSenFRby1CUmxSdw?oc=5",
-   "source": "risingbd.com",
+   "title": "ধার করা ক্যামেরা থেকে ‘ছায়াবন্দনা’, নাসির আলী মামুনের পাঁচ দশকের শিল্পযাত্রা",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zam90OFl4Y0pHWm1uMUZUUGpuZV9yMzVDRUZ1M0RHUzkyUmpYVklxU2FhNHFTdGhxT1Y5ZTIxRTNqUG9EY2h1SG16QzRNa3BTdk1YRDd6dkpNcGJZZjBvMk5Ybll1eTdsLTBuVGRrVdIBfEFVX3lxTE9BY240M011aHo0TnE0MzF0M1FfdnozdXJUZ1loVG81aURGTm96cVhXX1NvV2t6Rk9vUVJxUFdSNW9jOURhX3lKX3QyYlhmbFhUNDNrQjRVbUROZl9ZeHN1YjVDRUcxbUlDVzR5QzNqUHFZUmF0NmxoUXRmMlI?oc=5",
+   "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T13:00:00+00:00",
@@ -1121,11 +1168,11 @@
    "category": "অন্যান্য",
    "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/25/Mahiya-Mahi-pic-6b2e5039bf4a3.jpg",
    "published": "2026-12-25T17:09:23+06:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "গ্রেফতার",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "আলোচিত"
    ]
@@ -1635,11 +1682,11 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T04:41:10+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "নোটিশ",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -1756,11 +1803,11 @@
    "image": "https://www.bing.com/th?id=ONUT.eKuhdRtNcBzUjkUzc91yYw&pid=News",
    "published": "2026-12-25T03:09:15+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "নোটিশ · 2টি সাইটে",
    "also": [
     "bd-pratidin.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 2500,
    "mw": []
   },
   {
@@ -2181,7 +2228,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGOTZEOTBxTkxBekJTbXZpS2xQbmtyRlNVVk16MnVFUENPdVB5cFhCY2hvLTl5bnRRR0ZvQmZ3czFBcGs3c2xYcEItdmpielJ2dnpOaDE5MXZaVkZIRlB2dTJwMlJ5c2NRU3dub3d30gF7QVVfeXFMTWVXcnh4eUVLNVlFOXZTOUVabEZ2dDhnbVJQZVZJRmplUjFlQTRPZ3JaLWhjTGtxSU1wR3ZJQUpWRk1HdksxZDRNTm95eVF5VWN6TkpkajZBbldSbmhzMkY4akx3UndYZGdyNGI5YjhJb2dPVFk5OXpXSzFZ?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.LCiFAbrncdnwC6Zm4N63tg&pid=News",
    "published": "2026-12-24T14:20:50+00:00",
    "trending": false,
    "trend_term": null,
@@ -2770,7 +2817,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HcFhLM21DcHVEUVV3NVhRWFNLbmo4aEhrYU8wcnpzSDZDdzJodUkzVm9vcHVhVG1jeTcwUU4wS0tvMy00el9NYkk5Qk9zcTRydUNkSEJsMVhfVVVNR2R5T1dpYW8?oc=5",
    "source": "kalbela.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.0atr7OT8EtpzXaDOn3L77w&pid=News",
    "published": "2026-12-24T06:24:52+00:00",
    "trending": false,
    "trend_term": null,
@@ -2850,7 +2897,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FTVVmeWtzYXFCLS1xV0dST0M2eC1paWRlQ21qVTF0RG8tVExONElUWjBGMnNvOWszRGdqYk1PNzdOM2JpTUFBWDFlNE4wMDBhbXVQNGphendIaXVBVkNibUdQNkE?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.-dwyGq3o5bbFzWWzlYslPQ&pid=News",
+   "image": null,
    "published": "2026-12-24T04:29:18+00:00",
    "trending": false,
    "trend_term": null,
