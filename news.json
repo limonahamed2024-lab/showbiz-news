@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T10:33:52.330514+00:00",
+ "generated_at": "2026-12-26T11:05:12.688210+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
   "risingbd.com": 20,
-  "prothomalo.com": 37,
-  "bd-pratidin.com": 0,
-  "somoynews.com.bd": 15,
+  "prothomalo.com": 38,
+  "bd-pratidin.com": 32,
+  "somoynews.com.bd": 16,
   "jamuna.tv": 2,
   "atnnewstv.com": 11,
   "arthoniteerkagoj.com": 0,
@@ -16,7 +16,7 @@
   "bd-journal.com": 3,
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 7,
-  "khoborpatrabd.com": 0,
+  "khoborpatrabd.com": 3,
   "kalbela.com": 23,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
@@ -31,6 +31,32 @@
   "dainikbangla.com.bd": 17
  },
  "items": [
+  {
+   "title": "ইউটিউবে নতুন তারকার রাজত্ব, ‘দুই পৃথিবীর রাজা’র ভিউ ৪ কোটির বেশি",
+   "url": "https://somoynews.com.bd/news/entertainment/e1224070b94c",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/02-1798281371.jpg",
+   "published": "2026-12-26T10:38:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রাজীব গান্ধীকে চিনতে না পেরে সিনেমার প্রস্তাব, দিয়েছিলেন অগ্রিম টাকাও",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MmE0ZVc0Sm5RWWlsUTl1dk1vcVVvUlBiUVpTbEwwUFBQZi1STnhVa2pQX0R4ajZDcXMxZ1dJWTBXVVoxSWdLZkNOcW0za0FGNUJ1azdGNHg2aFBSaWJrZC1YMTRtMUZIMERyUDln0gF7QVVfeXFMT3IyaEh0UUpiTG1zQkY2Rm94VVRnaEw5c0lnM2JzMTAtVnE3UmJ6YldNbWdKU0Q1ZlNaZGtJc2xaRllyR1ZRLUlWeV8zc1FSRnNRMWMtY0YxNmJHWlBlVW1lc0JwM3NFbTkwR2loOHQ5dGZxVlV3ZFc3LTNR?oc=5",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-26T10:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "কোরিয়ান ভাষায় স্বামী আদনানকে ভালোবাসার কথা জানালেন মেহজাবীন",
    "url": "https://sorejominbarta.com/entertainment/article/1005649",
@@ -121,11 +147,11 @@
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982759546154_social.jpg",
    "published": "2026-12-26T15:04:00+06:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "নোটিশ · 2টি সাইটে",
    "also": [
     "dainikbangla.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 2200,
    "mw": [
     "আলোচিত"
    ]
@@ -296,10 +322,10 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT._r8FKMCpYzKq_jfoaBaikQ&pid=News",
    "published": "2026-12-26T07:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "নোটিশ",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -433,11 +459,11 @@
    "image": "https://sorejominbarta.com/news-share/1005530/fa5f2d39e0e51263.jpg",
    "published": "2026-12-26T05:50:29+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "নোটিশ · 2টি সাইটে",
    "also": [
     "atnnewstv.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 2200,
    "mw": [
     "আলোচিত"
    ]
@@ -742,6 +768,34 @@
    "mw": []
   },
   {
+   "title": "অভিনেত্রী বললেন ‘ফ্লাইট মিস করেছি’",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94VDVLZDlOOVZUVnBNd0VFTnJ3czAwNWFzd1NQME1wRDEtcVI5Ujh4VFJkRVlLUHNFb1FJejVQdWFzQ0UtZ3F4a0RTWXZfSWJERUlhaHZZQWF5U1lLSTNMaGJ6U3FLdWtTWk92VkE2SkFnb1k?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সানি লিওনকে হুমকি",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxZzc5c05CSDlXVWdUQ3RhblM0X0s5eTNFV1dCRktORnlWd19CZV9HMzNoektma3l4aUdLYzF0TVdNNHZKeXVuWFVmeDJwUGNIV0lSLWpDd09ncWxmZzJRRDJnMTUyYmwtaHhMenA1OUZJbzQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "দুর্গাপুজোর দৃশ্য নিয়ে আইনি নোটিশের মুখে শাহরুখ খানের ‘কিং’",
    "url": "https://www.dainikbangla.com.bd/entertainment/92032",
    "source": "dainikbangla.com.bd",
@@ -766,34 +820,6 @@
    "trending": false,
    "trend_term": null,
    "date_only": true,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "অভিনেত্রী বললেন ‘ফ্লাইট মিস করেছি’",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94VDVLZDlOOVZUVnBNd0VFTnJ3czAwNWFzd1NQME1wRDEtcVI5Ujh4VFJkRVlLUHNFb1FJejVQdWFzQ0UtZ3F4a0RTWXZfSWJERUlhaHZZQWF5U1lLSTNMaGJ6U3FLdWtTWk92VkE2SkFnb1k?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-25T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "সানি লিওনকে হুমকি",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxZzc5c05CSDlXVWdUQ3RhblM0X0s5eTNFV1dCRktORnlWd19CZV9HMzNoektma3l4aUdLYzF0TVdNNHZKeXVuWFVmeDJwUGNIV0lSLWpDd09ncWxmZzJRRDJnMTUyYmwtaHhMenA1OUZJbzQ?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-25T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
    "dup": true,
    "also": [],
    "trend_score": 0,
@@ -912,7 +938,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xVVhWdnhFaW56eGt2NkZMVlUxZDI5V3hXak80Z3VvU2Y0NU9OMV9kTHc4Q3M4TjRHVDNVcFBvSFp1Z0ZHX1NxZldkdFdFckNfd0Z5RTZJdEdfYm13WlprUjYtY1hqRTV0X0RMN0dB0gF7QVVfeXFMTkpqTHlBTE5VdF9mbFQ1eFZ2aC1IZnZDWHlXekUzWnpLZlJKRVB2dVlnclpFb2xnWE9udG9SZkp6QXQzQjFvTEtFbzViaFF3S2hlbFF1X3kzbWZ1NVFDYW9GMHNvRmZHZm1INzN5bFBtR0xkZjJhS1ZqbFVN?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.LCiFAbrncdnwC6Zm4N63tg&pid=News",
    "published": "2026-12-25T14:00:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1360,7 +1386,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oQzRBTkZZRW1yWXdkVG5fdzNtNGl6OGhvR2JEbzdsN19JZnJFWktSYmp1c3hfZ0MzNWg1RDZHbVhoSnBYS0JhdlBMVlJpY3RVNzc1MmhWbVJBUTdiY2xLT0JQOG8?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.do9r5sXxd9Smml7-_k3dXQ&pid=News",
+   "image": null,
    "published": "2026-12-25T07:37:31+00:00",
    "trending": false,
    "trend_term": null,
@@ -1911,6 +1937,20 @@
    "mw": []
   },
   {
+   "title": "কনকচাঁপার নতুন দায়িত্বে নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক",
+   "url": "https://khoborpatrabd.com/news/21585",
+   "source": "khoborpatrabd.com",
+   "category": "অন্যান্য",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-9.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "সাত বছর পর আগামী ঈদে মুক্তি পাচ্ছে মিউজিক্যাল ফিল্ম ‘যাযাবর’",
    "url": "https://www.dainikbangla.com.bd/entertainment/91955",
    "source": "dainikbangla.com.bd",
@@ -1948,6 +1988,21 @@
    "trending": false,
    "trend_term": null,
    "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ এর আলোচিত ১০ সিনেমা",
+   "url": "https://khoborpatrabd.com/news/21635",
+   "source": "khoborpatrabd.com",
+   "category": "ঢালিউড",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-10.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -2073,10 +2128,10 @@
    "category": "অন্যান্য",
    "image": "https://www.ajkalerkhobor.net/2026/12/24/ak_1798101545.jpg",
    "published": "2026-12-24T14:38:36+00:00",
-   "trending": true,
-   "trend_term": "মোরশেদুল ইসলাম",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2097,7 +2152,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGOTZEOTBxTkxBekJTbXZpS2xQbmtyRlNVVk16MnVFUENPdVB5cFhCY2hvLTl5bnRRR0ZvQmZ3czFBcGs3c2xYcEItdmpielJ2dnpOaDE5MXZaVkZIRlB2dTJwMlJ5c2NRU3dub3d30gF7QVVfeXFMTWVXcnh4eUVLNVlFOXZTOUVabEZ2dDhnbVJQZVZJRmplUjFlQTRPZ3JaLWhjTGtxSU1wR3ZJQUpWRk1HdksxZDRNTm95eVF5VWN6TkpkajZBbldSbmhzMkY4akx3UndYZGdyNGI5YjhJb2dPVFk5OXpXSzFZ?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.LCiFAbrncdnwC6Zm4N63tg&pid=News",
    "published": "2026-12-24T14:20:50+00:00",
    "trending": false,
    "trend_term": null,
@@ -2274,7 +2329,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0bmU0VGt3cFNhUFVVRERibGxRZFc2cGh6LUpLbUNpMFRvVEgxNzVzZi15S1NBbUNvR0MzdXRHZU5ZSFdqdWJhTElyQ1ZsbkRCOXl3cHlEYzlOSDlWV1N2Z21WVUo?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.vLTyWDaUdh0SXTTbCNBqZw&pid=News",
    "published": "2026-12-24T11:19:37+00:00",
    "trending": false,
    "trend_term": null,
@@ -2419,11 +2474,12 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35324.webp",
    "published": "2026-12-24T15:06:05+06:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "khoborpatrabd.com",
     "prothomalo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -2858,7 +2914,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zT3hCM1RzWjRPMnNkRmNuNnRFdE9zcnAwc3dnS0lHZThCTGNGNFcwS041MEJPMGFySnVUdDBWU3FMZFF4bTlPb0lRVEhadmNMWVI2YXlySXRzTmNub1E5enBfUWE?oc=5",
    "source": "kalbela.com",
    "category": "ওটিটি",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.Y7ThCdO9wJb-OIL2dsO1HA&pid=News",
    "published": "2026-12-24T02:59:08+00:00",
    "trending": false,
    "trend_term": null,
@@ -2999,10 +3055,12 @@
    "category": "হলিউড",
    "image": null,
    "published": "2026-12-23T18:07:08+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "khoborpatrabd.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "মৃত্যু"
    ]
@@ -3103,6 +3161,23 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "অস্কারজয়ী পরিচালক ক্লিন্ট ইস্টউড মারা গেছেন",
+   "url": "https://khoborpatrabd.com/news/21534",
+   "source": "khoborpatrabd.com",
+   "category": "হলিউড",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-8.jpg",
+   "published": "2026-12-24T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
   },
   {
    "title": "মুক্তির প্রথম দিনেই বড় আয়ের পথে শাহরুখ খানের ‘কিং’",
