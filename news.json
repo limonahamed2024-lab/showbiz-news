@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T10:17:40.055098+00:00",
+ "generated_at": "2026-12-26T10:31:00.100539+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
   "risingbd.com": 20,
   "prothomalo.com": 37,
-  "bd-pratidin.com": 31,
+  "bd-pratidin.com": 32,
   "somoynews.com.bd": 15,
   "jamuna.tv": 2,
   "atnnewstv.com": 11,
@@ -15,7 +15,7 @@
   "suprobhat.com": 0,
   "bd-journal.com": 3,
   "alokitobangladesh.com": 0,
-  "sorejominbarta.com": 6,
+  "sorejominbarta.com": 7,
   "khoborpatrabd.com": 0,
   "kalbela.com": 23,
   "sharebiz.net": 0,
@@ -31,6 +31,19 @@
   "dainikbangla.com.bd": 17
  },
  "items": [
+  {
+   "title": "কোরিয়ান ভাষায় স্বামী আদনানকে ভালোবাসার কথা জানালেন মেহজাবীন",
+   "url": "https://sorejominbarta.com/entertainment/article/1005649",
+   "source": "sorejominbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://sorejominbarta.com/news-share/1005649/5c0be71ad5a3846d.jpg",
+   "published": "2026-12-26T10:07:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘বিলেত রাজা’ থেকে ‘বড়াই করে’, ২০২৬-এ ঝড় তুলেছে যেসব সিনেমার গান",
    "url": "https://www.atnnewstv.com/details/34783",
@@ -1645,7 +1658,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WFA4ZTg2LVdqWXFVbXBPVFp2em9PSEpULWtXZkJmVkdXZThmZThDSnNVT0R5MGhSWWdKTVVSR0FrMXozR2ozWjl1T1JzUmRvX3dmaEltN1hsamhuRlJob3k2OUNmOWM?oc=5",
    "source": "dailyinqilab.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.rwSBGyEapbvUKejfTmzaDg&pid=News",
    "published": "2026-12-25T03:39:42+00:00",
    "trending": false,
    "trend_term": null,
