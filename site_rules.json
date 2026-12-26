@@ -85,5 +85,46 @@
   "dailysangram.com": {
     "article_path": "^/literature-culture/films/[A-Za-z0-9]{12}$",
     "max_links": 50
+  },
+  "mzamin.com": {
+    "article_path": "^/article/\\d+$",
+    "max_links": 50,
+    "title_strip": " - MZamin",
+    "stop_at": "সর্বশেষ খবর",
+    "no_related": true,
+    "name_date": true
+  },
+  "dainikamadershomoy.com": {
+    "article_path": "^(?!)",
+    "no_related": true
+  },
+  "bonikbarta.com": {
+    "article_path": "^/talkies/[A-Za-z0-9]{16}/?$",
+    "max_links": 50,
+    "date_pattern": "প্রকাশ\\s*:\\s*(?:[^\\d০-৯,:]+,?\\s+)?([\\d০-৯]{1,2})\\s+(\\S+)\\s+([\\d০-৯]{4}),\\s*([\\d০-৯]{1,2}):([\\d০-৯]{2})"
+  },
+  "samakal.com": {
+    "article_path": "^(/index\\.php)?/(entertainment|bollywood|hollywood|dhallywood|tollywood|television|music|ott|nondon)/article/\\d+(/[^/]+)?$",
+    "max_links": 80,
+    "extra_pages": [
+      "https://samakal.com/entertainment/television",
+      "https://samakal.com/entertainment/entertainment-others"
+    ]
+  },
+  "dailyjanakantha.com": {
+    "article_path": "^(/index\\.php)?/entertainment/news/\\d+$",
+    "max_links": 50,
+    "extra_pages": [
+      "https://www.dailyjanakantha.com/index.php/entertainment/song",
+      "https://www.dailyjanakantha.com/index.php/entertainment/others-entertainment"
+    ]
+  },
+  "bhorerkagoj.net": {
+    "article_path": "^/(entertainment|bollywood|hollywood|dhallywood|tollywood|television|music|ott|drama|song)/\\d+$",
+    "max_links": 60,
+    "image_replace": [
+      "www.bhorerkagoj.com/",
+      "www.bhorerkagoj.net/"
+    ]
   }
 }

@@ -108,6 +108,12 @@ def listing_links(pages):
         r, soup = soup_of(page)
         if not soup:
             continue
+        # stop_at: এই লেখার পরের অংশ (যেমন সব বিভাগের "সর্বশেষ খবর") বাদ
+        mark = SITE_RULES.get(host_of(page), {}).get("stop_at")
+        if mark:
+            head, found_mark, _ = r.content.decode("utf-8", "replace").partition(mark)
+            if found_mark and len(re.findall(r"/article/\d+", head)) >= 5:
+                soup = BeautifulSoup(head, "html.parser")
         ent, other = [], []
         for a in soup.find_all("a", href=True):
             u = urljoin(page, a["href"]).split("#")[0].split("?")[0]
@@ -185,6 +191,12 @@ def article_info(url):
         m = re.search(rule["date_from_image"], image or "")
         if m:
             raw = min(dt.datetime(*map(int, m.groups()), 12, tzinfo=BD), dt.datetime.now(BD)).isoformat()
+    if not raw and rule.get("date_pattern"):             # সাইটের নিজস্ব ধরনের তারিখ (বণিক বার্তা)
+        nfc = lambda x: unicodedata.normalize("NFC", x)
+        m = re.search(nfc(rule["date_pattern"]), nfc(soup.get_text(" ", strip=True)))
+        months = [nfc(x) for x in MONTHS]
+        if m and m[2] in months:
+            raw = dt.datetime(int(m[3]), months.index(m[2]) + 1, int(m[1]), int(m[4]), int(m[5]), tzinfo=BD).isoformat()
     if not raw:
         raw = bangla_date(soup.get_text(" ", strip=True))
     if not raw:
@@ -202,6 +214,8 @@ def article_info(url):
     title = (meta("og:title", "twitter:title") or (soup.title.string if soup.title else "") or "").split("|")[0]
     if rule.get("title_strip"):
         title = title.split(rule["title_strip"])[0]
+    if image and rule.get("image_replace"):
+        image = image.replace(*rule["image_replace"])
     return {"title": title.strip(),
             "url": url, "when": parse_dt(raw) if raw else None, "image": image,
             "section": section, "summary": (meta("og:description", "description") or "")[:300],
