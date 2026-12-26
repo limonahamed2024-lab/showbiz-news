@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T01:06:09.915585+00:00",
+ "generated_at": "2026-12-26T01:53:56.554157+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
   "risingbd.com": 14,
-  "prothomalo.com": 28,
+  "prothomalo.com": 29,
   "bd-pratidin.com": 29,
   "somoynews.com.bd": 10,
   "jamuna.tv": 2,
@@ -17,6 +17,19 @@
   "dailysangram.com": 0
  },
  "items": [
+  {
+   "title": "বেঁধে রাখা অমিতাভ-জিতেন্দ্রকে উদ্ধার করেছিলেন হেমা, বদলে গিয়েছিল চিত্রনাট্য",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MLV9sekRvc09NaTBEc1ZPZjI0RW9jcTNfWTA0T0hSelAzNnlEaEJ1VjRUQ1FpOXhXNnE2SDVtWUdvYkJsazV2akdxWG8yMkI5WlBpb3Y5Rl9WOFdMbjhRU0Q4R1hPN25rU1RVdndR0gF7QVVfeXFMTVVCZjM3dmtLVVc0MnA4eVJDa2ExQVF2eDBackZjb1N5OC1wbjJiWGtSRGdlVTctdHhKdDFUTGJtbDJZSnQ2Wmt3Q040TE14NERUNDJiYkhBVWVYMkV3ME1ZMGtpQlRzdXYyb0lJOWNJdE9PcEltdHNXVlUw?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "শৈশবে ফিরে যাওয়া",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PZVNDZ1ZtblJqMFh0QWtqS0JyVUVlSlJ2WHpjbC1TVzVvOGRFeEo2dHp0UlhKWnpEVlVHNHduWmJpcHJkV3dBUUxyTFdpMlBCRjJoWWM2SFR3WXY5RG5QZmpodS1jSzYySU5iSzVGWENqYUE?oc=5",
@@ -716,7 +729,7 @@
    "trending": true,
    "trend_term": "মিমি চক্রবর্তী",
    "also": [],
-   "trend_score": 100,
+   "trend_score": 200,
    "mw": [
     "আলোচিত"
    ]
