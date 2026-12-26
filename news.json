@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T09:26:38.019786+00:00",
+ "generated_at": "2026-12-26T09:32:42.086518+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
-  "risingbd.com": 20,
+  "risingbd.com": 0,
   "prothomalo.com": 36,
   "bd-pratidin.com": 31,
   "somoynews.com.bd": 15,
@@ -28,7 +28,7 @@
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 7,
   "ajkerpatrika.com": 14,
-  "dainikbangla.com.bd": 16
+  "dainikbangla.com.bd": 17
  },
  "items": [
   {
@@ -181,11 +181,11 @@
    "mw": []
   },
   {
-   "title": "যে কারণে আইনি নোটিশ পেল শাহরুখের ‘কিং’",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWnF3S0pxMWhjSEpDSThvVVFQN3JSSkYwR1Q0bVFlSll0RGM2NFBsVWc4N1Jmbm1qNjlNUWJfM1hXVWpORUhfRXFiV3NyRXdnQllWaTVZMUVaOU9DSzdn0gFSQVVfeXFMTVNkSzNyNWg1THg5ZzZVdmo2bF9oR3Nfa0NnUGVlbl9keW43Z3NTalhHNGpNamgyWW8yLXVYQmx6VXJUaHhuazlUQ3d1MmJJMWYtQQ?oc=5",
-   "source": "risingbd.com",
-   "category": "বলিউড",
-   "image": "https://www.bing.com/th?id=ONUT._r8FKMCpYzKq_jfoaBaikQ&pid=News",
+   "title": "জঘন্য অভিনয় পেরিয়ে ‘কিং’–এ বাজিমাত সুহানার",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qT2JTZ0FCNTRfQjQwOFU5ZVlpUVhLT3E2enloWGY2SjlVNFFqdFdaTjJNUjF6SVB2VVpxS1g0el9wOElxejdWNG1iTUxfeXZUZF95V2VRRTV0ZVktQU1LN3ZOZVpxUGoyVWFJbWdB0gF7QVVfeXFMTTYyYURxVG9IOHE1bnkwdy1kNWpjbHRXRTZhTDg0T1Ztcm4wNllYUDlEYldqRGZ2T1J1aFBVTWIydzBGelZJNldrbUUyT0YwdVRic01wRmJkRENjR0xTWmZhYjR0RWRSR1ZlLTJXV09nZ282cnRCU0Y3Qm5n?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
    "published": "2026-12-26T07:30:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -194,11 +194,11 @@
    "mw": []
   },
   {
-   "title": "জঘন্য অভিনয় পেরিয়ে ‘কিং’–এ বাজিমাত সুহানার",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qT2JTZ0FCNTRfQjQwOFU5ZVlpUVhLT3E2enloWGY2SjlVNFFqdFdaTjJNUjF6SVB2VVpxS1g0el9wOElxejdWNG1iTUxfeXZUZF95V2VRRTV0ZVktQU1LN3ZOZVpxUGoyVWFJbWdB0gF7QVVfeXFMTTYyYURxVG9IOHE1bnkwdy1kNWpjbHRXRTZhTDg0T1Ztcm4wNllYUDlEYldqRGZ2T1J1aFBVTWIydzBGelZJNldrbUUyT0YwdVRic01wRmJkRENjR0xTWmZhYjR0RWRSR1ZlLTJXV09nZ282cnRCU0Y3Qm5n?oc=5",
-   "source": "prothomalo.com",
-   "category": "অন্যান্য",
-   "image": null,
+   "title": "যে কারণে আইনি নোটিশ পেল শাহরুখের ‘কিং’",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWnF3S0pxMWhjSEpDSThvVVFQN3JSSkYwR1Q0bVFlSll0RGM2NFBsVWc4N1Jmbm1qNjlNUWJfM1hXVWpORUhfRXFiV3NyRXdnQllWaTVZMUVaOU9DSzdn0gFSQVVfeXFMTVNkSzNyNWg1THg5ZzZVdmo2bF9oR3Nfa0NnUGVlbl9keW43Z3NTalhHNGpNamgyWW8yLXVYQmx6VXJUaHhuazlUQ3d1MmJJMWYtQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT._r8FKMCpYzKq_jfoaBaikQ&pid=News",
    "published": "2026-12-26T07:30:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -378,12 +378,10 @@
    "category": "গান",
    "image": "https://images.ajkerpatrika.com/og-images/Apas-Runa-Laila-(3)-56a8f4.og-image-overlay-04a878.jpg",
    "published": "2026-12-26T03:44:48.545886+00:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "risingbd.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -514,6 +512,20 @@
    "published": "2026-12-25T18:00:00+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সাত বছর পর ঢাকার প্রেক্ষাগৃহেও মুক্তি পেল ‘জুমানজি: ওপেন ওয়ার্ল্ড’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92034",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/26/_Image__29.jpg",
+   "published": "2026-12-26T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -667,9 +679,9 @@
    "mw": []
   },
   {
-   "title": "প্রতিবাদ করলেই আমাকে আলাদা করে দেওয়া হয়: মম",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtS3BTbTJ4MUMxbW12NUE0QXFiY3BObWxaLWxYLVlNd2tPdDFUaDJiNkNZcDZ2dkN2Qy1BVlRQejVqdG5INl8yRi03VFZtaERpZ2tMYkpjSFZ4VDFCT2pJ0gFSQVVfeXFMTWJyNUJQRFJfanJWRm04ajktMXRVcEQtRzhMS1ZtbTVRaTBSVnVOQk80emFSdFVlUkgxaGFFU2tNZlM1TWFfZGJSenFRby1CUmxSdw?oc=5",
-   "source": "risingbd.com",
+   "title": "ধার করা ক্যামেরা থেকে ‘ছায়াবন্দনা’, নাসির আলী মামুনের পাঁচ দশকের শিল্পযাত্রা",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zam90OFl4Y0pHWm1uMUZUUGpuZV9yMzVDRUZ1M0RHUzkyUmpYVklxU2FhNHFTdGhxT1Y5ZTIxRTNqUG9EY2h1SG16QzRNa3BTdk1YRDd6dkpNcGJZZjBvMk5Ybll1eTdsLTBuVGRrVdIBfEFVX3lxTE9BY240M011aHo0TnE0MzF0M1FfdnozdXJUZ1loVG81aURGTm96cVhXX1NvV2t6Rk9vUVJxUFdSNW9jOURhX3lKX3QyYlhmbFhUNDNrQjRVbUROZl9ZeHN1YjVDRUcxbUlDVzR5QzNqUHFZUmF0NmxoUXRmMlI?oc=5",
+   "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T13:00:00+00:00",
@@ -680,9 +692,9 @@
    "mw": []
   },
   {
-   "title": "ধার করা ক্যামেরা থেকে ‘ছায়াবন্দনা’, নাসির আলী মামুনের পাঁচ দশকের শিল্পযাত্রা",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zam90OFl4Y0pHWm1uMUZUUGpuZV9yMzVDRUZ1M0RHUzkyUmpYVklxU2FhNHFTdGhxT1Y5ZTIxRTNqUG9EY2h1SG16QzRNa3BTdk1YRDd6dkpNcGJZZjBvMk5Ybll1eTdsLTBuVGRrVdIBfEFVX3lxTE9BY240M011aHo0TnE0MzF0M1FfdnozdXJUZ1loVG81aURGTm96cVhXX1NvV2t6Rk9vUVJxUFdSNW9jOURhX3lKX3QyYlhmbFhUNDNrQjRVbUROZl9ZeHN1YjVDRUcxbUlDVzR5QzNqUHFZUmF0NmxoUXRmMlI?oc=5",
-   "source": "prothomalo.com",
+   "title": "প্রতিবাদ করলেই আমাকে আলাদা করে দেওয়া হয়: মম",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtS3BTbTJ4MUMxbW12NUE0QXFiY3BObWxaLWxYLVlNd2tPdDFUaDJiNkNZcDZ2dkN2Qy1BVlRQejVqdG5INl8yRi03VFZtaERpZ2tMYkpjSFZ4VDFCT2pJ0gFSQVVfeXFMTWJyNUJQRFJfanJWRm04ajktMXRVcEQtRzhMS1ZtbTVRaTBSVnVOQk80emFSdFVlUkgxaGFFU2tNZlM1TWFfZGJSenFRby1CUmxSdw?oc=5",
+   "source": "risingbd.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T13:00:00+00:00",
@@ -1041,14 +1053,13 @@
    "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/25/resize-600x315x1x0-image-18239-1798177784.webp",
    "published": "2026-12-25T11:49:00+06:00",
    "trending": true,
-   "trend_term": "5টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "bd-journal.com",
     "dailyinqilab.com",
-    "kalbela.com",
-    "risingbd.com"
+    "kalbela.com"
    ],
-   "trend_score": 5000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -1419,10 +1430,10 @@
    "category": "অন্যান্য",
    "image": "https://www.ajkalerkhobor.net/2026/12/24/ak_1798101545.jpg",
    "published": "2026-12-24T14:38:36+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "মোরশেদুল ইসলাম",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
