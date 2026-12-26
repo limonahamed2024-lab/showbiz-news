@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:29:54.170176+00:00",
+ "generated_at": "2026-12-26T21:29:58.375200+00:00",
  "date_bd": "2026-12-27",
  "per_site": {
   "risingbd.com": 19,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 8,
   "khoborpatrabd.com": 3,
-  "kalbela.com": 12,
+  "kalbela.com": 13,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 4,
@@ -31,6 +31,19 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "৮ বছরেও ফ্ল্যাট বুঝে পাননি অপু বিশ্বাস, রিহ্যাব মেলায় প্ল্যাটিনাম হোল্ডিংসকে হুঁশিয়ারি",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11VV9SSzdRbnNNNHdFQlJTT3NqOC0zOWwtcFNnX2hvX0dhYmFibTBuVWs2THBLT2Jub1BZUGdBUEIxNFlVN096ZF96TUNOaG1YSWlGcWJaMEdOZHFaVU54cw?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.WG_hRR6PNOSZZK--hWcDBw&pid=News",
+   "published": "2026-12-26T20:54:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘কিং’ নিয়ে ধর্মীয় বিতর্ক, বিশেষ বার্তায় নিজের অবস্থান জানালেন শাহরুখ খান",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOZndpSnJINHNmbGMyZG5zRWNKaVp4RWVwbEtZaDJkdEt5Wm4xNW5yNEJmWXhpN0hSQXBrOFB5MkF2bHdfMk5yVW1lcW0xdzVGQkRFc2w2ckNQeU1yRmxuS1NIVENOM2dGTnJhN2Z30gF7QVVfeXFMTVR4Z3lRb1RpUUN1SU1ya0dHZTJfQTU0WmZmaDJyRzZQVHYyVVUtaExTVWNoM2daUUkyaTJ3elM5cWxLLUlNd0RBUkR3YUY5Yjg1UzhhYV9aTHk3YmlKSHg5MXF6VEdqeGFOVUZFWVJlN3kzbjBoWEtBVmVR?oc=5",
@@ -2221,7 +2234,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PUjEzRDNMQ25VdlJ1bTdZLVF2cUwtOGkxRXBVdDNwNTRucFZlSTJzRlNncVd2YWg3cnktVUJZWHBnR05xNVVmVUh0SGhZai1oamxDdmFuS25YZUtqbWEyLURKODQ?oc=5",
    "source": "kalbela.com",
    "category": "বলিউড",
-   "image": "https://www.bing.com/th?id=ONUT.eKuhdRtNcBzUjkUzc91yYw&pid=News",
+   "image": null,
    "published": "2026-12-25T03:09:15+00:00",
    "trending": true,
    "trend_term": "2টি সাইটে",
