@@ -116,7 +116,13 @@
   "kholakagojbd.com": {
     "article_path": "^/news/\\d+$",
     "max_links": 40,
-    "date_from_image": true
+    "date_from_image": true,
+    "listing_cards": true,
+    "card": {
+      "item": "div.col-lg-4.m_none, div.col-lg-12 > div.m_none",
+      "link": ".title_body a, .title_lead a",
+      "time_from_image": true
+    }
   },
   "gonokantho.com": {
     "article_path": "^/details\\.php$",
