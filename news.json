@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:48:11.334982+00:00",
+ "generated_at": "2026-12-26T01:06:09.915585+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
   "risingbd.com": 14,
@@ -713,10 +713,10 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-24T23:52:22+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "মিমি চক্রবর্তী",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": [
     "আলোচিত"
    ]
