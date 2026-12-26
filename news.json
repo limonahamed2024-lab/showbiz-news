@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T09:15:25.765828+00:00",
+ "generated_at": "2026-12-26T09:26:38.019786+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
-  "risingbd.com": 19,
+  "risingbd.com": 20,
   "prothomalo.com": 36,
   "bd-pratidin.com": 31,
   "somoynews.com.bd": 15,
@@ -10,7 +10,7 @@
   "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 13,
-  "sangbad.net": 11,
+  "sangbad.net": 12,
   "manobkantha.com.bd": 0,
   "suprobhat.com": 0,
   "bd-journal.com": 3,
@@ -28,9 +28,39 @@
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 7,
   "ajkerpatrika.com": 14,
-  "dainikbangla.com.bd": 4
+  "dainikbangla.com.bd": 16
  },
  "items": [
+  {
+   "title": "দুর্গাপূজার দৃশ্য নিয়ে বিতর্কে শাহরুখের ‘কিং’",
+   "url": "https://sangbad.net/news/26641/",
+   "source": "sangbad.net",
+   "category": "বলিউড",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982759546154_social.jpg",
+   "published": "2026-12-26T15:04:00+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "নানা অর্জনে আলোচনায় ঢাবির আরেকটি বছর",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QSm0wWE9DdnNqRXI2X0VIRWkyYi13U1EyYVF0RWZZMzh3ZFdNLTdfLWhNcEFtU1V4aWphcW9RRFNzMnhJenVIME85SXVkOUlHdWNESjRpd2NVVW5kU3hV0gFSQVVfeXFMUFF3dFVWZTllREFvaWYwcEdBaUIxQ1ZhQ05BS3ZocDU4WkVjazJZRGdEc0w3d2pndDBEY0VpQ3ZRbTFqV2p0ZHBqS1BnTVRuRmg0UQ?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T09:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘ধুরন্ধর’ প্রসঙ্গে নাসিরউদ্দিন শাহ’র ক্ষমা চাওয়ার দাবিকে হাস্যকর বললেন অভিনেতা",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00RWFLUndMbks5b0FWTHd2SkJZMFhGZHFtTUQzM2RMS0JyRjJ3VExwWUVWc1VWb3o2RnZ0bWJxdmNTNjBuQ1FMYV9KQkxmVVdrV012ZGJpNy15dnVLU3hUUk84X2d2QQ?oc=5",
@@ -272,6 +302,19 @@
    "mw": []
   },
   {
+   "title": "সরিষার হলুদে মুগ্ধ দর্শনার্থীরা, পতিত জমিতে নতুন ফসলের স্বপ্ন",
+   "url": "https://sangbad.net/news/26599/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982630747179_social.jpg",
+   "published": "2026-12-26T11:30:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "জয়া আহসানের রিলে দুই বাংলায় ভাইরাল এআই গান",
    "url": "https://www.ajkerpatrika.com/entertainment/ajpwrxqy8nkch",
    "source": "ajkerpatrika.com",
@@ -311,6 +354,21 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ডিজনি প্লাসে রেকর্ড গড়ল ‘দ্য রিম্যারিড এমপ্রেস’",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajpyjfmivqzbt",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/896741997_1120496570582416_7936448447746480429_n-16f8ab.og-image-overlay-8181f2.jpg",
+   "published": "2026-12-26T03:48:44.453907+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -461,44 +519,15 @@
    "mw": []
   },
   {
-   "title": "দুর্গাপুজোর দৃশ্য নিয়ে আইনি নোটিশের মুখে শাহরুখ খানের ‘কিং’",
-   "url": "https://www.dainikbangla.com.bd/entertainment/92032",
-   "source": "dainikbangla.com.bd",
-   "category": "বলিউড",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/26/_Image__23.jpg",
-   "published": "2026-12-26T00:00:00+06:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "sangbad.net"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "ডিজনি প্লাসে রেকর্ড গড়ল কোরিয়ান সিরিজ ‘দ্য রিম্যারিড এমপ্রেস’",
-   "url": "https://www.dainikbangla.com.bd/entertainment/92031",
-   "source": "dainikbangla.com.bd",
-   "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/26/_Image__21.jpg",
-   "published": "2026-12-26T00:00:00+06:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "ajkerpatrika.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
    "title": "ঈদে চঞ্চলের ট্রিপল ধামাকা, এরপরই আসছে ‘আন্ধার’",
    "url": "https://www.dainikbangla.com.bd/entertainment/92027",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/26/_Image__13.jpg",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/26/_Image__13.jpg",
    "published": "2026-12-26T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
+   "date_only": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -690,6 +719,23 @@
    "mw": []
   },
   {
+   "title": "দ্বিতীয় দফায় ৩ দিনের রিমান্ডে মাহিয়া মাহি",
+   "url": "https://somoynews.com.bd/news/entertainment/aae7448442f8",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/235000-1798198398.jpg",
+   "published": "2026-12-25T11:34:29+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "২০২৬ সালে প্রয়াত আইকন-কিংবদন্তিদের স্মরণ",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HTGVvZ29iY1BLSmNWWmlsNU1EbGoydzUyTTZsT2Y3ZVNWT05jSTBUTjhfLUNlRkQ4NlF0TkZYdWU2TDV6SDZRRW5YQjVkWEdCWm9UTGZFQWdkaDkxUVBabFdBd1Y0bEx5dzVfYw?oc=5",
    "source": "bd-pratidin.com",
@@ -763,10 +809,12 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.mkRvjKnvbEBfg2eys5kV1A&pid=News",
    "published": "2026-12-25T10:18:28+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "jamuna.tv"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -789,10 +837,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T09:24:29+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-pratidin.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1186,19 +1236,6 @@
    "mw": []
   },
   {
-   "title": "নতুন গান নিয়ে ফিরল ‘মেট্রোলাইফ’",
-   "url": "https://sangbad.net/news/26536/",
-   "source": "sangbad.net",
-   "category": "গান",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981325702942_social.jpg",
-   "published": "2026-12-25T07:15:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "মুক্তি পাচ্ছে তৌসিফ-শ্রেয়সীর ‘প্রাণভোমরা’",
    "url": "https://sangbad.net/news/26534/",
    "source": "sangbad.net",
@@ -1266,25 +1303,6 @@
    "mw": []
   },
   {
-   "title": "চিত্রনায়িকা মাহিয়া মাহি পুনরায় ৩ দিনের রিমান্ডে",
-   "url": "https://www.dainikbangla.com.bd/entertainment/91967",
-   "source": "dainikbangla.com.bd",
-   "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/25/_Image__54.jpg",
-   "published": "2026-12-25T00:00:00+06:00",
-   "trending": true,
-   "trend_term": "4টি সাইটে",
-   "also": [
-    "bd-pratidin.com",
-    "jamuna.tv",
-    "somoynews.com.bd"
-   ],
-   "trend_score": 4000,
-   "mw": [
-    "আলোচিত"
-   ]
-  },
-  {
    "title": "প্রশ্ন তুলেছেন মামিথা বাইজু",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vclpUSjFNV29heU1jM3ZBT1hIUkFEZTZ6a19DTGtiOEtVRHEtSTVWSTVWczdybHBjdy1QTDdiXzYzcTdhOW1QbWdoRy1aemJaUVh4RDNyeUdQbU03cXZ2UGw2Tk5QaUVsZ1JLTWlEVzZLQms?oc=5",
    "source": "bd-pratidin.com",
@@ -1293,6 +1311,48 @@
    "published": "2026-12-24T18:00:00+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সাত বছর পর আগামী ঈদে মুক্তি পাচ্ছে মিউজিক্যাল ফিল্ম ‘যাযাবর’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91955",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_4_1.%5B25%5D.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘কিং’ সিনেমায় আরিয়ানের অভিষেক এবং সিক্যুয়েল নিয়ে জল্পনা",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91952",
+   "source": "dainikbangla.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_1_1.%5B33%5D.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অনিশ্চয়তায় শাকিব খানের নতুন সিনেমা ‘রাজ্য’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91951",
+   "source": "dainikbangla.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_1.%5B27%5D.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1698,7 +1758,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90ZUUwbjVZdy1HSERjYXhDMTVyUnoxb1FOcXp1djQ5M0Y1YXNZNDItdU9Ka3BZTW1WZzZic2ZoZVVtM2QwRnd6WFJNd0VEWVBnTmVnQnZqcU5LdERwRndhVzhsclU?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.pM1DvMdV8l0j-20OpePnYA&pid=News",
+   "image": null,
    "published": "2026-12-24T08:50:16+00:00",
    "trending": false,
    "trend_term": null,
@@ -1729,12 +1789,13 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35320.webp",
    "published": "2026-12-24T14:36:32+06:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "bd-pratidin.com",
+    "dainikbangla.com.bd",
     "somoynews.com.bd"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -1758,11 +1819,12 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35315.webp",
    "published": "2026-12-24T13:57:37+06:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "dainikbangla.com.bd",
     "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -1963,7 +2025,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FTVVmeWtzYXFCLS1xV0dST0M2eC1paWRlQ21qVTF0RG8tVExONElUWjBGMnNvOWszRGdqYk1PNzdOM2JpTUFBWDFlNE4wMDBhbXVQNGphendIaXVBVkNibUdQNkE?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.-dwyGq3o5bbFzWWzlYslPQ&pid=News",
    "published": "2026-12-24T04:29:18+00:00",
    "trending": false,
    "trend_term": null,
@@ -2152,12 +2214,13 @@
    "image": null,
    "published": "2026-12-23T23:48:59+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "atnnewstv.com",
+    "dainikbangla.com.bd",
     "somoynews.com.bd"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -2239,6 +2302,64 @@
    "published": "2026-12-23T18:00:00+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘ফ্রিডম অব দ্য বরো’ সম্মাননা পেলেন রিয়াল মাদ্রিদ তারকা জুড বেলিংহ্যাম",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91909",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_2_1.%5B26%5D.jpg",
+   "published": "2026-12-24T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শীতের আমেজে নতুন গান নিয়ে এল ব্যান্ড ‘মেট্রোলাইফ’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91906",
+   "source": "dainikbangla.com.bd",
+   "category": "গান",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_6_1.%5B17%5D.jpg",
+   "published": "2026-12-24T00:00:00+06:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "date_only": true,
+   "also": [
+    "sangbad.net"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "বাংলায় শুরু হলো জনপ্রিয় তুর্কি সিরিজ ‘সুলতান সালাহউদ্দিন আইয়ুবি’র দ্বিতীয় সিজন",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91902",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_2_1.%5B25%5D.jpg",
+   "published": "2026-12-24T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পল্লিকবি জসীমউদ্‌দীনের জন্মবার্ষিকী উপলক্ষে দুই দিনের বর্ণাঢ্য উৎসব",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91899",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_1.%5B23%5D.jpg",
+   "published": "2026-12-24T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
    "also": [],
    "trend_score": 0,
    "mw": []
