@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:43:31.094854+00:00",
+ "generated_at": "2026-12-26T02:53:39.160243+00:00",
  "date_bd": "2026-12-26",
  "per_site": {
   "risingbd.com": 14,
@@ -14,7 +14,13 @@
   "amarsangbad.com": 7,
   "protidinersangbad.com": 1,
   "jugantor.com": 19,
-  "dailysangram.com": 0
+  "dailysangram.com": 0,
+  "mzamin.com": 19,
+  "dainikamadershomoy.com": 0,
+  "bonikbarta.com": 19,
+  "samakal.com": 25,
+  "dailyjanakantha.com": 0,
+  "bhorerkagoj.net": 10
  },
  "items": [
   {
@@ -37,6 +43,110 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-26T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিমানবন্দরে আটকের খবর ভিত্তিহীন, ব্যাখ্যা দিলেন নুসরাত ফারিয়া",
+   "url": "https://news.google.com/rss/articles/CBMi4wVBVV95cUxQSkJNbk5LQmpJUlNCY3dSRmpfam40bFNwajFyajVrUEpMRzQ0ZVB1cmNjSXZiZDZuWW85NDJ0QzI5X2s0dE5kbEUyTUNZVmNNcU1nSGE3VzRubmpXT0tMS2Q5N0hGekw5cFlTUnAzQW5KVUFIbm95Nk8xY190MWFGaXY5TFVZNVNMaXJyWG0xNnB5RENFOHd4TkRaMjd3Vk5UMkxqY3NKM3p2MmsyTmxPc21uMW5tWGZYdUVYTHkyZTJSaUw3UDR1UmR2cEN5NndyOGRVa1ZUNThNUnhaenNqZURWV0U5ZjdNY0NfRmVjZVZ3QmowR2ltcjhVVExtdk15MV83d0JhRTFKbzBYSVZFMGRhS2lRbzdUU0lnLUhCRlZESXFDb0tWb1B5cUdBN2tUSGxjcjd4YVhSdGVLTENpM2FtMlEtbHBWMTlFSFpoOEJIQXFTTHJ0X1dxSFp1VXNTOTJkQy0xMUs0WlZQZnZZN19SN3BOd1NzejZNRGlNd2lCbDZtc3FDLXh0WWVJa3RzVkVNRklSaV9mSUZCMFRYUEY5VmwydV9MMmN5ZDdjZEI2R2MydW00YnBYVWxmR05idTRFbTNlQ0JzY0dkSm1xZzluaXpkQVRNbTU5cHZLMC1vSG85ZHlkTVFRXzdQREp6eXhSYy1TSVNua3daTUZmSExpd0JsM0laSHlCb2xtYzUyeHlKTHctdUp1T0JwbGJPR2pzQlMxQzI2VWd2TjY1cFp3SVdZV2hkaGJYQVlMeWdJWHN3RmR5MWhZTmduekEyMXhfYUdUTHNTVWFhZDNCUHc4OFRiS1FUM0c5Mk9GdUlnRm1hMzhWdXVpaklpX3lUdDhYZHIzcTdRRUNsMGRpT3RSNWtDQlMtcnBiQWtiazNwbmEzQTU5OG80S1FlYmYtVG43Y3pRb2dUd2NESjNSSzM3X3BsVWFRdjlkd0k0aEViNWlrM2FrLXQzczNDb3hid0lJ?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T21:29:36+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ছোটবেলা থেকেই অভিনয়ের প্রতি ঝোঁক ছিল",
+   "url": "https://bonikbarta.com/talkies/gnvkrPA7iqPOrOga/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/24_ALEqQIH.jpg",
+   "published": "2026-12-26T03:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বছরের শুরুতে তৌসিফ-সাদিয়ার",
+   "url": "https://bonikbarta.com/talkies/9SoeCnSSaANVsA3S/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/30_oFpaBNz.jpg",
+   "published": "2026-12-26T02:17:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আহানের প্রথম ঝলক",
+   "url": "https://bonikbarta.com/talkies/mOxFPA8wf8vzMoAH/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/29_qFrHfhp.jpg",
+   "published": "2026-12-26T02:15:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কুসুমের কণ্ঠে বছরের শেষ গান",
+   "url": "https://bonikbarta.com/talkies/09hyG8gjmWu8Fvbe/",
+   "source": "bonikbarta.com",
+   "category": "গান",
+   "image": "https://static.bonikbarta.com/original_images/28_X9jxDZr.jpg",
+   "published": "2026-12-26T02:09:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ছোট পর্দার একঝাঁক তারকার ‘মায়াঘর’",
+   "url": "https://bonikbarta.com/talkies/Yjfr8Gabtju7mZML/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/27_Pk1vQPO.jpg",
+   "published": "2026-12-26T02:04:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মালয়ালম ইন্ডাস্ট্রির জন্য একটি শিক্ষণীয় বছর",
+   "url": "https://bonikbarta.com/talkies/ZtZfKq6dxlWMzmAM/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/25_Qbi9qaY.jpg",
+   "published": "2026-12-26T02:01:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ছোট্ট এক ভবঘুরে, যিনি হাসাতে হাসাতে কাঁদিয়েছিলেন পুরো বিশ্বকে",
+   "url": "https://news.google.com/rss/articles/CBMi2AVBVV95cUxPMkJwTDZuR3Y1RGZTWVk3ZWdyNUdiU2Z4aGVvQTRsOFhock83ZXNHSUVEX2dWOHd0dXRvRGIxOGtNNld5dTl1Q3dvVUQyczczLUY4c29qcjkxSzh6b3dNdmVRTHlIcVlzcjdRWVgyNEU4TXduSWEyTUhTVWFfeHhWWVlZWFlaOUM0Q2FETTh3MkFCR1hPWEFFZlVLR05FS0Z2WnktZnpubXBGYXNmbUxzSHhUbEx5ZENsVUFkb0VQMHNqMDJOcTBkWUtGUFNGYndRUEFUeFBCdHFKLWJHN3RfZGxNUnNoaFV1RFRrdXVyZ1FFcUk5WlhtdEwyYnlZTDRUTV9xTlZJZ1FmUXBWRldtZTBkUjdzNC1iLW9tVWEtTm11NEYxLVZ4WURQT2s3amhZRGZidmRsRTBpakFSeFE4ZURrT1ItdjBfUU9HVDlYS3NXcHF5LVp1ODZVVzBVWjI4UVNoUVFYc2JkMmttZEFZQXVkZ0QtX0paZHp2ek5MRUR1YXBMczU3ZnlwS09yeXN0NlJKQjh3MFY5N2NjbWJlSDJLRDVHLWVjYmRmazlmX0NDR0VTdF94bjNIQ2h0YV9SQ0x6U01OT0Q0S1ZVT0NaVTF1YVJLaGJqQXNCTE80MFRFVlhUN0JTMVlsWEQ2bS1NNWNpSUhfb1pNRW5BNGFjNnR5dDF6U0NGbDhBTkc2WDZpakRFTkJiVE9jemZlSi14WW11ZzNINk4teWp6RjlIUVNxYTc5eUxtX01JN0llNTQ2QlNxaUFCWTZ5ODRIUVZabFlHQW5Mc1RZUXBmZ0QzMGJ0N191SXptTFBlTjNkaldVWVVFMzhlb2dfTUZoYk5wdEN0WHhzS3YwUmFqaDE1MTNibnVNWXRQZ21JSWQ1V202bmVDY2c3TEhQNkxxbC05NFZkMnJzSGlyTldQeHlFX2ZPVFlNQnJuczlyQjkxXzl5YTdQTlV0SQ?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T19:47:03+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -76,6 +186,19 @@
    "category": "ঢালিউড",
    "image": null,
    "published": "2026-12-25T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিমানবন্দরের ঘটনা নিয়ে দিনভর আলোচনা, ব্যাংককে পৌঁছে যা বললেন ফারিয়া",
+   "url": "https://news.google.com/rss/articles/CBMi9gZBVV95cUxPTVVGdlFPdmF4R1FQOHA1ZlUxLTZUbC15TXh3TXBySndCcjF3N2d3WE5RVktlZWl4dk5NTm5LMjdsbFFiby1XMy1oYXgwVGJlQUhUaGN4LUxYWlBhV3JDNXo2OGR3aV9tVVlVdE5uMmRCRGdUaXdWTHhMek5zcE9jLUJBR25kMDAybWFEQVBmMTR1d1h3MHJBYWNrN0NONU1pVWNxMVdTYlhFblE2MjJfOFNuWkwyaVJGV1VxM1hLUWxMaVJYMmk2ZXdTb2pBRDdYdGZuVmhyMFYwR2RlSWVpVVNyOHBDY1VnX2FjTU9tRnUtcjNxMllDNFNXdXFZTU9rQUxzUDhNdExJTVhVeEN6bW5XdEItVFlJLWlwY0xBVkNBZWR4bGpPSUoyaUtVUVJqeFhJVlNCNDVlVE1KZ25jXzZ0SWItbk8weEwwakVZS1VqT2tiS01sRDNjT3d1RUh1ZURvVnIxSlFDUU1ELXk5UExBZ2p5S1Q0a0wxNFVXTWFYSHN2ZWFxV0kxeW0xeUNsY1ZyYTk2OGxyTGd5ZTl1WFRFcWNsRV9yUkFvU0J5MUVDRTlKYmNOZGFZN3F2YWlzWXByaFl0WU9ZQ2l4c1F0amZaUkpDMENuREI2MXg0cm9OLU5LXzFKbllmNmxNUFBfd2I4c1BYeXFvZ2tDejFJcGVRczU0Ykg0NW5wSnlzY2UtSzBYcklGNFVBS0YzUk9zWlJiWXZuVkdOeFdScGFMZ0JzNkpMTlJIQVY1T1dOM0RvT3dNQnpvb3VkbktvMVYzUnVhNk00LXpfRGhaOEplcjB4M2QzbmZjMk5LRmFFQzRTZS01bmxEdExfYlBMZ0Y2b2RLOWo2dVgtZnUyS0hkZFRIWW5UR2NFM3ltXzYwT1pWZ1kxUDZadDJrUEVxUW9CUE8xdmlKcDdpWjRYTEQwTzVxZ0ZJNGttQVhmY014d1hYaTNmSkdLTEM5SGZqZUVYcDNOeEFTemxtVW5EUDExbGM2SUZtVzBTUUhXQlVXalZJMkVWOUczWHVQcENtS1pYRWNUemVqQ2YxbUNEMXlteXhray0xMVUzbl9xR2R4Q190RnJGT3htclBMTUlSMHE5WVZUSFFaTkhuRzR3dkNJM0dKSGdtZTBlVzBJd21oTVBZZVJEOVRVSFVGQkxtdEtlV3VoNXFR?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T15:38:18+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -150,6 +273,138 @@
    "mw": []
   },
   {
+   "title": "বছরের শেষ চমক ‘জুমানজি’",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQOFNpSHU2b3VhS19wVzM1STNyUzI3V0xvZ3FyRExGa3NLSGJYZ3Exd1pTUHcxT0JXcUNlN09XRUh4Zm0tV3htMkZXSmxwTU5ncHdSNDNTaV9LNl9Xc1RadHZmTWVnZWpremtNUnVRWVlOdkFqb0QzNFEzYjJETENuS00zYWR5TG9hcFA1Tm5haHBmc1VZaEZfakdUQ2gwRlhYOF9DbHowWHBGdjFueXBzS21DSWxueUpSQUVzRTJRb2k3LXN2V3FOWUY2NEJCX2d0aFI4MkZhMVpSdlpLNHliNFdZaHpwYkoxZURySDFQTWs5Um9pMnpHTkFKRVBlZ1FSa25hRk9pSTZ3bGJ0ZnFPcUJHbzJDcmxuczE3NW5FNW44N3N5eHRBeGhwRVVrVEhnaFZrdS1CLTZObDBVM05YSmhUNjAtNGt5OW50d05RVnNnZw?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T14:43:29+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "দুই সিনেমা নিয়ে সাবিলা",
+   "url": "https://www.mzamin.com/article/73573",
+   "source": "mzamin.com",
+   "category": "ঢালিউড",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798208918_Sabila-1.webp",
+   "published": "2026-12-25T20:28:38+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পারিবারিক গল্পে আসছে ‘অতিথি’",
+   "url": "https://www.mzamin.com/article/73572",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798208895_Otithi.webp",
+   "published": "2026-12-25T20:28:15+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মঞ্চে একক অভিনয়ের প্রস্তুতিতে ফারজানা ছবি",
+   "url": "https://www.mzamin.com/article/73571",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798208872_Farzanachobi.webp",
+   "published": "2026-12-25T20:27:52+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রাজকীয় উপহার পেলেন জ্যাকুলিন",
+   "url": "https://www.mzamin.com/article/73570",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798208846_Jackuline.webp",
+   "published": "2026-12-25T20:27:26+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "জাপানে ফের আমির ম্যাজিক",
+   "url": "https://www.mzamin.com/article/73569",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798208815_Aamirkhan.webp",
+   "published": "2026-12-25T20:26:55+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মায়ের জন্য দোয়া চাইলেন তানিয়া",
+   "url": "https://www.mzamin.com/article/73568",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798208802_Taniabrishti.webp",
+   "published": "2026-12-25T20:26:42+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "১৮ বছর পর একসঙ্গে তারা",
+   "url": "https://www.mzamin.com/article/73567",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798208788_Imran-genelia.webp",
+   "published": "2026-12-25T20:26:28+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বড় পর্দায় নুহাশের প্রথম সিনেমা",
+   "url": "https://www.mzamin.com/article/73566",
+   "source": "mzamin.com",
+   "category": "ঢালিউড",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798208767_Nuhash.webp",
+   "published": "2026-12-25T20:26:07+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ঢাকার মঞ্চে ‘সোজন বাদিয়ার ঘাট’",
+   "url": "https://www.mzamin.com/article/73565",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798208753_sujonbodiarghat.webp",
+   "published": "2026-12-25T20:25:53+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "নিজের অফিসেই জন্মদিনের কেক কাটলেন দেব",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LMDdnX0daQV9MWDlpYnZ3WlNudGRxN09Vd0o3Qjg0ZHZpOHl5M2ViRzZSTFpHWWdQaEQ0QUdDRXFIOUI4WnNqdVZjS2EwWWhySk1sOHM2alBMQml4RlBDYmZfcHFzVlp6M1d4Mg?oc=5",
    "source": "bd-pratidin.com",
@@ -197,6 +452,19 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T13:59:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬-এ শোবিজের আলোচিত-সামলোচিত ১৫ ঘটনা",
+   "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxQMWIyTV9SUDl6UzdSR3NTOEs4bEwtZEdrLTM1YW9MWXZpdC1aU2FtTmhHRzdGOXNoaTN0NjhXb1EzWExJSjREZXpoWFd0Vmw3T3JFYkNjNWVHN1B5ZGRsUjkwMVNJMUhvTkxpZ2lXREVOVWtxRGo5MWJKVjEwSGhwSnNzUUFJaF9aX0VDazdYSzV5bHpBQjNHU1I0OUNEa2dJNXRBN20zcnB6QXl1MHpJVDdPcVp0SUZfcmlHbmF2bldsNUM1N29qbmVjSjhFN0ZBWnRiNjNMZDhXNnkxdmY2UE1YaWM0V1JXZWlscUt5amwxaGRzRTJKVFBMcHI1dmVLTi1jZHkyallpMDZDWHB1UVhqUExXOEhBN1dyRDhmVWRXS3FkNkxTbmtmLXhlbVR0ck5ycGdCSlg5eURfT2FtNzgwUGVtd1UwNVZUZWxFVlRrT1hXcjNMaDBGRk5nOURLWjE0Y3JKSHpUZmxpWnRwYVhhV3JIc2pRQXY1MVpOSmF2Mlc1WHRheVdYLXdzbVN5Rzl5UlNYRTVkb2hjR2pzTXIxNWxFLUdsOEpBUm1MMzNMM1JFV3VQcXRZZ0FuVWRadDkwZU54bGlNY0RsX3JSUDlfT3ZjTWFsRnNvelU0ZUpfdFNBSUctQmhpeEJXTHgwNDQtcGs2U1dxa0RnYWJaMVFISTBjeFlxX0E?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T13:24:23+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -323,6 +591,19 @@
    "mw": []
   },
   {
+   "title": "আলোচনায় ছিল যে সিনেমাগুলো",
+   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNbmNaazBJMXp6Nk9oOU5SWW9SZHhJSEI0Vjc5bkNXRDNHdFB3LUlMU1lUMlVmU21KYTE5WExDWW9vLWZLZy01Z3JkTFpWV3hQOC1IMXlfdWF6RlJlSm5YRGxJc3lKMWVHUXRnSWx3OHo2QVVDTVRNYVgzYndLVEViY2J5TnNJRWJ0R0hXVE9BcEcwMTJVbzU1Y1NMLXIyMHBNamgxVndoYzJCWjF6ZnNQZzhwSFZmeEMwekJpYXd2T3duNkhKcDZfWDd2TjEyVUR0LUg3UjlnZjdyZGZucEpqcVVNcjdGQUkzVm9xWGQ4NW0xZUJVOHQxNllvQ1ZxWnNnYXhhZDlBM0hxNlVOV1R5RDIwUFhDdzhrcFo4TW1SUVJRNEQwVHlIVjhlRVRHNWhxbVVnNU1aazBGSk1xb1BudHl0S0hQZDczSTVrRTFwcW5UVThmcExwVzBmeVNfOWJGVWJnbGVuSjd3SEowQVZCcm1PMTduVVBUS29EbExyVExFRXhudUpqdU90TWd5OWh3S1JrWFZGaUdneWRVOGZDc2V1N3hSRFBDSDJCT0l1Q3VEOXZMbXI5OGZJRDEwYWduTGpzX3VSNTlzTDdPOFhUbmdkcmNza00?oc=5",
+   "source": "samakal.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-25T11:07:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "নোলান থেকে মার্ভেল, এক বছরেই বড় বাজেটের ৩ সিনেমায় জেন্ডায়া",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85SHgxd3EwSzd6cm1zNWVtcHluV041T254eE9fYV9PR0gtamlhZDNwbjRwd1pLbDZxaUpRRkIta0F0a1lNMHpfQXBGQkxJdEt0X1BQNWhUOUVBZHYySTlFNjNqWVFKOUVKcTZtRA?oc=5",
    "source": "bd-pratidin.com",
@@ -356,15 +637,16 @@
    "image": null,
    "published": "2026-12-25T10:31:04+00:00",
    "trending": true,
-   "trend_term": "6টি সাইটে",
+   "trend_term": "7টি সাইটে",
    "also": [
     "amarsangbad.com",
+    "bhorerkagoj.net",
     "dailynayadiganta.com",
     "jamuna.tv",
     "jugantor.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 6000,
+   "trend_score": 7000,
    "mw": []
   },
   {
@@ -426,10 +708,12 @@
    "category": "ঢালিউড",
    "image": "https://www.bing.com/th?id=ONUT.Ja47nPnvbuPoc_zvaUdrAA&pid=News",
    "published": "2026-12-25T09:40:42+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bhorerkagoj.net"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -530,6 +814,19 @@
    "mw": []
   },
   {
+   "title": "‘রাজ্য’ সিনেমা নিয়ে শাকিব-পরিচালকের দ্বন্দ্বের গুঞ্জন",
+   "url": "https://www.mzamin.com/article/73517",
+   "source": "mzamin.com",
+   "category": "ঢালিউড",
+   "image": "https://www.mzamin.com/uploads/news/25122026/1798181729_12.webp",
+   "published": "2026-12-25T12:55:29+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "থাইল্যান্ড যাওয়ার পথে আটক হওয়ার খবর অস্বীকার নুসরাত ফারিয়ার",
    "url": "https://dailynayadiganta.com/post/entertainment/1081699",
    "source": "dailynayadiganta.com",
@@ -594,12 +891,13 @@
    "image": "https://cdn.amarsangbad.com/media/imgAll/2026July/Untitled-6-20261225054958.jpg",
    "published": "2026-12-25T11:49:58+06:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
+    "bhorerkagoj.net",
     "dailynayadiganta.com",
     "jugantor.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -609,6 +907,19 @@
    "category": "অন্যান্য",
    "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798177131_9a0e50c54981165b608e.webp",
    "published": "2026-12-25T11:38:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রাজনীতি থেকে কল্পকাহিনি, বছরজুড়ে দর্শক মাতালো যেসব সিরিজ",
+   "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxPMHNVek4wbXNrY0xjOTlMcjVtcE14WFhQZm5idGQtOW8zeWdiX0hsLVJVSk5wcW5BRmt5c1FpTGxoZFRyZkZSckV5X0lCZ2lOdFN3aU5iN3hCZ3VuSmtSaVlFMzZJVlVVcTM2dTBLMGdzOF9lYm9naDZYSENhRTU2cG9NNDBuZlZIN0pNZEhwRlpkR0UwLWN4b3VNaGVtN1dxczFGU2M4aTF5aDNrMWhMZW4xS0VvS3pENEhjQXM4ZXpXYWx5V2lzdExuOTNXTnRkY2RuTzZ1enBWdWc4YW1xNU9ONlEwVUd0V0hzMk9jYWFVRmlkb2dQS3h4Z1JJZlFUS19vZC1VbWpPeW9BdU5EaWNNQ0ZUUmhBdHdFUVYzSjZCSUhxZVdiQ09RTXlfM2t4Q2xzSzZCSjJFTHJ3SlhjdkhKRUpqRDUwQXpqWUduR2xUV0FEQm1Nc0w5T0dPZGFOa3JKWXd4Y2VjdTY4QlNpZ2pfMU9paWFqMjJJcmJIOVVuRHQ5UlFCdmdoVnVMWlJ6VkVJZUJyd1NCR05zRkZhWjRNNW9PNzM1aURhMjFzeHllcDVIOFF4SGtvUnEyRWlORGhOdHFMTmt0SXloOUppUkM4bzR2bGdfUzk4YW8zOE9kSkNoZEJKM0MtRmVPLTg2TkZXdlNveEZkTGxpMDlzalBNRFNZNHg2OVZwWjNwbm5fTzN5cmE0MjR0U1k1cTRlQ0E3NVZRUnJqVmRmZnlWSHJjVzg5NUpPUDhlVWhsSFBvSWlvVlY5WE5CMGFwajdtaTUyblhieXVQOTBCRXBmN29Rd205WmZtQmMtQWpFNndaME9IaFBwVkpfcGhQVU9XRXl6NHhUWjlCTFRCT2JLX3pFaE5kdzM3a3c3bDhCYkZSZDVzTzRndEduMXF0cFBXUzM0?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T05:37:42+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -629,16 +940,32 @@
    "mw": []
   },
   {
+   "title": "এক বোহেমিয়ানের নাম সঞ্জীব চৌধুরী",
+   "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPU00yekk4eGk2NVlodFJTUGd2MDB2eGU3cXRHazVOZ2RWUjF5QVNvVmFlNWdiVmxOUGhob0wxSXFfY1hxUVNHeHNuV1dib05QcldRMEk0OEZNbjd5RllkVGZmcFRuYm03YTZudlFCSmt6Vk1VX3N0bWk3UFpoLXM3dVZsQzFia01Sa3FNOFN1aXZaS1BVVTVfM3dGY0VjN1RoTjFObHNDblpTMTdfRUVSSVZvekRBVmlOZHM4M3RBcS1GWEowMlo1SFRUUHE2aklIbTNxVjdzVC1JMmJfZmxRTHROQzFIZE01NlRWRnAwMTRPVkRySkxjcVRhMGo2ZE45bkJtMFhPMmtKOGJxSTVhZXR4OFdQanVhbTVpSVJLYk1HeFJpa1J6eko2bVV0a2lKLWpCY05qMEctZ2lMMW1ObURRTDJ6WDRZNU5aRm02dDNleDVVNk13WkhsalVQdGF1aW5wQnVPZFVDa1RzYlQzUlZSOXlnVnA2NHhBWW9BbWR0SUUybWo5Rm5kTFRJV3h1Y1ExUk9selFqT2p6YS05c0FkMUhweHRoWmc4MDlSU3VFUnc?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-25T05:10:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "বিশ্বজুড়ে ১০০ কোটির পথে কিং!",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDNHEzc3pCUElRZ19SM09ZQmhTVVdMcmxBaXAza0x2YzlaVlhCS2FzMTRmUmxWM0NOY0s3VDl2S3VIVkVXSGxQSDBLRnA0a1JLcHRaVVNSaWFMWWlaVnFDNWZBODBROTFCVU1sOA?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T04:41:10+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "bhorerkagoj.net",
+    "samakal.com"
+   ],
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -668,17 +995,19 @@
    "mw": []
   },
   {
-   "title": "সিনেমা হলে কিং, ভারতে শাহরুখ উন্মাদনা",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Wa09GWUNfaFpaTHVicXRZRHdnWVF2QXlWdC1CaVZCQ2o0UTNnRXRxdFh1XzVGT1JSU1RhNjVUeldGMTNvSFVrbXpIRkRhZWhZV0dEQlRObDBtRndLNW83RTZCeC0wb09ldUxUVw?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "বলিউড",
-   "image": null,
-   "published": "2026-12-25T04:25:39+00:00",
+   "title": "ক্ষমা চাইতে বলা হাস্যকর— ‘ধুরন্ধর’ বিতর্কে নাসিরুদ্দীন শাহের পক্ষে রাহুল ও সায়ানি",
+   "url": "https://bonikbarta.com/talkies/uuZJZMHVkHKvcQ2h/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/ranbir_nasiruddin.jpg",
+   "published": "2026-12-25T10:09:00+06:00",
    "trending": false,
    "trend_term": null,
    "also": [],
    "trend_score": 0,
-   "mw": []
+   "mw": [
+    "আলোচিত"
+   ]
   },
   {
    "title": "গান, নাটক থেকে সিনেমা, ছুটির দিনে কী দেখবেন",
@@ -761,6 +1090,84 @@
    "mw": []
   },
   {
+   "title": "আমি তৃণমূল নই, হাতেপায়ে ধরে নির্বাচনে দাঁড় করিয়েছিল: কবির সুমন",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hVnRNQ25LXzQwMjdpVVBwQnVwQkQxaDE3YkRHeFplVGdWYzJUM1hfMkVxYWhvU25xRXJfVkljLUdfTlZ5MlR6a2E0dG4wUmpnSnZZYmV1SGxYakxI?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T21:48:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "স্বল্প বাজেটে বড় সাফল্যের স্বপ্ন দেখিয়েছেন নতুন নির্মাতারা",
+   "url": "https://bonikbarta.com/talkies/MadcKZ95MwjFKNBw/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/25_V852IgQ.jpg",
+   "published": "2026-12-25T03:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মনির খানের নতুন গান ‘আয় মামনি’",
+   "url": "https://bonikbarta.com/talkies/5penCWFmAllR6rLQ/",
+   "source": "bonikbarta.com",
+   "category": "গান",
+   "image": "https://static.bonikbarta.com/original_images/33_ejK74mo.jpg",
+   "published": "2026-12-25T02:35:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পল্লী কবির জন্মবার্ষিকীতে নবরসের নাট্যোৎসব",
+   "url": "https://bonikbarta.com/talkies/ykQVUefMhGE5lRXV/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/32_WaVYuFt.jpg",
+   "published": "2026-12-25T02:33:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "লেক্স লুথরকে ফিরিয়ে আনায় খুশি ক্লার্ক কেন্ট",
+   "url": "https://bonikbarta.com/talkies/w5shLRoQzVQMLSQt/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/30_9tGjiT1.jpg",
+   "published": "2026-12-25T02:29:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "গল্প, চিত্রনাট্যের পাশাপাশি উপস্থাপনায়ও হযবরল",
+   "url": "https://bonikbarta.com/talkies/Xp2Kn0LNqQi1oqh8/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/28_4Zguu8B.jpg",
+   "published": "2026-12-25T02:25:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "‘পাঠান প্রো ম্যাক্স’ শাহরুখের ‘কিং’, অ্যাকশন আর আবেগে জমজমাট সিনেমা",
    "url": "https://somoynews.com.bd/news/entertainment/cfaa34243fcf",
    "source": "somoynews.com.bd",
@@ -800,6 +1207,19 @@
    "mw": []
   },
   {
+   "title": "মহানায়িকার জন্মদিনে যে আয়োজন থাকছে",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uYnRaYzdZQlFJUHQxWjVwSkdOeXBKaTJiVGNvY0RmellndzdPQzhYbEhQUWI2dlJlai1xRHpDcUd5QzV3R2RBb3ZpOHVBRWR4dl9yOFRWeXJkeTNY?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T17:31:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "রুনা লায়লা ও সাবিনা ইয়াসমীনের সঙ্গে কুশল বিনিময়, বিটিভিতে গান গাওয়ার স্মৃতি শোনালেন প্রধানমন্ত্রী",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90c1JIalctc1drYlU4ZDhDYTBQU3hqMUxzRVNGT0wtU000aWI1U0VPTzhDUnZOVWlqY3FlNjk3elQ0MnpGTC0zZ0JRQVA0dXRTNVM3SHd3cndOWU5zRHBkQmREeDNob3PSAXRBVV95cUxQUU53U1RMYTZZQzR6cndmU0ozeDZwdTJqQTFuZ1dUTy05cmlmc3c4VzJWMUpDaG55Vmsybm1KTG8xcVd1aU1oWUx6ckw3akFSNnVKZTc5YVhwYUdIa25IVmpMdEswVk4tckpITEJtYXZrdTA3LQ?oc=5",
    "source": "prothomalo.com",
@@ -826,6 +1246,21 @@
    "mw": []
   },
   {
+   "title": "বিয়ে করে অভিনেত্রী বললেন, ‘প্রেমে পড়ার অপরাধে অপরাধী’",
+   "url": "https://news.google.com/rss/articles/CBMigwVBVV95cUxNOEdWaDR5Q2d0NXB3ZGRyVG5TTGk2ZTI2WUZOdWEyN1dpRWQzTGZuTGlpVUJheVc3Y2dOUmhxWGxLUlBldkR4aFhwSHNNNFBaOUpiWDQwVU11dXhBX2RsMGpyN01tU043cE1LN0otRlpUeER3dTdlOGt6QlhDMW8wYUtLNllxTzVZTE9HdTI0ZktGYTNnSF8yR0FKVjgxX0IyTW80MEhtTHYycUt6NjROdVVLa0xxREtjVU43MUVYUFc4V3JsZHdKR21VOGZ3SGFPWFV3bXhJYk9jbEY0bjJmbWRabW00U2ZNOUpNeW1XWXVpWDgySE9lX000OWdOOHBaWWFSRnQ2cHdXNW1QanVudkZOcGtJQUI4UzdsLWMwMkdBOWR1NVctMjE4bXhmSV96YW9tNUVreFhydnlLTnFwQTY0WHVQQUFIZWh1blplWW5xLW1qZFhRREFobGtmRnJlSEpwQnJqRkMwbUxHLWxWaTBaYmtSYkJ6TkgxWER2TVB2T01PSmYyY1hiQ2tmNFpOd1haOFBCT2ZsQnIxY1oxWXlwbHpVOXZXaHVRMkFzQXBHX29BXy10d0JOb1ZjTlNmaS1IZXRDQi00QmcxU2FkYk04OFFyNnQ4LVRvQm90RkVsRFNQNVN4VTBYZEZMa0pOZmhDNllQQi0taGhwZ0cwelBod3NYZi1lU0pyRUpSMGxBaGFyaURRNGhtclpaUXJ2YTNnSzR1WFJDVERzRmpId004eFJCRVQ3ZWUyaTR6RFNjQjB1VnBJcFc0alVsV0JLS3JhcnU1Z2xjSGtVdWJma3dpVUVHYm1ULWU2WnkyeUpuYTZYVWFCZjR6SGxVTE1Ua29r?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T14:56:34+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিয়ে"
+   ]
+  },
+  {
    "title": "বারিধারার এক ছাদে গানে–গল্পে ফিরলেন আলাউদ্দিন আলী",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96cHNEaTRoT2xaR251ZVZfSlNrMzJSMmxWSUVBZWhIV2UwQzVxc2c1cWZJa2dNc0RlbGRBRk5yVGJVRDdGWlg4V3pBUXJyMjFLYjVMTXJHRy1WUWVOYW9MdlctZDdGdlXSAXRBVV95cUxQQTNaRmdjanR1ZVo2NW9xT1NQOWFOZW5mMDBZVE15cmdWVmwxWHloWHlvVXI1Y0pMcE94R3pSNV9zZmNrci04Wnh0MXNyQlBOR0E5NG5ORjk4MV9wa18tT2tENVc4OVNGSDNIdXNaZFVBc2NrMA?oc=5",
    "source": "prothomalo.com",
@@ -845,6 +1280,86 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.LCiFAbrncdnwC6Zm4N63tg&pid=News",
    "published": "2026-12-24T14:20:50+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bhorerkagoj.net"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "‘মেয়েকে সারপ্রাইজ দিতেই গানটি করা’",
+   "url": "https://www.mzamin.com/article/73191",
+   "source": "mzamin.com",
+   "category": "গান",
+   "image": "https://www.mzamin.com/uploads/news/24122026/1798121822_monirkhan.webp",
+   "published": "2026-12-24T20:17:02+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২৮শে ডিসেম্বর কনকর্ড স্টেমসেল চ্যানেল আই ডিজিটাল মিডিয়া অ্যাওয়ার্ড",
+   "url": "https://www.mzamin.com/article/73189",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/24122026/1798121782_channeli.webp",
+   "published": "2026-12-24T20:16:22+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আদালতের দ্বারস্থ মাধুরী দীক্ষিত",
+   "url": "https://www.mzamin.com/article/73188",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/24122026/1798121761_madhuri-2.webp",
+   "published": "2026-12-24T20:16:01+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বড়দিনে বৈশাখী লাইভে খায়রুল ওয়াসী-সাদিয়া লিজা",
+   "url": "https://www.mzamin.com/article/73187",
+   "source": "mzamin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.mzamin.com/uploads/news/24122026/1798121740_borodin.webp",
+   "published": "2026-12-24T20:15:41+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "দেশের প্রেক্ষাগৃহে হলিউডের ‘জুমানজি’",
+   "url": "https://www.mzamin.com/article/73184",
+   "source": "mzamin.com",
+   "category": "হলিউড",
+   "image": "https://www.mzamin.com/uploads/news/24122026/1798121702_jumanji.webp",
+   "published": "2026-12-24T20:15:02+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কোক স্টুডিওর ক্যাম্পাস কনসার্ট",
+   "url": "https://www.mzamin.com/article/73183",
+   "source": "mzamin.com",
+   "category": "গান",
+   "image": "https://www.mzamin.com/uploads/news/24122026/1798121686_coke-studiobangla.webp",
+   "published": "2026-12-24T20:14:46+06:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -877,6 +1392,19 @@
     "bd-pratidin.com"
    ],
    "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "নিউইয়র্কে অভিনয় শিক্ষা-বলিউডে অভিষেক, শাহরুখকন্যা সুহানা সম্পর্কে কতটা জানেন",
+   "url": "https://news.google.com/rss/articles/CBMiggdBVV95cUxQRTZDV0VMMEZqclhZbm9iTTRxdHBPSXRrRENTMDdwZ1RacTFuUGJOazl6c3RYLThja0QwSUVROEg2djY1cndpa2J3WkljTnZhb3Q5cEFuYXpuOHRtVU11WVY0eU1OdVdUSzFrMkw4d1pfcGdudUw0dWV4NGFPb1dxbHFqNEF1OV93Ui12UEVGekZ2dVdudzRSNjI0c0lFLUkzVEJYX0RJVzRSeUFtNEZTbVRGWDNFZ3BQTDZRdUQxMVdBSmpTTXhrTnV5UEhONm9sYU9GN0MycTAtMDhUcFI1aWlid2pRWDJBLV9oeW91Y2ZtbzV4VV9CWXBrT0V6U1p2aUlOeU9NVE9CeFpTMFloUEZwV1d0N2hSajF3UWhIbDJxa2gya1ZfR2lkOHNRNzBNZHVadnVyTmYtUlV0REs1LUFLZHRoVXp0aTlrcUFFejhLUjIydzAwRHNrV0hIcm5PYm1pVlJTSGlJOFpIbDh3ektRZlhIbkl3eTc3NjNPT0twdkRHOXBxUjlMOWgwWXVhRUpVNm1QblNSbnIwZlcxVkVTdlFMRXE4WHhoT1cxb0ZCc2FsVVJmSEh5bDkxYVpNOE1JWktmcklrOHdoWklkMUo5c1JaR0tVaUNKWmNwUW95WFZNSHhmSnhTei1CS0pkYk9wcjVfZEtEcmRmQTVLYXk5V0xzOERqMUVpNm95UW0waEZweUphVFBFVVZJYmJtZXNRUVppbjVCVFhNalZsSzd2UzdueVlZUVdXNVFXS1JvZVJCSGlWMElTQ0F4MzNDTXE3ekhWSjAyLXhBOFVtWWU1VU9GNE5FQzFVdzZKMS1kblhVZXhKQ2hQOEFHNFFZVXh3cU16dzEtWHBCYk91OHhBTDdCcVo1cEZSR2RwMkZuT0tMRG5CS2pVREpsWmVVZEtOazVURXE0eGdoT21Rd0tubmZGdjJRTEdmWkZqS0xURzd2LU1jZDh2cEtUaXhBMDFULTRNd3J2T0hfdHVUR0tLNzYzbW05d2JQQlpzVnM1MmpkdktXRFZiZnAxczdWT0RwYzBJcHZHbmdsZUhhUGwxYmlYOGlRZ2dlaF9xMnNPTXVFelJrWFhONHB6NFlXM1ZUYmpmRVhJeV9QZ1JzNzdRdWtEeHJEQkl5dU9VQmlpaHUxWTN3bER2MFMwd3JjQlhZcnZwUllNakJ6bXROTjJn?oc=5",
+   "source": "samakal.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-24T13:13:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -921,16 +1449,31 @@
    ]
   },
   {
+   "title": "নতুন নাট্যদল-নতুন প্রযোজনা, কেমন ছিল দেশের মঞ্চনাটক",
+   "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxPYVcwaU0yc0tHSVZDLXhIeFdaRl9VVy0wMHRicWRUZFZPSDVNZHBPUURabHFxNGR3X0UwQ1g4OVVZYk05UVY0NUJNUzBSTlcwcEkzTEVHbmVhUHlQUHhmS0xYUFY4UjlpN0pwME1CemtpUmh2S1ZQSm5Gc0g0NXFFUExGc1o5UDlKT1A4RmxRaXBuckdwbEN5ZmUzUDNKdlJxZDR5aFZza2RQUWtNVy1zMU9JdzNNSHk1MXl0UVdrbjBKV1F2U2NHbkZqZU9KSy00cHJmZEN3OG5MRGF3YXpBUWFKakxGejhDSlJWejU2NjBtTkpoVlMxTzJORUt2ZEVjeVltZ255SlZsT3hGTHp3UGNQMEhVZmRiWXh4SlQ5amEzUEtwa2UyOVloWHVlVFh5d3AyaDJIN0pYN0pKbjJaVUc3dGd1emZoYnItZkdEWHhSLXNOWmsxX1FDYURFRXhZNVQ5RldsZ3ZKRV9GLWV4a3RQVHhJTWZJcDJsdTR6djlRRmRHZnFUX0hJazR2aTkwRFdzY2N4X2pSZEFiOG9KdzlnU183QWVOQmlhekJjbFJoWWhJanFObEphY1NYekdlemMtbzdUNU9SOVhiSEtqUGFfODNmdVhSbW9qdEpaS0JZdGU3akR2dHZfUlhHclM1V1FsZWxnWnAtb0d5VlZNWUhpUlpZRFdpOVM3UTc3YjhmNW82eGltUGpaM1BJaWJibFBXOVNjNXBLXzZYd2U2aW1OOTQxakNLajNuOEhuQWhHZzFKSHFEUjlSM0ktckRLMVhnVFVJWC0xNllnTldfRFhWTzFvX3JkMU5j?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T12:08:29+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "‘বাংলাদেশ ৫৫ পেরিয়ে’: জুরি সভাপতি অমিতাভ রেজা, কনটেন্ট জমার সময় বাড়ল",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0OE9haEdxRUdIRWtraWtNYnhlbWY5LUxEOXdGcUJTaUdiRzE1TFRXOWlwLVRZcFFzVnhtMlBaaV9MUXJGbmRyS2owdTlYYjhJeUxYTGJ2c0VaRDZLV0dFVtIBbkFVX3lxTE9lY2hWNFJSTzNrZl9wMVVKZ3JzdXVmcVZ3VUdvV3h3czA0TC10T2RWRDcxaEtYcHlJcXgwa0V0UnEzTllNQlBUNUpidDFfX21UQ3hqS3Vtb1ZtbjgxTUhXV1Fva0JlM0RfejdTbEJB?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-24T11:58:16+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "samakal.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1060,12 +1603,27 @@
    "image": "https://www.bing.com/th?id=ONUT.xxrzSi4yN5e2y0FRmrYMSw&pid=News",
    "published": "2026-12-24T10:17:00+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
     "bd-pratidin.com",
-    "kalerkantho.com"
+    "bhorerkagoj.net",
+    "kalerkantho.com",
+    "samakal.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 5000,
+   "mw": []
+  },
+  {
+   "title": "যেমন ছিল গানের ভুবন",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPUEUxQThYMUJ3VXNqM2JtUGMtdWY2eTRkSGFUby1QVUlsV1lReTNtaTlVTktBTlc0NWp5LWhWQjJMaThtOEhuM1JwOXFvcmlVcUx3SzdLcm53dVBtdzJkX3NqbHdpRWhEMnYyY0pDck9ZRlhXZHVrYkVrUENfbzVVdlV4VzhwcjE4eXhOWkFBTWdDM3hqcTZJdlg2QVk4VmFSemhONXFCZ09lb1I2a1NzQldRcW1seTJBbDFaTDF5VXdSTGNjRnFva24zaXlCcVI3a3o0RUhxdXRhNm9nQS1MbklaRVlDSVBNeWdhdHM2bGNyXzZKMFhFN1BITVJZbVV1QnZoTFg1R3lkZUVfWGw3UVlWRGtmc1luQTdzbmZDd2JMZw?oc=5",
+   "source": "samakal.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-24T10:14:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1183,13 +1741,30 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35320.webp",
    "published": "2026-12-24T14:36:00+06:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "6টি সাইটে",
    "also": [
     "bd-pratidin.com",
+    "bonikbarta.com",
     "jugantor.com",
+    "mzamin.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 4000,
+   "trend_score": 6000,
+   "mw": []
+  },
+  {
+   "title": "ভোর থেকে শুরু শাহরুখ উন্মাদনা, প্রথম দিনেই বড় আয়ের পথে ‘কিং’",
+   "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPZXlVTUJaUWtVM1dDRVRZWFhCcmY1S1MyVTRWdXpBaFQ3YmdrNmx0dG9MVUZSVWZYdlBWNXRBQmdpOFl4STRMOVNvNlRFanNneWVwYVVERmp0V2R6bF9IMDM3WS1MWDlHdE5mLU94akZsd2h2ZVFrZGowZlpIU00tTVQ3ZFhxOG9sUFd2a24ySkFlUm1oaUhfYm1Za1NRY3lRejdWdktVc0JDWHVNX0tyZGdsVnBUV1llV0dnTDQyMmFUUDFTdk95eTN5b252MW9ReURDbDN1aTlfRkpoa2N6dWFyOFh1bkpWSWlUNm1IWkNkdGNCbjFYRE01cW15cnR2WUZnTXFHRTU0aG0zT0YxZFR4U3NrZEphRm9yZEVzYk5ZY3RGNTVSTDJSLVRSam16cUFBZTc1NXUtQ1REdVYwLXk1RDFxZWhydlE2cVJ5SEtGY0Q2a2xRaC0xeV8waHYyLXBNQkZGTGtfUkhXblk4VDFnNl9EaUktcGhmZUI1aGgtZDRJVU9heVBLcEJvaWNWalNMWklkd1VRTzF1SV9qT0k2N0RaWXhudEhlVklSRjREb3FGSkJrQnY3Y2ZwNDZnc2FLeGdRMjZZTXRpeS1nY0NLVVJFUk9MV3I3U2tidFB4bDQyRkwtNGlQUmJDdWpGUTBwRWRjWHQxdHFrM3JnY0EwcWhWai1CbzVERVlJYzBtN3NObi0yeHZ2eDNBQk9KUS01SjdfcmxhejdxczBGS08xV1BlNkNHQS0tNWp5Y19ta0k4NzlBYkpCMFEzMm5UTjE2VkE3T3NXbl9mN00yOVozbk0yVWdxcmJsQ1I2VlVBNnc5MG5NT1Vpd3BnM1JWOUVIYTNiek5fZEdfNDcxVlZ2dTdma01FRXkzV05IREdfel84cFk4S2x3S3lteXlGQ19pVDQzVQ?oc=5",
+   "source": "samakal.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-24T08:32:38+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-pratidin.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1264,6 +1839,32 @@
    "mw": []
   },
   {
+   "title": "‘ধুরন্ধর’-এর প্রস্তাব নিয়ে এলে তাকে বাড়ি থেকে বের করে দিতাম: নাসিরুদ্দিন",
+   "url": "https://news.google.com/rss/articles/CBMivgZBVV95cUxNbWFTd01veVVQWlBFME9MSUs3c010UmNTWjE4NzRjRHZBbkZ2NWNjME54LThqSFR3MlBhNzNTWGlnNDk3eDZsWEZRTVVrMzNoUHlQRWN0X1YwaEZCSGtTWVlSd0VqTFY0azlId0dMYkJ2MjZLc3JxU2dTaThTVDV2SUJicUpPMlVGUlhKWlQ0SWZmSFZPN1pjVU1yMzhILWN6Rjc4RXJwbUxxUkVFTFRCekIwdXd5M21wTUZJY3JqXzRobnhPeERrc2RyRjJrak9BS0JSaXAwbVlqTjNoXzl4MmpGYjhtOHdCVGQ5MDNJTHJqeVRLYWN6UG1nMndBbWhRcndGcWJLMy1DM0xiRXJuMmx4dzFnSWNlOHZyYjFhS2RMWVdaMDN6bVFTMlJyLURaMVNpZXBQMTdyeEgwZXp3Sk13Vl9PS3BCaHBYNnVySFduTlNsRmw0Q1U0UlNJdmlhQlpUbVowaFNUeEZJdVlNUXNuR3R0b2FTVGd0WG5teE1OTGJGZWVpZW1yVEdxOENkRlpIamFtcmdyUDVGS0JqWWJQc1pGSEttbHAwZmkyZkhuTk5GNGx3R1N2b2ZGbWUwbmVhckppUGxJUnd3ZTJlcXZuQlpnaGZMb0hLeGp6NmdNX3pWTjI0LTgtMktrMWMyVnJiUk9RMHNtSDNfcVVfNUZLUzQ5bEVfVVY4WVVRdmVxM2tmV1pZSjlWXzljUWFpajg4bHFhTU56X0t6RVR3SVJtNklaUWludlRnZnkybTJpVGtaSGtyZzY0Y2ZrR1JqVnBDcnk0dTkxUGNJSjFWZ1RqMWp6QjhFYlBmWkI1NTlobHR2YkNvYkdHU2hORENINVhsdjJkVkxsejhaXzlYaDhfR1d2U04xT1RVU3lQalh4NURqTjNHM1cya1V6NFgxRGFDRWs1X1hTSVEza2NDaWVKdDNFVW1weHVPNkg1TVpMelozUmFTQ0hIUTNYWUg3aFlTcVdmd1JQalQyU25VR2VkRzlMbk14Vk80eWhJWkhpbndkaDQ5czZOZ3R6ZzdCeUt6MzFMb3dweEplTGRlbW15UG01NzRTRFktU0ZtYV8wUlRHcjJEdHNBRVplQQ?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T07:25:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বড়দিনে শেষবার ‘‌জুমানজি’, মুক্তি পাচ্ছে স্টার সিনেপ্লেক্সে",
+   "url": "https://bonikbarta.com/talkies/47getrAY0BpeXYa8/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/Untitled_7gZvc7e.png",
+   "published": "2026-12-24T12:57:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "সানি লিওনের কাছে ১০ কোটি রুপি চাঁদা দাবির অভিযোগ",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WSmpYVkMyZnhyTjBHTVpnQ1JuUVg3cVRZUjZyLWNJSGxVRkxKb2otVU9EYWV6TTBUVkgyd3hlRF92cFVaT1BNN1JUTk04UWg5REJRTWJOOU9RV1A3SXhR0gFSQVVfeXFMUFFzOWhxWVlnWnZnYXdLTEZ6RklyOHZLQjNmNHVGM1lGSTFUM0paczhZbzdiN3RGUVBkbHIyLWNZcTBFTEl6LW9wbW1Jckl0eXpEdw?oc=5",
    "source": "risingbd.com",
@@ -1271,12 +1872,15 @@
    "image": null,
    "published": "2026-12-24T06:43:00+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "6টি সাইটে",
    "also": [
+    "bhorerkagoj.net",
     "jugantor.com",
-    "kalerkantho.com"
+    "kalerkantho.com",
+    "mzamin.com",
+    "samakal.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 6000,
    "mw": [
     "আলোচিত"
    ]
@@ -1301,6 +1905,34 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-24T06:36:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "হঠাৎ বাবাকে নিয়ে আবেগঘন স্ট্যাটাস শবনম ফারিয়ার",
+   "url": "https://www.bhorerkagoj.net/drama/805694",
+   "source": "bhorerkagoj.net",
+   "category": "অন্যান্য",
+   "image": "https://www.bhorerkagoj.net/uploads/2026/12/online/photos/Untitled-13-6b2cbca58c3b0.jpg",
+   "published": "2026-12-24T12:33:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "এবার অমিতাভ, দিলজিত ও মুম্বাই মেয়রকে হুমকি, নেপথ্যে কারা",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DcVpyd3h4V3dLaVZhZmpNWDlocUpNYm0tZDk1X0pGZnM4cktMaDdVVGd6WHZBLU9vamdYNWpYN2FxQXhJU3JUT25MZC1QcnBTVWRPdUtXc1c4dTgx?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-24T05:56:50+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1409,10 +2041,13 @@
    "category": "অন্যান্য",
    "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1798085104_2a57220c2d78c34014a0.webp",
    "published": "2026-12-24T10:05:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "mzamin.com",
+    "samakal.com"
+   ],
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -1487,10 +2122,12 @@
    "category": "ঢালিউড",
    "image": null,
    "published": "2026-12-24T01:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bonikbarta.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1520,6 +2157,99 @@
     "somoynews.com.bd"
    ],
    "trend_score": 3000,
+   "mw": []
+  },
+  {
+   "title": "ওয়েস্টার্নের কাউবয় থেকে বিশ্ব সিনেমার কিংবদন্তি",
+   "url": "https://bonikbarta.com/talkies/oeJq0Jwec85QMMxw/",
+   "source": "bonikbarta.com",
+   "category": "ঢালিউড",
+   "image": "https://static.bonikbarta.com/original_images/17_5k5hZPe.jpg",
+   "published": "2026-12-24T03:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "টয়লেটে ফেলে দিলেন ‘বিগ বস’-এর ট্রফি, মুছে ফেললেন সালমানের সঙ্গে তোলা ছবিও",
+   "url": "https://news.google.com/rss/articles/CBMivgZBVV95cUxOWWFfY2p6dFk3T0stTlVkQjNMbGhqMG9HcGZULW10X1k2WTc3WFNmUWdnS3VIRmxtRVRxZlRQZWdNSGc0T2xremw2cUJydjF1OU9UcHBXZ3QxVEtNd1Z6TlhQZ3lsVkFnQjhfYlo1eGJyMlpkWEpHa2x6NTFxR1JIY2ZZc1hMTlRXbFdPYjhud1NIMFVhQktEeERqRVFxd3N6akpIQjdVM25ZNmhkWERTSzQ1cXc2WFFERW9SQnZnSjdEOGhHa183UlFpbjVqUkpxeThVTmpCTXFfMHBlLXNzcVN3X3pmMHFNVktITWpoUlR1dVhLaDg3TjIyb1NVbk9lVlJtTHQxUjEyaW03NWdTQXRoeDlZdk93YXFjU0pOUmJRWmhNcGQ1ckpPMHhmcWljMXZjNnpVV1B6dlVZSFJWT3RVYnl1elVCaEthZEJ3cDlCZE9naDBfbVV3dU54aFJyWHdaTWplY0NiQlBTUk1fSU8zb1BGYXg2QmZhQXFDTlNxYW5zbHUwUEU2ekJzNFllMDhOcDlGTE5TOWhOVXRCeVJRalNQTmVTRmEydGxtRlRHNUw2T0FzYWZ6MVJCSXRDNlA1ejlmWkJWd3paWUduQVhyMDlJWTQ0TXpPWVlJMkxDVFBvSXNPOEJZSUY5NG93YlMzTGEySEhCWTZoQmFLU0g1MzNydTJ3RGJKMmJwLTZvbUFCNEUyVndDRF95Ty1IVmVEZ2FFd3NZXzJKdnpyTl9ET1F3MU5oUko5ZWxUMWZZY1UwMFlqdFVaTDZySlpiOTd0Y3kzNkNCSENiRU13RmhuTkZVM2dKb0wtbnI4cUtjLUR2dXBFdFhvZjlzZkljckhaV05WeDZkX2lwZ3Z5Qjd4VUdJd2Q2aU94VC1ZQTdRVk01Q2JlRTRma2FBSWF0M1hJX01xSmpGZ2xlcXRtTlVIek1FZHR3SVhLNzQxVk9vekZWRWRTZzZsMTVHNzVibGF0d3hvZFlqZ08tbjFSakJmQmxfTU1VV3ZTNlUyOW5fSWNpWnFnR1Z1cDQyOFR6SjEteTJYZUQyd0k0aU9TcTZVRm1kc3B2MENWaGltZFhlWGJXMFl0ekhwdWVnQQ?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T20:48:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "একতা কাপুরের কার্যালয়ে গুলি গ্রেফতার মূল অভিযুক্ত",
+   "url": "https://bonikbarta.com/talkies/mlvcpmqkFQ6VqhXZ/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/21_qqK48O1.jpg",
+   "published": "2026-12-24T02:15:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "রূপকথা থেকে অনুপ্রেরণা নিয়ে আসছে ভিকির ‘প্রাণভোমরা’",
+   "url": "https://bonikbarta.com/talkies/LmA7NbN976kacrje/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/20_AYcBUOr.jpg",
+   "published": "2026-12-24T02:13:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ভুল কিছু বললে দয়া করে ক্ষমা করবেন",
+   "url": "https://bonikbarta.com/talkies/rYlnyqwhtKW6Efez/",
+   "source": "bonikbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://static.bonikbarta.com/original_images/19_8jodoBJ.jpg",
+   "published": "2026-12-24T02:11:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রেমের প্রসঙ্গ নিয়ে নতুন করে আলোচনায় অনন্যা",
+   "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxQLVFxMG5lMVd6MVBaNE5VR2M2aDFQcG1QNHhfczVCbnNYVVcyNDZMVVU4YW5JLWxDSk1LdnBvVXV6bms2SDlaX2drcnBsd1kxeFl1ZkdSSS1QWHVfT0lFMHZRdndxd2p3WTl1bWkwbnM2UThnSjd0RXNxb204c185SE1kMWJCclRxeTFkczZDUEtxdk4xd2ZMck5OVFlHQ1ZpM2dDNmItWWlUZFJQdFlZTjE1ME93cGFNR0NmT3FwTWJlQ1A5VkY2aWNDbW56eUZGWmZ5bjlZaWhhZlF2cWJ2RFFvM1o5ZXk4MzFyMUx4UkhRU1A3a19iS2JMb1VrUjNoc3dtRVg4VGV3bnV0dm9WWXhURDVSVl9QTGRYdzBwM0RCTHBHdHJ3dUpiZ1VJQmIxdnlneHpocklLdXk1ZGVIeFk3a2w3ekx6SVBPTDdack9YTVlHck1jRWVjM3ZLbEJsU2xraGhldkQ0VmVOeTVRU1luQmZjYkNRSnVMSDl2c0JLMTlYdFRHM2F6SS1kQjQteENONmdEMzNpVWNpeWpGN0g1QmVSdU9JaDlsY2FiX09IdGRwbGlYbHNCMjZ4WDZlR1VvdG1zQVJyTXBsRzQyWTh1UW1OTUdXeVN6dFVjYVF0d3ByR29HS21fejFxdGRqQzA3ckxXbk5aOWcwRzRjWWtKbDQtX2paM3BiRmJWTjFNVnJQc0NvYWVObm13dVB3Qk5fMGpKcU1XRTltVFE?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T19:38:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "একমঞ্চে রুনা লায়লা, সাবিনা ইয়াসমিন, কনকচাঁপা ও মনির খান",
+   "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxOWFc2VGFlMjFLcjQ0bHNHckZPZWVWRWIzVVI5Q1FrQ3gyMWFLdWJLVzA0SHBDa0JMZXZYLXdUTkFza3B1VUNFWjJSZlVoT2k2OVZkbEVVcmJpWlJHVktNSkZwSmdIWE9rbFNpb2xSTDJzTUFvT1BBeTRhU2cyeWNZOVlNTjFmNmRrdVlIMlVmbC1YMHFEbDVsOUFXU3UxQlA4QlNfa0N3OG5FVDRaVjdlLWhyRGxmb3ZCcFB5Um5rRDRZbnJnSFdvZFNjQjE0eHZtalJ6bWU4bUhrVEhmd2JYNHZVcFc2TDhUZTVGS21jVmppbmVIcGgtbi1xdFNzQXhiZ1dZbnczUFNkMmVmTmVDcnhWZ21uXzhyT2NMei1iY3Q5b0gyZEU4RUUydnNrQUkwVGlGQUg2RE9aU2hJbk5vNGpCVDkzMThFNUN2V3ZlS2FVdnBVNHBTYTlibGJZbDk1QXFEbXIwS3Q0NGR4dVdVWGtJdmo3a2tFOG9yc2xKSW42TlktR2gtUlNTaUxLRG54ajdURWN5T2taVHdXb0FpYi11a1F2NnZ5UjFLdFJlYlBvQXRsOTJDMTlqSlRFLWphRmRTd0lvdGlrNkpkdl9BMi1ZbVc0bXNCbWs5bmxUTktLQ1BaRXlyRWdHeWxqZFg2d1pfSGZkMDM4eXRIZmFiRkdHVEZ6SkhmYlJEUlliQUxFNlBBbG1FOHpvT2FDOUstU0FoYlNYVVVKcjVJMFNIYmJWaWhFTTAyOEp6T195SDZHYVFoMGc0Yk5LeFBlTDhhTkRmSXFvaTYzS0FZMmV1SkZRenE4RmtIbEFkOFM2cW9Uc1EzQlhaMjF1d3p0Z2dwT0hRcA?oc=5",
+   "source": "samakal.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-23T18:18:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
