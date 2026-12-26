@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-26T18:34:34.468967+00:00",
+ "generated_at": "2026-12-26T19:33:18.542024+00:00",
  "date_bd": "2026-12-27",
  "per_site": {
   "risingbd.com": 19,
   "prothomalo.com": 26,
-  "bd-pratidin.com": 30,
+  "bd-pratidin.com": 31,
   "somoynews.com.bd": 16,
   "jamuna.tv": 2,
-  "atnnewstv.com": 6,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 10,
-  "sangbad.net": 11,
+  "sangbad.net": 9,
   "manobkantha.com.bd": 0,
   "suprobhat.com": 0,
   "bd-journal.com": 6,
@@ -20,7 +20,7 @@
   "kalbela.com": 12,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 4,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,20 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "‘কিং’ থেকে দুর্গাপূজার দৃশ্যসহ ৮টি অংশ বাদ, শাহরুখের দুঃখপ্রকাশ",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiOHVvQXo5YmJNUS1sTVJkekN2ekJQVXd6ZGU5S2NwN0lmTkpxQkJjTFZUeTFUaGlTUUQ3bnlpa3hCT2lVUVZTZnRCVmpGTnI0eXlPOUdmRTJOcllNRGxnM091cnRlYU8xbkZXcw?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-26T18:16:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "ধুম ৪-এ অভিনয় করবেন রনবীর কাপুর",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80cVVLUjNzUXFNLWEwRmlmQlR1SDZWUlhLNnNWakkyOFFmdllMS3BKTjE4Mm9uT2d2U3ZsdGx6WFByVzRpNEtWb2t1SHBDdkRVeTFzS1NOM3FDTzNoaWwxVXlhZmJtZw?oc=5",
@@ -102,7 +116,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KSUVyTUxYdHFMLTV0RlZvVjFBRHRZM3VnRVlIZTBwenZsZUs5VF9vY1o3Qk8yVi1CZ2NLMTRJdGpuQnB1b0hHSEdLMGRmTmFpTk5OdEUzWTU5OFFUMzYtd24wczBGZw?oc=5",
    "source": "dailyinqilab.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.Fr7idCuWlBpm2DWv2c1EPQ&pid=News",
    "published": "2026-12-26T16:57:04+00:00",
    "trending": false,
    "trend_term": null,
@@ -346,7 +360,7 @@
   },
   {
    "title": "‘ধুরন্ধর’ নিয়ে মন্তব্যের জন্য ক্ষমা চাইবেন না নাসিরউদ্দিন শাহ",
-   "url": "https://news.google.com/rss/articles/CBMiywVBVV95cUxPb1Z3Q3QtaklPWDdtdmZtQ2pPWHVKT1pxMUZMYjZTQVJJZjZWcWN4RmxSZDllcng3akpPVVlHM2VaY1c5ME9lZnRNT3RmSFF3eUU4QjM2eW9wSzRKOTNzVHJyV3NLY25BNVpHekxubUk2SHQ2bFkwSTFyTHlkdU1acU9oWGtFLVRjcDZrc3BSQlFRYTc2R2sxMTEyS2xJRmpDMS1jYkNqajMtdlladFV5YnpwUE51bVVvQW9xYi1Qa2RUSWEzRVdrazVJYmxTVGFxaDJROS1zbWtfX3Flb0hTLXFMRGdjenFRcjgtNmRhaEswQno4ajcxYWN4SlliU0pIU0FzUGpNSV9MZmJTU19TamdaaFFBYWUtNlpqcDBnWnNldFcxT0d2dUg2dERyVTFzcmFHSjJXYzJFQ05SQXhyQjYxVnQwY2dTaXNLX1hoejZNT0ZlNk1HSGtNWTBrcW9Wc2lGU0FkQjVjbTg2TS0ya2FhdlZVbUlwMG9ENHNvczh0SU9xbEFNZ2M0c2s4UlEwNmEtMW02RVM1NVFTZy04djdMWUZJWTlKZV9VazJqLUF5X1FsbEgtSk9WZFRBaVFUNkJLSlRoTkpMdWx6Q2hpTzFQZFJaeEJicEtteVJXNGVBT040aFBBamZRMUJpdWh6SWk3YURZX0JhTDVCNDVaMzgtRW5kY2NqR3NmdEM0NTBpQXdpWHlabV9idExoRS1MWVF1Y3BFX1VtS0NpT09MeVdQNDFNeW5KdEZ0dXFxejJIQmg5LXlFMjl5a3dzYUlERlVQSWplbVIwcXZJTVRYY2ZYY1NaV0tVUzVuWnBxb3dzejVpZkZvUTlPcXR5Tkp2X3pQLXlyQmdsNVkyaUlZcGpYV0QwQkxYWjZUbHNVNXNFa0puQU00cTZzR2M3eVJ6YU1Qb1ZFNk5VTTBaWU9iMWxJRm1kdk5BU3Nr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxNcHBKTGRPVVhHSjRkc1pVUVJZT1NKRUFjZW14TmJfT3NTZmhYV1ZSTmo1dmFJQy1hS2VqQlJpclVZeWJVb2RhaTQ0NXgwSEV6RXFLWHNZb1o5VVJkLVVZRWh1eWF3NlFKbEhydE0xamZkSkgyY19EMTFBTWVlUzlMeE5Ddlp5Z1FKVzRBVDBhVWNsdnlJNExialMzTnhLYzZmSWxzaVlTRTJRdDBGd0RRcHM3SHFkektwb3psbF9lSTZaYnpfcl9Zc2p2U1NVaFpXeUxhOFlJUDNHaThUZ0ZnTzhFazJmSUhhWDk5MUg2dTBwYjkyZ0pITUZ4UGZFNFBNODFDV2w0ZzU3OUhyQnE0czdFM3ZBdGQtZno5Z3RuaW1hVHZrRmxlamJPVE9nMy1KVGx2WGY3eWRpa3NBS3RUUV9VWlBWY1U0TllEcUNZeXk3QWRVMlpwRGRYeDN5RGF2YjA2SzhxcHBuY3ZzVjRVVmg1WkFXNXh1TEdXenlEOHdIU3Q5UzJJY1FiS2F1VEU2aXJEbGxQU3NZS2MwdFdzTTNRRkxKWmZiYXhaS2VQNG9UblhncHNydHFORENQMl84ejA5VXA3ZmhScERmVWNEeTdlWVJLQ1U2akE3dXVFQWxzQUlUSVczb2JCYmRsQS1pTkhRV1F2ZDdpOGNNRFVDanE2cXpJRXFxVi1lVVp6eFpkOXlicEJLTndEdUlJd3F6bUFWZU9Rdjl0alJ3elM3WGliei1SNHpIRVhPbmkxelJYNjBHRlVDUWFwS2pWWExCSE5KdXU0NW1VNkVyNFVOQ2VMRVlXMnlaSHpnNFVhZmFFSUFDZllGN2dja0FScVdRZzFXWjg1Ykc3Y1d4LWc?oc=5",
    "source": "bd-journal.com",
    "category": "অন্যান্য",
    "image": null,
@@ -620,12 +634,13 @@
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982759546154_social.jpg",
    "published": "2026-12-26T15:04:00+06:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
+    "bd-pratidin.com",
     "dailyinqilab.com",
     "dainikbangla.com.bd"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": [
     "আলোচিত"
    ]
@@ -1107,7 +1122,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdG52c2IwN3Y2YWJWeEUxZDFWVnJHT1lsLWVCQW5JbWhUQjcwdnVhVmpTVThDUmVEdmNBaVZVaFgtZWxpQnhCZGxyX1pmbWtIQm8tc1kyd21EekY3c202MTZQQUZXUzQ?oc=5",
    "source": "dailyinqilab.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.QstF1cKegpO--8nz816IPA&pid=News",
    "published": "2026-12-25T18:03:38+00:00",
    "trending": false,
    "trend_term": null,
@@ -2285,19 +2300,6 @@
    "mw": []
   },
   {
-   "title": "নতুন গানে জুটি প্রিয়া অনন্যা-আশিক চৌধুরী",
-   "url": "https://sangbad.net/news/26535/",
-   "source": "sangbad.net",
-   "category": "গান",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981325096085_social.jpg",
-   "published": "2026-12-25T06:14:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "‘কর্মফলে বিশ্বাস করি’, হঠাৎ কেন বললেন মিমি?",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oQnJON24tRDdoVllDQ2NmRzB4dXk0QXRGaHdiUnZnbTRZaDdZZk8tMnNOekZSYXdxNnVJaGhuU3NfME94WFZudG5TT1lqMEhMT3d2blRKS0k4ZVo0UThVdGNVeFZESFUybE5vVA?oc=5",
    "source": "bd-pratidin.com",
@@ -2323,21 +2325,6 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "কবি নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক হলেন কনক চাঁপা",
-   "url": "https://sangbad.net/news/26533/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981323711318_social.jpg",
-   "published": "2026-12-25T05:09:00+06:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "khoborpatrabd.com"
-   ],
-   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2420,6 +2407,20 @@
    "mw": []
   },
   {
+   "title": "কনকচাঁপার নতুন দায়িত্বে নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক",
+   "url": "https://khoborpatrabd.com/news/21585",
+   "source": "khoborpatrabd.com",
+   "category": "অন্যান্য",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-9.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "সাত বছর পর আগামী ঈদে মুক্তি পাচ্ছে মিউজিক্যাল ফিল্ম ‘যাযাবর’",
    "url": "https://www.dainikbangla.com.bd/entertainment/91955",
    "source": "dainikbangla.com.bd",
@@ -2443,21 +2444,6 @@
    "trending": false,
    "trend_term": null,
    "date_only": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "কনকচাঁপার নতুন দায়িত্বে নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক",
-   "url": "https://khoborpatrabd.com/news/21585",
-   "source": "khoborpatrabd.com",
-   "category": "অন্যান্য",
-   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-9.jpg",
-   "published": "2026-12-25T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
