@@ -88,7 +88,13 @@
   },
   "khoborpatrabd.com": {
     "article_path": "^/news/\\d+$",
-    "max_links": 40
+    "max_links": 40,
+    "listing_cards": true,
+    "card": {
+      "item": ".archive-shadow",
+      "link": ".archive1-title a, .archive1-title2 a",
+      "time_text": ".archive1-meta"
+    }
   },
   "kalbela.com": {
     "article_path": "^/entertainment/[a-z-]+/\\d+$",

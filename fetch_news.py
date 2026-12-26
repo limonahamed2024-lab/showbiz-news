@@ -457,6 +457,12 @@ def timed_cards(site, rule):
             if c.get("time_from_image"):            # ছবির নামের ইউনিক্স সময় (গণকণ্ঠ)
                 m = re.search(r"_(\d{10})(?=_|\.)", src or "")
                 when = dt.datetime.fromtimestamp(int(m.group(1)), BD) if m else None
+            elif c.get("time_text"):                # "শুক্রবার, ২৫ ডিসেম্বর, ২০২৬" (খবরপত্র)
+                t = box.select_one(c["time_text"])
+                nfc = lambda x: unicodedata.normalize("NFC", x)
+                months = [nfc(x) for x in MONTHS]
+                m = re.search(r"(\d{1,2})\s+([^\s,]+),?\s+(\d{4})", nfc(t.get_text(" ", strip=True))) if t else None
+                when = dt.datetime(int(m[3]), months.index(m[2]) + 1, int(m[1]), tzinfo=BD) if m and m[2] in months else None
             else:
                 t = box.select_one(c["time"])
                 when = parse_dt(t.get("data-published", "")) if t else None
@@ -469,7 +475,8 @@ def timed_cards(site, rule):
             if src and JUNK_IMG.search(src):
                 src = None                          # ছবি পরে খবরের পাতা থেকে নেওয়া হবে
             out.append((url, {"title": a.get_text(" ", strip=True), "when": when, "section": "বিনোদন", "summary": "",
-                              "image": urljoin(page, src) if src else None}))
+                              "image": urljoin(page, src) if src else None,
+                              **({"date_only": True} if c.get("time_text") else {})}))
     print(f"   timed cards: {len(out)} stories")
     return out
 
