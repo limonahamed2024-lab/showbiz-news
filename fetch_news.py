@@ -438,11 +438,43 @@ def feed_news(site):
     print(f"   feed: {len(posts)} posts, {len(out)} used")
     return out
 
+def timed_cards(site, rule):
+    """card নিয়ম: তালিকার ব্লকে লিংক, ছবি ও সঠিক প্রকাশের সময় থাকে (দেশ রূপান্তর)।"""
+    c, out, seen = rule["card"], [], set()
+    for page in [site] + rule.get("extra_pages", []):
+        r = get(page)
+        if not r:
+            continue
+        html = r.content.decode("utf-8", "replace")
+        if html.lstrip().startswith("{"):          # "আরও" বোতামের JSON উত্তর
+            try:
+                html = json.loads(html).get("html") or ""
+            except Exception:
+                continue
+        for box in BeautifulSoup(html, "html.parser").select(c["item"]):
+            a, t, pic = box.select_one(c["link"]), box.select_one(c["time"]), box.find("img")
+            when = parse_dt(t.get("data-published", "")) if t else None
+            if not (a and a.get("href") and when):
+                continue
+            url = clean_url(page, a["href"])
+            if url in seen:
+                continue
+            seen.add(url)
+            src = pic and (pic.get("data-src") or pic.get("src"))
+            if src and JUNK_IMG.search(src):
+                src = None                          # ছবি পরে খবরের পাতা থেকে নেওয়া হবে
+            out.append((url, {"title": a.get_text(" ", strip=True), "when": when, "section": "বিনোদন", "summary": "",
+                              "image": urljoin(page, src) if src else None}))
+    print(f"   timed cards: {len(out)} stories")
+    return out
+
 def card_news(site):
     """listing_cards নিয়ম: তালিকার পাতার প্রতিটি কার্ড থেকেই শিরোনাম, তারিখ ও ছবি (দৈনিক বাংলা)।"""
     rule = SITE_RULES.get(host_of(site), {})
     if not rule.get("listing_cards"):
         return []
+    if rule.get("card"):
+        return timed_cards(site, rule)
     nfc = lambda x: unicodedata.normalize("NFC", x)
     months = [nfc(x) for x in MONTHS]
     out, seen = [], set()

@@ -125,7 +125,17 @@
   },
   "deshrupantor.com": {
     "article_path": "^/\\d{5,}/[^/]+$",
-    "max_links": 40
+    "max_links": 40,
+    "listing_cards": true,
+    "card": {
+      "item": ".each",
+      "link": "a.link_overlay",
+      "time": "[data-published]"
+    },
+    "extra_pages": [
+      "https://www.deshrupantor.com/api/theme_engine/get_ajax_contents?widget=825&start=9&count=9&page_id=1096&subpage_id=0&author=0&tags=&archive_time=&filter=",
+      "https://www.deshrupantor.com/api/theme_engine/get_ajax_contents?widget=825&start=18&count=9&page_id=1096&subpage_id=0&author=0&tags=&archive_time=&filter="
+    ]
   },
   "bangladesherkhabor.net": {
     "article_path": "^/entertainment/\\d+(/[^/]+)?$",
