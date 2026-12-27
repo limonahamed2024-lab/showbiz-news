@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T15:30:59.809975+00:00",
+ "generated_at": "2026-12-27T16:32:15.879683+00:00",
  "date_bd": "2026-12-27",
  "per_site": {
   "risingbd.com": 25,
   "prothomalo.com": 36,
   "bd-pratidin.com": 45,
-  "somoynews.com.bd": 27,
+  "somoynews.com.bd": 28,
   "jamuna.tv": 2,
   "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
@@ -20,17 +20,30 @@
   "kalbela.com": 14,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 7,
+  "ajkalerkhobor.net": 8,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
   "deshrupantor.com": 0,
-  "bangladesherkhabor.net": 1,
+  "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 5,
   "ajkerpatrika.com": 14,
   "dainikbangla.com.bd": 16
  },
  "items": [
+  {
+   "title": "প্রত্যর্পণ চু‌ক্তির বা‌ইরে হা‌সিনার দেশে আসার সুযোগ নেই : শামা ওবায়েদ",
+   "url": "https://www.ajkalerkhobor.net/news/211028",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/27/ak_1798370131.jpg",
+   "published": "2026-12-27T16:41:20+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "তানজিন তিশার বিরুদ্ধে গ্রেপ্তারি পরোয়ানা",
    "url": "https://www.ajkalerkhobor.net/news/211024",
@@ -41,6 +54,21 @@
    "trending": false,
    "trend_term": null,
    "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "নির্যাতিত হয়েও ফারহানকে বিশ্বাস করেছিলাম: ফারিন",
+   "url": "https://somoynews.com.bd/news/entertainment/f9eb63f938d6",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/526363-1798386647.jpg",
+   "published": "2026-12-27T15:52:12+00:00",
+   "trending": false,
+   "trend_term": null,
    "also": [],
    "trend_score": 0,
    "mw": [
@@ -326,10 +354,10 @@
    "category": "বলিউড",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983688557762_social.jpg",
    "published": "2026-12-27T16:52:00+06:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "কিং",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "আলোচিত"
    ]
@@ -420,7 +448,7 @@
    "trend_term": "কিং",
    "dup": true,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 200,
    "mw": [
     "আলোচিত"
    ]
@@ -642,11 +670,11 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.yuzxuEnrMMT0R2v6SCP0Gg&pid=News",
    "published": "2026-12-27T07:29:28+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "কিং",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -685,11 +713,11 @@
    "category": "বলিউড",
    "image": "https://www.atnnewstv.com/assets/img/news/35447.webp",
    "published": "2026-12-27T13:13:02+06:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "কিং",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -718,11 +746,11 @@
    "category": "বলিউড",
    "image": null,
    "published": "2026-12-27T07:10:00+00:00",
-   "trending": true,
-   "trend_term": "কিং",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -733,13 +761,13 @@
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983553805835_social.jpg",
    "published": "2026-12-27T13:07:00+06:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "কিং · 4টি সাইটে",
    "also": [
     "atnnewstv.com",
     "dailyinqilab.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 4000,
+   "trend_score": 4200,
    "mw": [
     "আলোচিত"
    ]
@@ -1202,11 +1230,11 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.Fr7idCuWlBpm2DWv2c1EPQ&pid=News",
    "published": "2026-12-26T16:57:37+00:00",
-   "trending": true,
-   "trend_term": "কিং",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -1329,11 +1357,11 @@
    "category": "বলিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/522-1798297140.jpg",
    "published": "2026-12-26T14:59:53+00:00",
-   "trending": true,
-   "trend_term": "কিং",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -1773,7 +1801,7 @@
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982759546154_social.jpg",
    "published": "2026-12-26T15:04:00+06:00",
    "trending": true,
-   "trend_term": "কিং · 6টি সাইটে",
+   "trend_term": "6টি সাইটে",
    "also": [
     "bd-journal.com",
     "bd-pratidin.com",
@@ -1781,7 +1809,7 @@
     "dainikbangla.com.bd",
     "prothomalo.com"
    ],
-   "trend_score": 6100,
+   "trend_score": 6000,
    "mw": [
     "আলোচিত"
    ]
@@ -1858,7 +1886,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wWl8wcjlJSjF3eFM4UWU2ZDd0VmxyMFptVG1weGhCazRqRWM1V0EydHVsa3ZRZGVienlTVFd3bWJYdlRIYmF3bnd0Mk11OTFaQ0FVY1UzenRkc1BwQjRV0gFSQVVfeXFMTnVVMlRTLUt1Sk1qRW40UGhtWWx0RWZxXzVZZGNFYUVJdmJya1VOUDJtQ19qVmdoMzFjZTVfQ3pzVjI4bEpOd3VNeGkxczZUYkktUQ?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.2LXaxrrZrO4yb6fyyhgG7Q&pid=News",
    "published": "2026-12-26T08:23:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1928,7 +1956,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWnF3S0pxMWhjSEpDSThvVVFQN3JSSkYwR1Q0bVFlSll0RGM2NFBsVWc4N1Jmbm1qNjlNUWJfM1hXVWpORUhfRXFiV3NyRXdnQllWaTVZMUVaOU9DSzdn0gFSQVVfeXFMTVNkSzNyNWg1THg5ZzZVdmo2bF9oR3Nfa0NnUGVlbl9keW43Z3NTalhHNGpNamgyWW8yLXVYQmx6VXJUaHhuazlUQ3d1MmJJMWYtQQ?oc=5",
    "source": "risingbd.com",
    "category": "বলিউড",
-   "image": "https://www.bing.com/th?id=ONUT._r8FKMCpYzKq_jfoaBaikQ&pid=News",
+   "image": null,
    "published": "2026-12-26T07:30:00+00:00",
    "trending": true,
    "trend_term": "3টি সাইটে",
@@ -2724,7 +2752,7 @@
    "trend_term": "গ্রেফতার",
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
