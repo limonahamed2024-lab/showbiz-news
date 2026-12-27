@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-27T11:36:08.146266+00:00",
+ "generated_at": "2026-12-27T12:43:39.226382+00:00",
  "date_bd": "2026-12-27",
  "per_site": {
-  "risingbd.com": 23,
+  "risingbd.com": 25,
   "prothomalo.com": 34,
   "bd-pratidin.com": 41,
-  "somoynews.com.bd": 25,
+  "somoynews.com.bd": 26,
   "jamuna.tv": 2,
   "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 11,
-  "sangbad.net": 16,
+  "sangbad.net": 9,
   "manobkantha.com.bd": 0,
   "suprobhat.com": 0,
   "bd-journal.com": 9,
@@ -31,6 +31,58 @@
   "dainikbangla.com.bd": 16
  },
  "items": [
+  {
+   "title": "‘ইন্ডিয়ান আইডল’-এ বিচারক থাকছেন না বিশাল!",
+   "url": "https://somoynews.com.bd/news/entertainment/f95481fd30b8",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/252333-1798374406.jpg",
+   "published": "2026-12-27T12:29:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘কিং’ মুক্তির পর মেয়ে সুহানাকে নিয়ে শাহরুখের বার্তা",
+   "url": "https://sangbad.net/news/26812/",
+   "source": "sangbad.net",
+   "category": "বলিউড",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983746389256_social.jpg",
+   "published": "2026-12-27T18:25:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "তারকাদের ঘর বাঁধার গল্পেও নানা নাটকীয়তা",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBSGRoTHk5aDMyMkFDa2JFS2g2eEM5VXdHMXVwcUdUMWtqZGN5bDlFZjRxZGMzeG1Ecy1uVjNLUkxNR1hpM2txN2F2WmIwci1LRE5fZTlzWGRPeEZtWWNz0gFSQVVfeXFMT0NRbER6RTctWE5qMTZkcHNOdTctUHRsbi1zM01MSnEzaVVnWUFfQ09SRFFrQUFxYUFCSW9tNjcwSTlmNW55bVlrZUx0cWVqd3VUQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "টেলিভিশন",
+   "image": "https://www.bing.com/th?id=ONUT.9rTx5oPC27bPlV4Rk5x2rA&pid=News",
+   "published": "2026-12-27T11:51:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ঈদে তারকাবহুল সিরিজ ‘কবুল’",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82akRYRkVvYTZOb0ZBRHRDOXBVQ0RmME9UbzBXLWkwQkRyWjlIZTQ1cFlBb3k0S1JQMEV1RnV0MWYtcG9Wcmg3NjJDbmJNU3VFUTZHRG94MWN1VzFTWEI40gFSQVVfeXFMUFNFMHhKc3lSSUlEVFJwbVNFQU9oNEhqOFJOUW5zcjNpYlNqTlZKWGVUYnk4X2d2c1ZYMUxLdVpJc2N1eE5YZ3czd3J6MmRHLXk1Zw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.BxU5FrFmkbi5IwY0aHJBVw&pid=News",
+   "published": "2026-12-27T11:43:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "জন্মদিনে ‘মনস্টার’-এর প্রথম লুক টিজার প্রকাশ করলেন সালমান",
    "url": "https://sorejominbarta.com/entertainment/article/1006117",
@@ -95,11 +147,11 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.iXtkvihE9u6Pw9poziPahQ&pid=News",
    "published": "2026-12-27T10:46:00+00:00",
-   "trending": true,
-   "trend_term": "তানজিন তিশা",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -138,11 +190,11 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-27T10:20:00+00:00",
-   "trending": true,
-   "trend_term": "তানজিন তিশা",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -154,11 +206,11 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%9C%E0%A6%BF%E0%A6%A8-%E0%A6%A4%E0%A6%BF%E0%A6%B6%E0%A6%BE-a4aeb5.og-image-overlay-d29e15.jpg",
    "published": "2026-12-27T10:06:04.464669+00:00",
-   "trending": true,
-   "trend_term": "তানজিন তিশা",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -199,11 +251,11 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-27T09:37:11+00:00",
-   "trending": true,
-   "trend_term": "তানজিন তিশা",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -276,7 +328,7 @@
    "mw": []
   },
   {
-   "title": "তানজিন তিশার বিরুদ্ধে গ্রেপ্তারি পরোয়ানা জারির নির্দেশ",
+   "title": "তানজিন তিশার বিরুদ্ধে গ্রেপ্তারি পরোয়ানা জারি",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jUkREcUk2Rmw2TWdqSXlhQUtjYWVQYUg5cnZBRG51dWo1YmZhY045TWFxQzh4UTBiNTNfUEVBbHFVRnJWbzJoQWdKc3hhMHB1UFlfRGdmWDZaYzFaWEt2RjRDekzSAXJBVV95cUxQazJnX2N2VkdualRtTWx4ZTFCNWdGLUVxNHlfRlA4Uy1UWi1JbW94bU96Y09DQXpXeWFRSkJvVzZtN1ZadkkySE1KQXh4U0s1WGl4MGhCRTZsTWRQR2xiZl9GZi1YNVUxV0dkbGpQYWMzdEE?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
@@ -312,13 +364,13 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35452.webp",
    "published": "2026-12-27T14:01:34+06:00",
    "trending": true,
-   "trend_term": "তানজিন তিশা · 4টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "ajkerpatrika.com",
     "prothomalo.com",
     "risingbd.com"
    ],
-   "trend_score": 5000,
+   "trend_score": 4000,
    "mw": [
     "আলোচিত"
    ]
@@ -409,11 +461,11 @@
    "category": "অন্যান্য",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983569034125_social.jpg",
    "published": "2026-12-27T13:25:00+06:00",
-   "trending": true,
-   "trend_term": "তানজিন তিশা",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -453,13 +505,13 @@
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/1-1798355466.jpg",
    "published": "2026-12-27T07:11:54+00:00",
    "trending": true,
-   "trend_term": "তানজিন তিশা · 4টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "bd-journal.com",
     "kalbela.com",
     "sangbad.net"
    ],
-   "trend_score": 5000,
+   "trend_score": 4000,
    "mw": [
     "আলোচিত"
    ]
@@ -1159,7 +1211,7 @@
   },
   {
    "title": "অর্থনীতির শিক্ষক থেকে পর্দার ‘বদি’, আবদুল কাদেরের অন্য জীবন",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SRDJRZmpnczhuU3JfU0FfZmRVZTNMZW9vVjRCcTF1MFhGejY4S2s5WGRpNlJ4OUk3Z1IwbkpYbXVKWGVkdTM1LWZiR21aekZXX3dDeFdTWDhjaGFoVTVrYXJON0Q?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SRDJRZmpnczhuU3JfU0FfZmRVZTNMZW9vVjRCcTF1MFhGejY4S2s5WGRpNlJ4OUk3Z1IwbkpYbXVKWGVkdTM1LWZiR21aekZXX3dDeFdTWDhjaGFoVTVrYXJON0TSAXJBVV95cUxNd2dESFVodmZJUnZNVlJSTDNxUFFkcHhTU0ZqY0JPcVRtMFNrZ0dzQ25FejRhTEpBeU1yYU12WjhfQVN0YWhSTUszTWlNdDItcEFpN19ST0hDX2NFdDJLT3c4dEFMMWpucXZhRnZXVWxHUEE?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
@@ -1596,7 +1648,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TblNIWjlSd1Q0cWpjbHRTcWdpRUh2WGJOM0JQWHhsb180TmFMWDRfQzRfZ09iMGg0SGdjTXc1Y0tnYUUtZlZQVTktdkNEcjJUWVlWMzQwcnZPVmF2aEhz0gFSQVVfeXFMT0tsWDVYWGhJWWFaeDEtaFoxMzYxVUFkMDdWR3pSQ3lYUnJWanRtM0JMelp0YWpZT0tsckFYZWJUVHZtUFJ5bm5fSUk1TERDOXlUQQ?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.jmU0FyMA5md1-ankUcfAAw&pid=News",
+   "image": null,
    "published": "2026-12-26T08:26:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1704,19 +1756,6 @@
    "mw": []
   },
   {
-   "title": "পাকিস্তানে মুক্তি না পেয়েও নুসরাতের গানে আলোচনায় শাহরুখের ‘কিং’",
-   "url": "https://sangbad.net/news/26612/",
-   "source": "sangbad.net",
-   "category": "বলিউড",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982668146010_social.jpg",
-   "published": "2026-12-26T13:28:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "বাবা শাহরুখ খানের ছবি পুড়িয়ে ‘কিং ২’ সিনেমায় আসছেন আরিয়ান খান!",
    "url": "https://somoynews.com.bd/news/entertainment/46b10743349f",
    "source": "somoynews.com.bd",
@@ -1765,20 +1804,6 @@
    "published": "2026-12-26T06:38:27+00:00",
    "trending": false,
    "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "বড়দিনে তৃতীয়বার মা হলেন হিলারি সোয়াঙ্ক, বয়স ৫২",
-   "url": "https://sangbad.net/news/26603/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982637713732_social.jpg",
-   "published": "2026-12-26T12:33:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1891,13 +1916,12 @@
    "image": null,
    "published": "2026-12-26T04:23:42+00:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
     "bd-pratidin.com",
-    "sangbad.net",
     "somoynews.com.bd"
    ],
-   "trend_score": 4000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -2316,7 +2340,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xVVhWdnhFaW56eGt2NkZMVlUxZDI5V3hXak80Z3VvU2Y0NU9OMV9kTHc4Q3M4TjRHVDNVcFBvSFp1Z0ZHX1NxZldkdFdFckNfd0Z5RTZJdEdfYm13WlprUjYtY1hqRTV0X0RMN0dB0gF7QVVfeXFMTkpqTHlBTE5VdF9mbFQ1eFZ2aC1IZnZDWHlXekUzWnpLZlJKRVB2dVlnclpFb2xnWE9udG9SZkp6QXQzQjFvTEtFbzViaFF3S2hlbFF1X3kzbWZ1NVFDYW9GMHNvRmZHZm1INzN5bFBtR0xkZjJhS1ZqbFVN?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.LCiFAbrncdnwC6Zm4N63tg&pid=News",
    "published": "2026-12-25T14:00:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -2910,19 +2934,6 @@
    "mw": []
   },
   {
-   "title": "বড়দিনে দুরন্ত টিভিতে বিশেষ নাটক ‘হৈ হৈ হল্লা’",
-   "url": "https://sangbad.net/news/26538/",
-   "source": "sangbad.net",
-   "category": "টেলিভিশন",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981327542241_social.jpg",
-   "published": "2026-12-25T11:18:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "বড়দিনে বাজিমাত করা পাঁচ সিনেমা",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wcXpqM3NsbjRPRktFRHk0cHRYUktpRHgtTTRpNHR5UF9oWllTem01Z1JMN1RXTXotX0dOS2kzNTd5c2RWa1JCTE9IWEw2Vko1c2NPQXJqRzFPcmxlaGtr0gFSQVVfeXFMT2xod2lxallELUNJOEE5RUNyNld6eTBYbDF4VFU0eHFLeE9FSUJtWlNQOVdpN3FmRHZSTTN0U3p2NGhTVkVmSFJqbzItNHdKMnBBUQ?oc=5",
    "source": "risingbd.com",
@@ -2933,21 +2944,6 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "আজ বাংলাদেশের প্রেক্ষাগৃহে মুক্তি পাচ্ছে ‘জুমানজি’",
-   "url": "https://sangbad.net/news/26537/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981326877734_social.jpg",
-   "published": "2026-12-25T11:16:00+06:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "dainikbangla.com.bd"
-   ],
-   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3180,53 +3176,12 @@
    "mw": []
   },
   {
-   "title": "নতুন গান নিয়ে ফিরল ‘মেট্রোলাইফ’",
-   "url": "https://sangbad.net/news/26536/",
-   "source": "sangbad.net",
-   "category": "গান",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981325702942_social.jpg",
-   "published": "2026-12-25T07:15:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "মুক্তি পাচ্ছে তৌসিফ-শ্রেয়সীর ‘প্রাণভোমরা’",
-   "url": "https://sangbad.net/news/26534/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981324572309_social.jpg",
-   "published": "2026-12-25T07:12:00+06:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "dainikbangla.com.bd"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
    "title": "২০২৬ সালে আলো ছড়ালেন যে ১০ তরুণ",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XS29VTkkwZnlRcE5lOVVVWnFVWkJ2SkktdEdPcUpocWk4UF9UM3hrcEVkVmllREIxWjBYRWlyYWVsRzM4a3daQkdmNHlpbkloZWZIQlREeDYzQ2x5M0pzbdIBbkFVX3lxTE5pNkxGYXBReU9JVUZKdThnaThTTTFPUHBsbUpTVWZjS1drQnBfek1KeGlBTlUyZTVNdDFhaHgtZU9JOGJ1NS1SM1pDenJ6VHA4a3ZaTlN4ckxpeThBUGRMcnJyOU52ajdrVFJWU2NR?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T01:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "নতুন গানে জুটি প্রিয়া অনন্যা-আশিক চৌধুরী",
-   "url": "https://sangbad.net/news/26535/",
-   "source": "sangbad.net",
-   "category": "গান",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981325096085_social.jpg",
-   "published": "2026-12-25T06:14:00+06:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -3259,21 +3214,6 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "কবি নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক হলেন কনক চাঁপা",
-   "url": "https://sangbad.net/news/26533/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17981323711318_social.jpg",
-   "published": "2026-12-25T05:09:00+06:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "khoborpatrabd.com"
-   ],
-   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3356,11 +3296,53 @@
    "mw": []
   },
   {
+   "title": "কনকচাঁপার নতুন দায়িত্বে নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক",
+   "url": "https://khoborpatrabd.com/news/21585",
+   "source": "khoborpatrabd.com",
+   "category": "অন্যান্য",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-9.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "সাত বছর পর আগামী ঈদে মুক্তি পাচ্ছে মিউজিক্যাল ফিল্ম ‘যাযাবর’",
    "url": "https://www.dainikbangla.com.bd/entertainment/91955",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
    "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_4_1.%5B25%5D.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "জাপানের প্রেক্ষাগৃহে মুক্তি পাচ্ছে আমির খানের ‘সিতারে জমিন পার’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91954",
+   "source": "dainikbangla.com.bd",
+   "category": "বলিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_3_1.%5B25%5D.jpg",
+   "published": "2026-12-25T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "হইচইয়ে মুক্তি পাচ্ছে তৌসিফ-সাদিয়ার নতুন সিনেমা",
+   "url": "https://www.dainikbangla.com.bd/entertainment/91953",
+   "source": "dainikbangla.com.bd",
+   "category": "ওটিটি",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_2_1.%5B29%5D.jpg",
    "published": "2026-12-25T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
@@ -3384,56 +3366,11 @@
    "mw": []
   },
   {
-   "title": "কনকচাঁপার নতুন দায়িত্বে নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক",
-   "url": "https://khoborpatrabd.com/news/21585",
-   "source": "khoborpatrabd.com",
-   "category": "অন্যান্য",
-   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-9.jpg",
-   "published": "2026-12-25T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "চিত্রনায়িকা মাহিয়া মাহি পুনরায় ৩ দিনের রিমান্ডে",
    "url": "https://www.dainikbangla.com.bd/entertainment/91967",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
    "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/25/_Image__54.jpg",
-   "published": "2026-12-25T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "জাপানের প্রেক্ষাগৃহে মুক্তি পাচ্ছে আমির খানের ‘সিতারে জমিন পার’",
-   "url": "https://www.dainikbangla.com.bd/entertainment/91954",
-   "source": "dainikbangla.com.bd",
-   "category": "বলিউড",
-   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_3_1.%5B25%5D.jpg",
-   "published": "2026-12-25T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "হইচইয়ে মুক্তি পাচ্ছে তৌসিফ-সাদিয়ার নতুন সিনেমা",
-   "url": "https://www.dainikbangla.com.bd/entertainment/91953",
-   "source": "dainikbangla.com.bd",
-   "category": "ওটিটি",
-   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_2_1.%5B29%5D.jpg",
    "published": "2026-12-25T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
