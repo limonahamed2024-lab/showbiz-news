@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T16:32:15.879683+00:00",
+ "generated_at": "2026-12-27T17:30:01.354567+00:00",
  "date_bd": "2026-12-27",
  "per_site": {
   "risingbd.com": 25,
-  "prothomalo.com": 36,
+  "prothomalo.com": 37,
   "bd-pratidin.com": 45,
   "somoynews.com.bd": 28,
   "jamuna.tv": 2,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 10,
   "khoborpatrabd.com": 3,
-  "kalbela.com": 14,
+  "kalbela.com": 15,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 8,
@@ -25,12 +25,25 @@
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
   "deshrupantor.com": 0,
-  "bangladesherkhabor.net": 0,
+  "bangladesherkhabor.net": 1,
   "bd-bulletin.com": 5,
   "ajkerpatrika.com": 14,
   "dainikbangla.com.bd": 16
  },
  "items": [
+  {
+   "title": "১৩ বছরের সংসার ভাঙল বান্নাহ-সানিয়ার",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WUnM3Z2lMREZxT3BNV2pQSy1hcnhCbkp6MmtWUUoxeWUyN0xJVHlUOE4zVlNRMFVMdEM3YmhnUkFscXV4WDlYcU1odTFES1JNdFdKOERhQjdZem5xNWFsLQ?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.WG_hRR6PNOSZZK--hWcDBw&pid=News",
+   "published": "2026-12-27T16:55:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "প্রত্যর্পণ চু‌ক্তির বা‌ইরে হা‌সিনার দেশে আসার সুযোগ নেই : শামা ওবায়েদ",
    "url": "https://www.ajkalerkhobor.net/news/211028",
@@ -254,6 +267,20 @@
    "mw": []
   },
   {
+   "title": "বিবিসির চোখে ২০২৬ সালের আলোচিত ১০ অ্যালবাম",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mU2JKMzl4Rmd2M1JpWXUyTDFJUS04SUFaTVFIN1VhNGo2Z0FLa1dDVHltNng5NFVGblR3RzRFN0l0a2pkeXY1OFdjSEhvRTU5MldzTG1KMnpDWnA5RHpfZDlKUXpjRm_SAXRBVV95cUxNMGdxRXlRWFh0bFd2eVNIWWNGN3pDeW1mNGNzeXNYSGU3X3M4VWFvSktpNFZnNkdjZTFLUk83dGFKeEx4UXg4VHZzcFJvODg0SmV0aFRpZGk0VEdlZlRERDQyTmtMNE5VdTUxZC11MlhvUkd2bQ?oc=5",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-27T12:37:53+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "‘ইন্ডিয়ান আইডল’-এ বিচারক থাকছেন না বিশাল!",
    "url": "https://somoynews.com.bd/news/entertainment/f95481fd30b8",
    "source": "somoynews.com.bd",
@@ -354,10 +381,10 @@
    "category": "বলিউড",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983688557762_social.jpg",
    "published": "2026-12-27T16:52:00+06:00",
-   "trending": true,
-   "trend_term": "কিং",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -444,11 +471,11 @@
    "category": "বলিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/33-1798365772.jpg",
    "published": "2026-12-27T10:04:37+00:00",
-   "trending": true,
-   "trend_term": "কিং",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -670,11 +697,11 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.yuzxuEnrMMT0R2v6SCP0Gg&pid=News",
    "published": "2026-12-27T07:29:28+00:00",
-   "trending": true,
-   "trend_term": "কিং",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -713,11 +740,11 @@
    "category": "বলিউড",
    "image": "https://www.atnnewstv.com/assets/img/news/35447.webp",
    "published": "2026-12-27T13:13:02+06:00",
-   "trending": true,
-   "trend_term": "কিং",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -761,13 +788,13 @@
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983553805835_social.jpg",
    "published": "2026-12-27T13:07:00+06:00",
    "trending": true,
-   "trend_term": "কিং · 4টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "atnnewstv.com",
     "dailyinqilab.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 4200,
+   "trend_score": 4000,
    "mw": [
     "আলোচিত"
    ]
@@ -1228,7 +1255,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KSUVyTUxYdHFMLTV0RlZvVjFBRHRZM3VnRVlIZTBwenZsZUs5VF9vY1o3Qk8yVi1CZ2NLMTRJdGpuQnB1b0hHSEdLMGRmTmFpTk5OdEUzWTU5OFFUMzYtd24wczBGZw?oc=5",
    "source": "dailyinqilab.com",
    "category": "বলিউড",
-   "image": "https://www.bing.com/th?id=ONUT.Fr7idCuWlBpm2DWv2c1EPQ&pid=News",
+   "image": null,
    "published": "2026-12-26T16:57:37+00:00",
    "trending": false,
    "trend_term": null,
@@ -1873,7 +1900,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TblNIWjlSd1Q0cWpjbHRTcWdpRUh2WGJOM0JQWHhsb180TmFMWDRfQzRfZ09iMGg0SGdjTXc1Y0tnYUUtZlZQVTktdkNEcjJUWVlWMzQwcnZPVmF2aEhz0gFSQVVfeXFMT0tsWDVYWGhJWWFaeDEtaFoxMzYxVUFkMDdWR3pSQ3lYUnJWanRtM0JMelp0YWpZT0tsckFYZWJUVHZtUFJ5bm5fSUk1TERDOXlUQQ?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.jmU0FyMA5md1-ankUcfAAw&pid=News",
+   "image": null,
    "published": "2026-12-26T08:26:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1956,7 +1983,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWnF3S0pxMWhjSEpDSThvVVFQN3JSSkYwR1Q0bVFlSll0RGM2NFBsVWc4N1Jmbm1qNjlNUWJfM1hXVWpORUhfRXFiV3NyRXdnQllWaTVZMUVaOU9DSzdn0gFSQVVfeXFMTVNkSzNyNWg1THg5ZzZVdmo2bF9oR3Nfa0NnUGVlbl9keW43Z3NTalhHNGpNamgyWW8yLXVYQmx6VXJUaHhuazlUQ3d1MmJJMWYtQQ?oc=5",
    "source": "risingbd.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT._r8FKMCpYzKq_jfoaBaikQ&pid=News",
    "published": "2026-12-26T07:30:00+00:00",
    "trending": true,
    "trend_term": "3টি সাইটে",
@@ -2748,11 +2775,11 @@
    "category": "অন্যান্য",
    "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/25/Mahiya-Mahi-pic-6b2e5039bf4a3.jpg",
    "published": "2026-12-25T17:09:23+06:00",
-   "trending": true,
-   "trend_term": "গ্রেফতার",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -2775,7 +2802,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuLXJlcGNiajhHdG9OYmxmWjhyR2VKMEI1c1N5eXktNWl3N0dtSV9UMzc5V0VXT05JSlh3UGhKM3Mxb1c0VmlfX3lmN0RwSXNJSmJudWVaWXpxR0JZd0V0WA?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.rdxlPxJIUoR1edjSRaSllQ&pid=News",
+   "image": null,
    "published": "2026-12-25T10:59:39+00:00",
    "trending": false,
    "trend_term": null,
@@ -3627,11 +3654,13 @@
    "category": "ঢালিউড",
    "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-10.jpg",
    "published": "2026-12-25T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
    "date_only": true,
-   "also": [],
-   "trend_score": 0,
+   "also": [
+    "prothomalo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
