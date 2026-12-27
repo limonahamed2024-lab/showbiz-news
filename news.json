@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T14:31:26.009034+00:00",
+ "generated_at": "2026-12-27T15:30:59.809975+00:00",
  "date_bd": "2026-12-27",
  "per_site": {
   "risingbd.com": 25,
-  "prothomalo.com": 35,
+  "prothomalo.com": 36,
   "bd-pratidin.com": 45,
-  "somoynews.com.bd": 26,
+  "somoynews.com.bd": 27,
   "jamuna.tv": 2,
   "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
@@ -15,12 +15,12 @@
   "suprobhat.com": 0,
   "bd-journal.com": 11,
   "alokitobangladesh.com": 0,
-  "sorejominbarta.com": 9,
+  "sorejominbarta.com": 10,
   "khoborpatrabd.com": 3,
   "kalbela.com": 14,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 6,
+  "ajkalerkhobor.net": 7,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -32,12 +32,73 @@
  },
  "items": [
   {
+   "title": "তানজিন তিশার বিরুদ্ধে গ্রেপ্তারি পরোয়ানা",
+   "url": "https://www.ajkalerkhobor.net/news/211024",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/27/ak_1798366241.jpg",
+   "published": "2026-12-27T16:06:57+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "সানিয়া আফরিন জানালেন মাবরুর রশিদ বান্নাহর সঙ্গে বিচ্ছেদের খবর",
+   "url": "https://sorejominbarta.com/entertainment/article/1006223",
+   "source": "sorejominbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://sorejominbarta.com/news-share/1006223/5eb06e27edcfad9b.jpg",
+   "published": "2026-12-27T15:04:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিচ্ছেদ",
+    "বিয়ে"
+   ]
+  },
+  {
+   "title": "পাকিস্তানি অভিনেত্রীকে চুমু, আবার বিতর্কে উদিত নারায়ণ",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nRnN4V3luTE9LUnVHcld1R0ZTNUUxODZyU09oQWlGcVNmbUF2c1lsWEdvYlJ2UkgxYWxIT0hGZ0pFWFQtN2tsQVo3eUVKZjRGb1BOakE3VERRb3hnUXBZdDFBQkZDZVXSAXRBVV95cUxQbnZfc1ZDTWFUSVNlZGZnQk5rWFdUSVA0cC0yWE44TlVHa1dobF81OUpiWnRBYlBlZ1JZZm93MVRjU241dHNKV0x5Y2RlaEdUSVpPNEJqWm0xa2xXRzJKdFJhZmtIWnJielFpak1iREJkRVZmdA?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-27T15:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "অল ফোর্স অল আউট মুভ করবে: স্বরাষ্ট্রমন্ত্রী",
    "url": "https://www.ajkalerkhobor.net/news/211015",
    "source": "ajkalerkhobor.net",
    "category": "অন্যান্য",
    "image": "https://www.ajkalerkhobor.net/2026/12/27/ak_1798360300.jpg",
    "published": "2026-12-27T14:31:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালে সেরার দৌঁড়ে এগিয়ে ছিলেন কোন নায়িকারা?",
+   "url": "https://somoynews.com.bd/news/entertainment/c8f22e2f088a",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/5232222-1798381773.jpg",
+   "published": "2026-12-27T14:30:48+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -355,11 +416,11 @@
    "category": "বলিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/33-1798365772.jpg",
    "published": "2026-12-27T10:04:37+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "কিং",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": [
     "আলোচিত"
    ]
@@ -497,13 +558,14 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35452.webp",
    "published": "2026-12-27T14:01:34+06:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
+    "ajkalerkhobor.net",
     "ajkerpatrika.com",
     "prothomalo.com",
     "risingbd.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 5000,
    "mw": [
     "আলোচিত"
    ]
@@ -656,11 +718,11 @@
    "category": "বলিউড",
    "image": null,
    "published": "2026-12-27T07:10:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "কিং",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -1140,11 +1202,11 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.Fr7idCuWlBpm2DWv2c1EPQ&pid=News",
    "published": "2026-12-26T16:57:37+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "কিং",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": [
     "আলোচিত"
    ]
@@ -1267,11 +1329,11 @@
    "category": "বলিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/522-1798297140.jpg",
    "published": "2026-12-26T14:59:53+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "কিং",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": [
     "আলোচিত"
    ]
@@ -1711,7 +1773,7 @@
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982759546154_social.jpg",
    "published": "2026-12-26T15:04:00+06:00",
    "trending": true,
-   "trend_term": "6টি সাইটে",
+   "trend_term": "কিং · 6টি সাইটে",
    "also": [
     "bd-journal.com",
     "bd-pratidin.com",
@@ -1719,7 +1781,7 @@
     "dainikbangla.com.bd",
     "prothomalo.com"
    ],
-   "trend_score": 6000,
+   "trend_score": 6100,
    "mw": [
     "আলোচিত"
    ]
@@ -1783,7 +1845,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TblNIWjlSd1Q0cWpjbHRTcWdpRUh2WGJOM0JQWHhsb180TmFMWDRfQzRfZ09iMGg0SGdjTXc1Y0tnYUUtZlZQVTktdkNEcjJUWVlWMzQwcnZPVmF2aEhz0gFSQVVfeXFMT0tsWDVYWGhJWWFaeDEtaFoxMzYxVUFkMDdWR3pSQ3lYUnJWanRtM0JMelp0YWpZT0tsckFYZWJUVHZtUFJ5bm5fSUk1TERDOXlUQQ?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.jmU0FyMA5md1-ankUcfAAw&pid=News",
    "published": "2026-12-26T08:26:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1796,7 +1858,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wWl8wcjlJSjF3eFM4UWU2ZDd0VmxyMFptVG1weGhCazRqRWM1V0EydHVsa3ZRZGVienlTVFd3bWJYdlRIYmF3bnd0Mk11OTFaQ0FVY1UzenRkc1BwQjRV0gFSQVVfeXFMTnVVMlRTLUt1Sk1qRW40UGhtWWx0RWZxXzVZZGNFYUVJdmJya1VOUDJtQ19qVmdoMzFjZTVfQ3pzVjI4bEpOd3VNeGkxczZUYkktUQ?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.2LXaxrrZrO4yb6fyyhgG7Q&pid=News",
+   "image": null,
    "published": "2026-12-26T08:23:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -2658,11 +2720,11 @@
    "category": "অন্যান্য",
    "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/25/Mahiya-Mahi-pic-6b2e5039bf4a3.jpg",
    "published": "2026-12-25T17:09:23+06:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "গ্রেফতার",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 1000,
    "mw": [
     "আলোচিত"
    ]
@@ -2879,10 +2941,12 @@
    "category": "গান",
    "image": null,
    "published": "2026-12-25T08:29:19+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "prothomalo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
