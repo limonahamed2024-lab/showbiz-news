@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T19:34:47.572218+00:00",
+ "generated_at": "2026-12-27T20:31:19.118483+00:00",
  "date_bd": "2026-12-28",
  "per_site": {
   "risingbd.com": 19,
   "prothomalo.com": 25,
-  "bd-pratidin.com": 31,
+  "bd-pratidin.com": 33,
   "somoynews.com.bd": 23,
   "jamuna.tv": 1,
   "atnnewstv.com": 6,
@@ -100,6 +100,33 @@
    "mw": []
   },
   {
+   "title": "ক্ষুব্ধ নেহা ধুপিয়া",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcmxTTmZ1ZFhMcUtEel9kVm9hQm45QnY0ZU5Lb1FaTG8yQWxybVRwRmdWWjJOd0x1dmlIR2dhUVNnTEFLNWhpaGlRNnQwcGlGbjFHb1pIX09PYmtuUVBDREdMSVVwTVJleFpwMVJnbzRuTXc?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-27T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সভাপতি শাহীন সুমন, মহাসচিব অপূর্ব রানা",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ualNkR1NveDNQNGxkN2pyQ2NPd1VMVWpGUWRLdWVTYXhoWEd0SHBUYmlnNmw0ZGRfekp2YVVOMS1VNGZfR3VDRl9mUGx5VjdmVDZOclNQQ29HUnJQTlhQcXVoTmZJQ2ZDeDhZWmN4dEVRZWs?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-27T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "১৩ বছরের সংসার ভাঙল বান্নাহ-সানিয়ার",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WUnM3Z2lMREZxT3BNV2pQSy1hcnhCbkp6MmtWUUoxeWUyN0xJVHlUOE4zVlNRMFVMdEM3YmhnUkFscXV4WDlYcU1odTFES1JNdFdKOERhQjdZem5xNWFsLQ?oc=5",
    "source": "kalbela.com",
@@ -163,10 +190,10 @@
    "category": "অন্যান্য",
    "image": "https://sorejominbarta.com/news-share/1006223/5eb06e27edcfad9b.jpg",
    "published": "2026-12-27T15:04:11+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "টিভিতে আজকের খেলা",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": [
     "বিচ্ছেদ",
     "বিয়ে"
@@ -277,6 +304,7 @@
    "published": "2026-12-27T13:26:00+00:00",
    "trending": false,
    "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -426,16 +454,18 @@
    "mw": []
   },
   {
-   "title": "অভিনেত্রী ফারিনের অভিযোগ , জোরপূর্বক গর্ভপাত করানো হয়েছে",
+   "title": "ফারহানের বিরুদ্ধে মামলা, তিন বছর চুপ থাকার কারণ জানালেন ফারিন",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02S0lqZG1vWEUwUjNZNzVSQU5wQzhaSGtnQl9RRHR3VTdTVHVWOEJyTm5oS0NXU3BpWFRiQTBQRXBwcGpPcTllNkwzODJlMEZQLUExMkh2ei1IcWI2cF9GemxzTGHSAXJBVV95cUxNQmVydUlPVVdjUDRMZmRrWTBUUEdvY3AyTmh2eHN3VFlqVkF2MEpNWDVfdVZiUVJoa19VZm1BTkk3S282a1BuZmpDUFBxcnNKTXlWeGg0WTFBWFVfSDNmenV4eHk1a0txbGl3c0x3RjI0cmc?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.fwfy94UHNmB7oqockUMJ0g&pid=News",
+   "image": null,
    "published": "2026-12-27T11:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-journal.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
