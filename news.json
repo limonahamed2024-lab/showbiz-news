@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T03:46:05.934013+00:00",
+ "generated_at": "2026-12-27T04:46:10.243518+00:00",
  "date_bd": "2026-12-27",
  "per_site": {
   "risingbd.com": 20,
   "prothomalo.com": 28,
-  "bd-pratidin.com": 34,
+  "bd-pratidin.com": 35,
   "somoynews.com.bd": 16,
   "jamuna.tv": 2,
   "atnnewstv.com": 7,
@@ -31,6 +31,32 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "৮ বছরেও ফ্ল্যাট বুঝে পাননি অপু বিশ্বাস, রিহ্যাব মেলায় প্ল্যাটিনাম হোল্ডিংসকে হুঁশিয়ারি",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11VV9SSzdRbnNNNHdFQlJTT3NqOC0zOWwtcFNnX2hvX0dhYmFibTBuVWs2THBLT2Jub1BZUGdBUEIxNFlVN096ZF96TUNOaG1YSWlGcWJaMEdOZHFaVU54cw?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.WG_hRR6PNOSZZK--hWcDBw&pid=News",
+   "published": "2026-12-27T04:27:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "চার দশক পরও অমলিন ‘লাস্ট ক্রিসমাস’, তৃতীয়বার বড়দিনের সেরা গান",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vcVI3UHhnTFZHLUpJMGZLTXgtaWtZQlprbDQ4Y0NtOGRUSjA2cTk1ZWxPVWt5U3VXbktidEZrbDdGb19oRlRYai1oRE9jNUE4WTZhOXhtSV9vc015ZC13ZjVhT1J1T2h6dDlnRA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-27T04:14:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "ঢাকা আন্তর্জাতিক চলচ্চিত্র উৎসবে প্রতিযোগিতায় বাংলাদেশের ৭ সিনেমা",
    "url": "https://www.atnnewstv.com/details/34809",
@@ -113,19 +139,6 @@
    "mw": [
     "বিয়ে"
    ]
-  },
-  {
-   "title": "৮ বছরেও ফ্ল্যাট বুঝে পাননি অপু বিশ্বাস, রিহ্যাব মেলায় প্ল্যাটিনাম হোল্ডিংসকে হুঁশিয়ারি",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11VV9SSzdRbnNNNHdFQlJTT3NqOC0zOWwtcFNnX2hvX0dhYmFibTBuVWs2THBLT2Jub1BZUGdBUEIxNFlVN096ZF96TUNOaG1YSWlGcWJaMEdOZHFaVU54cw?oc=5",
-   "source": "kalbela.com",
-   "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.WG_hRR6PNOSZZK--hWcDBw&pid=News",
-   "published": "2026-12-26T20:54:09+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
   },
   {
    "title": "‘কিং’ নিয়ে ধর্মীয় বিতর্ক, বিশেষ বার্তায় নিজের অবস্থান জানালেন শাহরুখ খান",
@@ -1294,10 +1307,10 @@
    "mw": []
   },
   {
-   "title": "‘রাজ্য’ হারালেন শাকিব?",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SNjlyWl8zVDB4N2c1Um5ydk94YUpXTkxwa0dndGphcXZxbE1hNUIwQUYtZ2dvc2FINEhfZjZmdFI2eVYwV2dRdHdrMFhvXy1QeXlRQUVGamNFNFU2MnJrSllCQUJnNUhGak5PX3VmZ0FFSjA?oc=5",
+   "title": "স্ট্যালোনের গোপন কথা ফাঁস",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Rb3lmUkdObUpiV0x4Mk1QZHVaUzBKd0lyZGxqcGFGcnF3Skw0bHJPV1hYbmFMWElHdGtWcl85MUVpaUZwdU41TGMwMVZhS245a1EwdkFaMTNpT2hyNVNfY3NXaDF3QWFVcUM1UG5wcmxWd0k?oc=5",
    "source": "bd-pratidin.com",
-   "category": "ঢালিউড",
+   "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-25T18:00:00+00:00",
    "trending": false,
@@ -1307,10 +1320,10 @@
    "mw": []
   },
   {
-   "title": "স্ট্যালোনের গোপন কথা ফাঁস",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Rb3lmUkdObUpiV0x4Mk1QZHVaUzBKd0lyZGxqcGFGcnF3Skw0bHJPV1hYbmFMWElHdGtWcl85MUVpaUZwdU41TGMwMVZhS245a1EwdkFaMTNpT2hyNVNfY3NXaDF3QWFVcUM1UG5wcmxWd0k?oc=5",
+   "title": "‘রাজ্য’ হারালেন শাকিব?",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SNjlyWl8zVDB4N2c1Um5ydk94YUpXTkxwa0dndGphcXZxbE1hNUIwQUYtZ2dvc2FINEhfZjZmdFI2eVYwV2dRdHdrMFhvXy1QeXlRQUVGamNFNFU2MnJrSllCQUJnNUhGak5PX3VmZ0FFSjA?oc=5",
    "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
+   "category": "ঢালিউড",
    "image": null,
    "published": "2026-12-25T18:00:00+00:00",
    "trending": false,
@@ -2171,7 +2184,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OZTBiVTlHQjZaazh0NHl6Z1luUDRGbDhBZ09wNnZ3NXN5MTBzX3RacXBHQlpPU0JvOWY4RlZyWVotZ0F2ZTdkaEJLTVlVOHo3dFFhMGxNOHFZQzl5cmFyd1ZsN08?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.sSO0Ov-D0Fo8nZdmksMONg&pid=News",
    "published": "2026-12-25T05:14:31+00:00",
    "trending": false,
    "trend_term": null,
