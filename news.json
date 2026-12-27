@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T04:46:10.243518+00:00",
+ "generated_at": "2026-12-27T05:41:16.664392+00:00",
  "date_bd": "2026-12-27",
  "per_site": {
   "risingbd.com": 20,
-  "prothomalo.com": 28,
+  "prothomalo.com": 29,
   "bd-pratidin.com": 35,
-  "somoynews.com.bd": 16,
+  "somoynews.com.bd": 19,
   "jamuna.tv": 2,
   "atnnewstv.com": 7,
   "arthoniteerkagoj.com": 0,
@@ -20,7 +20,7 @@
   "kalbela.com": 13,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 4,
+  "ajkalerkhobor.net": 8,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,59 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "বাংলাদেশ চলচ্চিত্র পরিচালক সমিতির সভাপতি শাহীন সুমন, মহাসচিব অপূর্ব রানা",
+   "url": "https://somoynews.com.bd/news/entertainment/4739b2f1f829",
+   "source": "somoynews.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/211-1798348714.jpg",
+   "published": "2026-12-27T05:20:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাকিব, নিশো থেকে সাবিলা, বছরজুড়ে আলোচনায় ছিলেন যে ১০ তারকা",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpR0NlWGJHOF9BZFA0dGllaHhzY3JLcDVmMDY3ZDN4bVNRSVdvOHVYdUJoZkRXaXZlYUJFMlpjTVVmZFRRaFpwc2lvZlQzLVJPbEp3MDJpbXpNX3NLZkNMSzRpNmRZeTM0SlEyTEI1VdIBfEFVX3lxTE5fUE9sTV9HNzI3NldOMDFPWnM0YjVBLUxZQWJWS0lEYUhUc0t1dGx2TmlKdVlEdlJBbzJFdFdQTTkyTm4wclZXZmp6UzcteXdua2dRbDdWUmVSeE5KU1lhYnVtbjdIeVRtY0JFb05qMExPS0JaY24tcTZLRjA?oc=5",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-27T05:04:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মধুচন্দ্রিমায় অস্ট্রিয়া গেলেন মিমি চক্রবর্তী",
+   "url": "https://somoynews.com.bd/news/entertainment/2fdce4a0cffd",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/42-1798347557.jpg",
+   "published": "2026-12-27T04:59:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "দিনে একটি বই শেষ করেন অনন্যা পাণ্ডে",
+   "url": "https://somoynews.com.bd/news/entertainment/a6d0af5b4e10",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/55-1798346678.jpg",
+   "published": "2026-12-27T04:45:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "৮ বছরেও ফ্ল্যাট বুঝে পাননি অপু বিশ্বাস, রিহ্যাব মেলায় প্ল্যাটিনাম হোল্ডিংসকে হুঁশিয়ারি",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11VV9SSzdRbnNNNHdFQlJTT3NqOC0zOWwtcFNnX2hvX0dhYmFibTBuVWs2THBLT2Jub1BZUGdBUEIxNFlVN096ZF96TUNOaG1YSWlGcWJaMEdOZHFaVU54cw?oc=5",
@@ -141,7 +194,7 @@
    ]
   },
   {
-   "title": "‘কিং’ নিয়ে ধর্মীয় বিতর্ক, বিশেষ বার্তায় নিজের অবস্থান জানালেন শাহরুখ খান",
+   "title": "ধর্মীয় অনুভূতিতে আঘাতের অভিযোগ, ‘কিং’ থেকে দৃশ্য বাদ দিয়ে শাহরুখের বার্তা",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOZndpSnJINHNmbGMyZG5zRWNKaVp4RWVwbEtZaDJkdEt5Wm4xNW5yNEJmWXhpN0hSQXBrOFB5MkF2bHdfMk5yVW1lcW0xdzVGQkRFc2w2ckNQeU1yRmxuS1NIVENOM2dGTnJhN2Z30gF7QVVfeXFMTVR4Z3lRb1RpUUN1SU1ya0dHZTJfQTU0WmZmaDJyRzZQVHYyVVUtaExTVWNoM2daUUkyaTJ3elM5cWxLLUlNd0RBUkR3YUY5Yjg1UzhhYV9aTHk3YmlKSHg5MXF6VEdqeGFOVUZFWVJlN3kzbjBoWEtBVmVR?oc=5",
    "source": "prothomalo.com",
    "category": "বলিউড",
@@ -149,6 +202,7 @@
    "published": "2026-12-26T19:35:58+00:00",
    "trending": false,
    "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": [
@@ -366,12 +420,13 @@
    "image": "https://www.bing.com/th?id=ONUT.evfGTHAnqqfJ81Wfisf6Qw&pid=News",
    "published": "2026-12-26T15:17:00+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "bd-journal.com",
-    "bd-pratidin.com"
+    "bd-pratidin.com",
+    "somoynews.com.bd"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -424,6 +479,19 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-26T14:34:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কুষ্টিয়ায় বাসের ধাক্কায় বাইসাইকেল-ভ্যানে থাকা ৪ আরোহী নিহত",
+   "url": "https://www.ajkalerkhobor.net/news/210968",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/26/ak_1798274748.jpg",
+   "published": "2026-12-26T14:30:39+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -610,6 +678,45 @@
    ]
   },
   {
+   "title": "৩১ ক্রীড়াবিদ ও সংগঠককে জাতীয় ক্রীড়া পুরস্কার প্রদান",
+   "url": "https://www.ajkalerkhobor.net/news/210955",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/26/ak_1798263957.jpg",
+   "published": "2026-12-26T11:43:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "জাতীয় ক্রীড়া পুরস্কার বিতরণ অনুষ্ঠানে প্রধানমন্ত্রী",
+   "url": "https://www.ajkalerkhobor.net/news/210953",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/26/ak_1798263275.jpg",
+   "published": "2026-12-26T11:33:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ফরিদপুরে বিএনপি কার্যালয়ে আগুন, সড়ক অবরোধ",
+   "url": "https://www.ajkalerkhobor.net/news/210952",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/26/ak_1798263063.jpg",
+   "published": "2026-12-26T11:28:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "২০২৬-এ ঢালিউডে রাজত্ব করেছেন কোন নায়ক?",
    "url": "https://somoynews.com.bd/news/entertainment/7976fcbd443f",
    "source": "somoynews.com.bd",
@@ -670,7 +777,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MmE0ZVc0Sm5RWWlsUTl1dk1vcVVvUlBiUVpTbEwwUFBQZi1STnhVa2pQX0R4ajZDcXMxZ1dJWTBXVVoxSWdLZkNOcW0za0FGNUJ1azdGNHg2aFBSaWJrZC1YMTRtMUZIMERyUDln0gF7QVVfeXFMT3IyaEh0UUpiTG1zQkY2Rm94VVRnaEw5c0lnM2JzMTAtVnE3UmJ6YldNbWdKU0Q1ZlNaZGtJc2xaRllyR1ZRLUlWeV8zc1FSRnNRMWMtY0YxNmJHWlBlVW1lc0JwM3NFbTkwR2loOHQ5dGZxVlV3ZFc3LTNR?oc=5",
    "source": "prothomalo.com",
    "category": "গান",
-   "image": "https://www.bing.com/th?id=ONUT.O2f625YC4Ci3krkpUQ3Dig&pid=News",
+   "image": null,
    "published": "2026-12-26T10:30:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -784,13 +891,14 @@
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17982759546154_social.jpg",
    "published": "2026-12-26T15:04:00+06:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
     "bd-pratidin.com",
     "dailyinqilab.com",
-    "dainikbangla.com.bd"
+    "dainikbangla.com.bd",
+    "prothomalo.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 5000,
    "mw": [
     "আলোচিত"
    ]
@@ -1255,6 +1363,19 @@
    "mw": []
   },
   {
+   "title": "৬ ঘণ্টা পর উত্তরাঞ্চলের সঙ্গে সারাদেশের রেল চলাচল স্বাভাবিক",
+   "url": "https://www.ajkalerkhobor.net/news/210949",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/25/ak_1798221387.jpg",
+   "published": "2026-12-25T23:55:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "ভিকি জাহেদের ওয়েব সিরিজ প্রাণভোমরা",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PUl9GY0o5S1E3OEtVcTRFdEhWZEc2MDg1VjVqUUJJQzFKUVg4TzhPZEVlMTY2eGVDdExrNVMzcy11c0h0X0tyNW01WjBqRFhQZzhvU1NLTVVwU3pDVlAtUHBhX3FKaW8?oc=5",
    "source": "dailyinqilab.com",
@@ -1511,6 +1632,19 @@
     "jugantor.com"
    ],
    "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "রবিবার কলকাতা থেকে বাংলাদেশে ফেরার পরিকল্পনা হাসিনার, প্রস্তুত বিকল্প পথও",
+   "url": "https://www.ajkalerkhobor.net/news/210942",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/25/ak_1798187085.jpg",
+   "published": "2026-12-25T14:23:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
