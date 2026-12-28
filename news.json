@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T21:35:09.404713+00:00",
+ "generated_at": "2026-12-28T22:37:03.472474+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
-  "risingbd.com": 15,
+  "risingbd.com": 14,
   "prothomalo.com": 24,
   "bd-pratidin.com": 31,
   "somoynews.com.bd": 18,
   "jamuna.tv": 0,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 7,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 6,
   "sangbad.net": 11,
@@ -20,7 +20,7 @@
   "kalbela.com": 5,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 10,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -790,8 +790,8 @@
    "mw": []
   },
   {
-   "title": "‘অনেকে বলছিলেন পালিয়ে থাকো’",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWHZmcnlBS1E0b3AyMXlGc2gwUjdlcGNYdVNwbkprYVFqNEhuX0VMQkxCOE43ZU5pZm9EUkc2N1pMWEc5V0EzWm1GSV9ZQVBFYzhzNmJYWVcwYjVSX3dXMkVpN2s?oc=5",
+   "title": "‘অনেকে বলছিলেন পালিয়ে থাকো’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWHZmcnlBS1E0b3AyMXlGc2gwUjdlcGNYdVNwbkprYVFqNEhuX0VMQkxCOE43ZU5pZm9EUkc2N1pMWEc5V0EzWm1GSV9ZQVBFYzhzNmJYWVcwYjVSX3dXMkVpN2vSAXJBVV95cUxOdllXNThGdTZHeEJqem9pWUwzbVgxZnBBOTFzdG1UZjBwMnN3bjZQemZQbVJJZ0g3dW1SOGFlN08yTTVzR3NQV1hZdUdWTWRsbUpRb3BxNkFfdW9lS1k1UVIxaF9QZ1EzclFjdXBqdkVreGc?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
@@ -803,8 +803,8 @@
    "mw": []
   },
   {
-   "title": "‘অনেকে বলছিলেন পালিয়ে থাকো’",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWHZmcnlBS1E0b3AyMXlGc2gwUjdlcGNYdVNwbkprYVFqNEhuX0VMQkxCOE43ZU5pZm9EUkc2N1pMWEc5V0EzWm1GSV9ZQVBFYzhzNmJYWVcwYjVSX3dXMkVpN2vSAXJBVV95cUxOdllXNThGdTZHeEJqem9pWUwzbVgxZnBBOTFzdG1UZjBwMnN3bjZQemZQbVJJZ0g3dW1SOGFlN08yTTVzR3NQV1hZdUdWTWRsbUpRb3BxNkFfdW9lS1k1UVIxaF9QZ1EzclFjdXBqdkVreGc?oc=5",
+   "title": "‘অনেকে বলছিলেন পালিয়ে থাকো’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWHZmcnlBS1E0b3AyMXlGc2gwUjdlcGNYdVNwbkprYVFqNEhuX0VMQkxCOE43ZU5pZm9EUkc2N1pMWEc5V0EzWm1GSV9ZQVBFYzhzNmJYWVcwYjVSX3dXMkVpN2s?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
@@ -2350,19 +2350,6 @@
    "mw": []
   },
   {
-   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "বলিউড",
-   "image": null,
-   "published": "2026-12-26T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "১৮ বছর পর জেনেলিয়া",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SaVZEQTA2V0taWk90UGZWYk01MlVhclVLMGNDZm11SGlKSUNyZGdvd2VxQVlWa0lyV2xqTnBhOEUyZ0ZPRi1FRzBwUnlCU1BkZEJYNFVsa3JZaFRzcEc3elpHTGR5VWlSZU9RU3FHMkw1U1E?oc=5",
    "source": "bd-pratidin.com",
@@ -2380,6 +2367,19 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82bjhST0JZWldZamhLQlY3LTluV2liMTRBNk5wMUJuOGRkTngxRGphNlV2TlUtNFpmSlVySnVwOUlKRFZNcEhWaXdGLUgwbzlyT2VVN3QyR0l0bkIzYWN1Sm5uaE9WVHRPR1NpbnhoQ04zLWM?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-26T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
    "image": null,
    "published": "2026-12-26T18:00:00+00:00",
    "trending": false,
