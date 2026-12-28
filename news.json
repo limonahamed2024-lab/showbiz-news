@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:44:47.659200+00:00",
+ "generated_at": "2026-12-28T19:46:01.655955+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
   "risingbd.com": 15,
@@ -783,6 +783,19 @@
    "category": "ঢালিউড",
    "image": "https://www.bing.com/th?id=ONUT.t98UmiBEG3v3k_jP57BKsg&pid=News",
    "published": "2026-12-28T06:31:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘অনেকে বলছিলেন পালিয়ে থাকো’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWHZmcnlBS1E0b3AyMXlGc2gwUjdlcGNYdVNwbkprYVFqNEhuX0VMQkxCOE43ZU5pZm9EUkc2N1pMWEc5V0EzWm1GSV9ZQVBFYzhzNmJYWVcwYjVSX3dXMkVpN2s?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-28T06:30:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1905,7 +1918,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VTkEwNmh6SjQxMDFBQUZ3UDdiVUg3UEZYQUU4eFdjSTJhNnhvSnlRSGxmVWZQZGF2akVyTmhKa1Ftbm9ndFNtREJ3d1phQk95V0k0UHBiUGxDZVZjVmpvRFFoT1R5Zw?oc=5",
    "source": "dailyinqilab.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.yuzxuEnrMMT0R2v6SCP0Gg&pid=News",
    "published": "2026-12-27T07:29:28+00:00",
    "trending": false,
    "trend_term": null,
