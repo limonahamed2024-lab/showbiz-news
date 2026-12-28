@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28T10:50:28.493596+00:00",
+ "generated_at": "2026-12-28T11:45:37.560333+00:00",
  "date_bd": "2026-12-28",
  "per_site": {
-  "risingbd.com": 23,
-  "prothomalo.com": 31,
+  "risingbd.com": 24,
+  "prothomalo.com": 32,
   "bd-pratidin.com": 40,
-  "somoynews.com.bd": 26,
-  "jamuna.tv": 1,
+  "somoynews.com.bd": 28,
+  "jamuna.tv": 2,
   "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
-  "sangbad.net": 16,
+  "sangbad.net": 17,
   "manobkantha.com.bd": 4,
   "suprobhat.com": 0,
   "bd-journal.com": 11,
@@ -20,17 +20,59 @@
   "kalbela.com": 4,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 7,
+  "ajkalerkhobor.net": 9,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 1,
   "bd-bulletin.com": 5,
-  "ajkerpatrika.com": 13,
+  "ajkerpatrika.com": 14,
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "পেট্রাপোলে ইমিগ্রেশন সেন্টারের দিকে নেওয়া হচ্ছে শেখ হাসিনাকে",
+   "url": "https://www.ajkalerkhobor.net/news/211075",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/28/ak_1798439616.jpg",
+   "published": "2026-12-28T12:33:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পুলিশের ওপর হামলা বরদাশত করা হবে না : আইজিপি",
+   "url": "https://www.ajkalerkhobor.net/news/211074",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/28/ak_1798439396.jpg",
+   "published": "2026-12-28T12:26:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাড়ি কাণ্ড: আত্মসমর্পণের পর জামিন পেলেন তানজিন তিশা",
+   "url": "https://www.ajkerpatrika.com/entertainment/television/ajp7lck5tl5p2",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/original_images/TANJIN-TISHA.jpg",
+   "published": "2026-12-28T11:37:47.742516+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
   {
    "title": "সর্বদলীয় বৈঠকে যোগ দিতে যমুনায় প্রধানমন্ত্রী",
    "url": "https://www.ajkalerkhobor.net/news/211070",
@@ -51,6 +93,98 @@
    "category": "অন্যান্য",
    "image": "https://www.ajkalerkhobor.net/2026/12/28/ak_1798435308.jpg",
    "published": "2026-12-28T11:20:25+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘মাগুরার ফুল’ গানের জন্য সেরা গীতিকারের পুরস্কার পেলেন মাহবুবুল খালিদ",
+   "url": "https://somoynews.com.bd/news/entertainment/d99e9e01e70a",
+   "source": "somoynews.com.bd",
+   "category": "গান",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/78-1798456534.jpg",
+   "published": "2026-12-28T11:17:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "আদালতে আত্মসমর্পণ করে জামিন পেলেন তানজিন তিশা",
+   "url": "https://sangbad.net/news/26928/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17984567038435_social.jpg",
+   "published": "2026-12-28T17:15:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "এক শীতের সন্ধ্যায় খবর এল, হ্যাপি আর নেই...",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56QXhIc01ZMUF3bjBQNmpBdmQ2NFRLanhqSHVnT3dSZnlaWUFaSGtLV0ZuS2VQdGlZRFhWS3VJdUt6cG1iY1ZFa3F1b2pTdUdIMmJGRlB0MEFnS1lkdlZNOGRGSW1WR1HSAXRBVV95cUxOWlNsaWtvZkFSZ21pVWQzY3F3T2JNZlhaOVp0Y2RJMTJJWkxnNWw4aGhHdU1fcU11VE5qbi1nRm5GSUdCdUhDUDJIN0dlQUYyX1lUcHRZZFFtbmhjQjFtTjhHMzNjWVNLdlgwOE9zYlNGZWhEeA?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-28T11:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "তানজিন তিশার বিরুদ্ধে গ্রেফতারি পরোয়ানা, মঞ্চে কাঁদলেন অভিনেত্রী",
+   "url": "https://somoynews.com.bd/news/entertainment/0a834d4a0047",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/255-1798455296.jpg",
+   "published": "2026-12-28T10:57:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "আদালতে হাজির হয়ে জামিন পেলেন তিশা",
+   "url": "https://www.jamuna.tv/entertainment/670513",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/28/cc-6b324023aa1ef.jpg",
+   "published": "2026-12-28T16:55:31+06:00",
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "ajkerpatrika.com",
+    "sangbad.net"
+   ],
+   "trend_score": 3000,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "সেরাটা আসা এখনো বাকি—কী বার্তা দিলেন শাকিব খান?",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lcDBOWFFJaGdwUUI0T3pKUnNfMXo4OUt6alNBV2NNTHdrZV85dVhXLXhWMzJhbVM1d2ZhTDBIZFNROWJtdmFBbzhpZU5IR1pxWXpDWlFscG1vNDZnT01Z0gFSQVVfeXFMTU5QZHlVOXlQTG1TSDluQU9GQVAzelJUV2Y0cU1WamV0eXdwaFNxWHFYZHVTbV9wZWsxSGdSY2Y2LV92VTVrdUpWQW1SQnd5NmhQQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-28T10:54:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -294,12 +428,13 @@
    "image": null,
    "published": "2026-12-28T07:20:00+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "atnnewstv.com",
-    "dainikbangla.com.bd"
+    "dainikbangla.com.bd",
+    "somoynews.com.bd"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -532,10 +667,10 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.ihAAlFrxNO5Owso3a2kbMQ&pid=News",
    "published": "2026-12-28T03:45:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "বিনোদন",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -560,10 +695,10 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/PAKISTANI-INDUSTRY1-copy-82f32f.og-image-overlay-4d80b5.jpg",
    "published": "2026-12-28T03:09:42.461504+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "বিনোদন",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -1421,14 +1556,15 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35452.webp",
    "published": "2026-12-27T14:01:34+06:00",
    "trending": true,
-   "trend_term": "5টি সাইটে",
+   "trend_term": "6টি সাইটে",
    "also": [
     "ajkalerkhobor.net",
     "ajkerpatrika.com",
     "prothomalo.com",
-    "risingbd.com"
+    "risingbd.com",
+    "somoynews.com.bd"
    ],
-   "trend_score": 5000,
+   "trend_score": 6000,
    "mw": [
     "আলোচিত"
    ]
@@ -1937,6 +2073,19 @@
    "mw": []
   },
   {
+   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-26T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "১৮ বছর পর জেনেলিয়া",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SaVZEQTA2V0taWk90UGZWYk01MlVhclVLMGNDZm11SGlKSUNyZGdvd2VxQVlWa0lyV2xqTnBhOEUyZ0ZPRi1FRzBwUnlCU1BkZEJYNFVsa3JZaFRzcEc3elpHTGR5VWlSZU9RU3FHMkw1U1E?oc=5",
    "source": "bd-pratidin.com",
@@ -1954,19 +2103,6 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82bjhST0JZWldZamhLQlY3LTluV2liMTRBNk5wMUJuOGRkTngxRGphNlV2TlUtNFpmSlVySnVwOUlKRFZNcEhWaXdGLUgwbzlyT2VVN3QyR0l0bkIzYWN1Sm5uaE9WVHRPR1NpbnhoQ04zLWM?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-26T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "বলিউড",
    "image": null,
    "published": "2026-12-26T18:00:00+00:00",
    "trending": false,
@@ -2747,7 +2883,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wWl8wcjlJSjF3eFM4UWU2ZDd0VmxyMFptVG1weGhCazRqRWM1V0EydHVsa3ZRZGVienlTVFd3bWJYdlRIYmF3bnd0Mk11OTFaQ0FVY1UzenRkc1BwQjRV0gFSQVVfeXFMTnVVMlRTLUt1Sk1qRW40UGhtWWx0RWZxXzVZZGNFYUVJdmJya1VOUDJtQ19qVmdoMzFjZTVfQ3pzVjI4bEpOd3VNeGkxczZUYkktUQ?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.2LXaxrrZrO4yb6fyyhgG7Q&pid=News",
+   "image": null,
    "published": "2026-12-26T08:23:00+00:00",
    "trending": true,
    "trend_term": "2টি সাইটে",
