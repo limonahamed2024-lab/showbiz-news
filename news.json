@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:37:03.472474+00:00",
+ "generated_at": "2026-12-28T23:37:04.442061+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
   "risingbd.com": 14,
@@ -10,7 +10,7 @@
   "atnnewstv.com": 7,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 6,
-  "sangbad.net": 11,
+  "sangbad.net": 12,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
   "bd-journal.com": 6,
@@ -31,6 +31,22 @@
   "dainikbangla.com.bd": 11
  },
  "items": [
+  {
+   "title": "আদালতে আত্মসমর্পণ করে জামিন পেলেন তানজিন তিশা",
+   "url": "https://sangbad.net/news/26928/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17984567038435_social.jpg",
+   "published": "2026-12-29T05:15:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
   {
    "title": "‘আমলনামা’র জয়জয়কার, পুরস্কার পেলেন জয়া থেকে তটিনী, আর কারা",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05NkIzVDlueG5ybVNOQWcyYmExcVlSUmpDYnBTS1doZVRxd05qamxMbGYzbHRzMHBQbWo4dE1BcXVyU3g3LWtjYkJhTTY5VXYwN093S1lIQ25tZUJzSnZlbmRGRmd0QdIBc0FVX3lxTE4teVNmcWpYV3RvMUdka3g3eDlORGxrOThoMTJFZG0zVGRfeFVlUS1aeUZ1Z2NjQmlDYXpNcThrbk1OYS1hOEtfOTNtcVpxdzc1V1laUDdPY3VuNk9LSnU2b0tscHpZcnNhYmdjU3dwVGIyUk0?oc=5",
@@ -445,15 +461,16 @@
    "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/28/cc-6b324023aa1ef.jpg",
    "published": "2026-12-28T16:55:31+06:00",
    "trending": true,
-   "trend_term": "6টি সাইটে",
+   "trend_term": "7টি সাইটে",
    "also": [
     "ajkerpatrika.com",
     "bd-pratidin.com",
     "dailyinqilab.com",
     "kalbela.com",
-    "risingbd.com"
+    "risingbd.com",
+    "sangbad.net"
    ],
-   "trend_score": 6000,
+   "trend_score": 7000,
    "mw": [
     "আলোচিত"
    ]
@@ -1630,7 +1647,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zNEJlUnB2d3dkcmk5ZWJjRXlXNlczVFpqTG5TWnlaeDdzQUh4T2hfZU9qNjFKSFlaZS1ZdXlVajNEOWE5UU1PSGdTYjhyVUVOX0hWZzdBenFOeXJyVzVv0gFSQVVfeXFMTlBqNlFodlRpcnlUS2xfRmhRNWs5Q3lDN21RaUFQdmc2UmI0RGNPaHJzVEwtZGNPemtCYlVDRmJuaTNHcGN1WlZ0X0xjTHZrNGlMdw?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.prngzbIceQb79dD64jeBLw&pid=News",
+   "image": "https://www.bing.com/th?id=ONUT.iXtkvihE9u6Pw9poziPahQ&pid=News",
    "published": "2026-12-27T10:46:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1918,7 +1935,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VTkEwNmh6SjQxMDFBQUZ3UDdiVUg3UEZYQUU4eFdjSTJhNnhvSnlRSGxmVWZQZGF2akVyTmhKa1Ftbm9ndFNtREJ3d1phQk95V0k0UHBiUGxDZVZjVmpvRFFoT1R5Zw?oc=5",
    "source": "dailyinqilab.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.yuzxuEnrMMT0R2v6SCP0Gg&pid=News",
    "published": "2026-12-27T07:29:28+00:00",
    "trending": false,
    "trend_term": null,
