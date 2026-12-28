@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28T09:55:54.644450+00:00",
+ "generated_at": "2026-12-28T10:50:28.493596+00:00",
  "date_bd": "2026-12-28",
  "per_site": {
   "risingbd.com": 23,
   "prothomalo.com": 31,
-  "bd-pratidin.com": 39,
+  "bd-pratidin.com": 40,
   "somoynews.com.bd": 26,
   "jamuna.tv": 1,
   "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
-  "sangbad.net": 15,
+  "sangbad.net": 16,
   "manobkantha.com.bd": 4,
   "suprobhat.com": 0,
   "bd-journal.com": 11,
@@ -20,7 +20,7 @@
   "kalbela.com": 4,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 5,
+  "ajkalerkhobor.net": 7,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -28,12 +28,68 @@
   "bangladesherkhabor.net": 1,
   "bd-bulletin.com": 5,
   "ajkerpatrika.com": 13,
-  "dainikbangla.com.bd": 10
+  "dainikbangla.com.bd": 15
  },
  "items": [
   {
+   "title": "সর্বদলীয় বৈঠকে যোগ দিতে যমুনায় প্রধানমন্ত্রী",
+   "url": "https://www.ajkalerkhobor.net/news/211070",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/28/ak_1798435456.jpg",
+   "published": "2026-12-28T11:23:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বেনাপোলে দফায় দফায় আইনশৃঙ্খলা বাহিনীর মহড়া, সাঁজোয়া যান প্রস্তুত",
+   "url": "https://www.ajkalerkhobor.net/news/211069",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/28/ak_1798435308.jpg",
+   "published": "2026-12-28T11:20:25+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "দুই দফা রিমান্ড শেষে কারাগারে মাহিয়া মাহি",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CRmpQa1VXUlNmcXdEbWQxbmVJVzhwaHAyWkhpLVc4cFV5TktaRDhvSnpyd0hLM01yZXkxS3Fxc095RVpNMHlJcHNOU0ktd2w5NnNQbDBucXQ4WkxsVktZWkJ4akROX3ptVDlCRA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-28T10:37:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিতর্কের মাঝেও ‘কিং’-এর ঝোড়ো আয়",
+   "url": "https://sangbad.net/news/26908/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17984522961277_social.jpg",
+   "published": "2026-12-28T16:04:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "২০ ছবিতে মিমির হানিমুন",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ESnNDTWtGal9tQnZWYTg4dTEzdktCSTBBM3NmU0Z4SDZQd0JGMU91aVMwZXA3bDRKc0xZRzY5dzU4dXRxRGd1dE5BVXhiSnpMQkJTbEFCUENjQVFpMFdpNDlxYUpfN1R3ZGRFQVJB0gF7QVVfeXFMUG0wREhVSU95clFoR3c5WDJiSmp4UEFUS2dkeFQwUmV6LXRXQnhkb2xTcEoyU0Q2SVd5S2xFZllmRjBuTlMydHpSV0FsUjhkLTdaQUFRYVVYeDhpT0FhdXlrcW9WYXVYclZRQlV4bUthbFR0Z2RDaHMwRG9N?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ESnNDTWtGal9tQnZWYTg4dTEzdktCSTBBM3NmU0Z4SDZQd0JGMU91aVMwZXA3bDRKc0xZRzY5dzU4dXRxRGd1dE5BVXhiSnpMQkJTbEFCUENjQVFpMFdpNDlxYUpfN1R3ZGRFQVJB?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.-jCF83Ra22Ddi_gWqwritA&pid=News",
@@ -51,10 +107,12 @@
    "category": "অন্যান্য",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17984497678696_social.jpg",
    "published": "2026-12-28T15:22:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-pratidin.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
@@ -236,11 +294,12 @@
    "image": null,
    "published": "2026-12-28T07:20:00+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
-    "atnnewstv.com"
+    "atnnewstv.com",
+    "dainikbangla.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -250,10 +309,12 @@
    "category": "অন্যান্য",
    "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/28/resize-600x315x1x0-image-18676-1798441560.webp",
    "published": "2026-12-28T13:06:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
@@ -456,10 +517,12 @@
    "category": "অন্যান্য",
    "image": "https://www.atnnewstv.com/assets/img/news/35489.webp",
    "published": "2026-12-28T09:53:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -650,6 +713,20 @@
    "mw": []
   },
   {
+   "title": "দর্শকপ্রিয়তার শীর্ষে ধারাবাহিক নাটক ‘ফিরে আসার গল্প’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92152",
+   "source": "dainikbangla.com.bd",
+   "category": "টেলিভিশন",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_7_1.%5B19%5D.jpg",
+   "published": "2026-12-28T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "সভাপতি শাহীন সুমন, মহাসচিব অপূর্ব রানা",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ualNkR1NveDNQNGxkN2pyQ2NPd1VMVWpGUWRLdWVTYXhoWEd0SHBUYmlnNmw0ZGRfekp2YVVOMS1VNGZfR3VDRl9mUGx5VjdmVDZOclNQQ29HUnJQTlhQcXVoTmZJQ2ZDeDhZWmN4dEVRZWs?oc=5",
    "source": "bd-pratidin.com",
@@ -669,6 +746,66 @@
    "source": "khoborpatrabd.com",
    "category": "বলিউড",
    "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/bino-12.jpg",
+   "published": "2026-12-28T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ঈদে আসছে তারকাবহুল ড্রামা সিরিজ ‘কবুল’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92157",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_3_1.%5B30%5D.jpg",
+   "published": "2026-12-28T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'লাপাত্তা' ওয়েবফিল্মে 'লায়লা' হয়ে আসছেন নুসরাত ফারিয়া",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92156",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_2_1.%5B34%5D.jpg",
+   "published": "2026-12-28T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অপ্রতিরোধ্য ‘কিং’, চার দিনে আয় ৩২৭ কোটি রুপি",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92155",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_1_1.%5B37%5D.jpg",
+   "published": "2026-12-28T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সিজেএফবি অ্যাওয়ার্ডে সেরা গীতিকারের পুরস্কার পেলেন মাহবুবুল খালিদ",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92154",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_1.%5B31%5D.jpg",
    "published": "2026-12-28T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
@@ -925,10 +1062,12 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.NDQn6j66raW9FtvL63OwSw&pid=News",
    "published": "2026-12-27T12:44:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "sangbad.net"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -990,10 +1129,12 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.BxU5FrFmkbi5IwY0aHJBVw&pid=News",
    "published": "2026-12-27T11:43:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1017,10 +1158,10 @@
    "category": "অন্যান্য",
    "image": "https://www.ajkalerkhobor.net/2026/12/27/ak_1798348267.jpg",
    "published": "2026-12-27T11:10:08+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "বৈঠক",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1796,19 +1937,6 @@
    "mw": []
   },
   {
-   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "বলিউড",
-   "image": null,
-   "published": "2026-12-26T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "১৮ বছর পর জেনেলিয়া",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SaVZEQTA2V0taWk90UGZWYk01MlVhclVLMGNDZm11SGlKSUNyZGdvd2VxQVlWa0lyV2xqTnBhOEUyZ0ZPRi1FRzBwUnlCU1BkZEJYNFVsa3JZaFRzcEc3elpHTGR5VWlSZU9RU3FHMkw1U1E?oc=5",
    "source": "bd-pratidin.com",
@@ -1835,11 +1963,24 @@
    "mw": []
   },
   {
+   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-26T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "২০২৭ সালের মে মাসে মুক্তি পাচ্ছে সালমান খানের নতুন ছবি ‘মনস্টার’",
    "url": "https://www.dainikbangla.com.bd/entertainment/92099",
    "source": "dainikbangla.com.bd",
    "category": "বলিউড",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_3_1.%5B26%5D.jpg",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_3_1.%5B26%5D.jpg",
    "published": "2026-12-27T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
@@ -2082,7 +2223,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mQzVWYXF4c2d2WEJoaFFpTmpSRTR2d2EzN3JxeWVOTzBFNFN0VFh1bUxXbzVxbHQxa0hzZEZpZVFBc1BURktmYzBic3F1VzQ4em9qbVBhYXdOc2t4dGxJ0gFSQVVfeXFMT2hRVzRydEF4cnc0SzdYcTJSMTR4czl0VjZyYTQ0a3pZdGJMcDJEQlVteGRWclJrcUhSRlp4ZW80clZwSGJqbVB4TGpaWV92OTBGQQ?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.Ng4URTol4h0ZfK5lnp1sCA&pid=News",
+   "image": null,
    "published": "2026-12-26T14:40:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -2606,7 +2747,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wWl8wcjlJSjF3eFM4UWU2ZDd0VmxyMFptVG1weGhCazRqRWM1V0EydHVsa3ZRZGVienlTVFd3bWJYdlRIYmF3bnd0Mk11OTFaQ0FVY1UzenRkc1BwQjRV0gFSQVVfeXFMTnVVMlRTLUt1Sk1qRW40UGhtWWx0RWZxXzVZZGNFYUVJdmJya1VOUDJtQ19qVmdoMzFjZTVfQ3pzVjI4bEpOd3VNeGkxczZUYkktUQ?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.2LXaxrrZrO4yb6fyyhgG7Q&pid=News",
    "published": "2026-12-26T08:23:00+00:00",
    "trending": true,
    "trend_term": "2টি সাইটে",
