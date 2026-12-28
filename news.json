@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28T15:46:58.315041+00:00",
+ "generated_at": "2026-12-28T16:48:34.994850+00:00",
  "date_bd": "2026-12-28",
  "per_site": {
-  "risingbd.com": 25,
+  "risingbd.com": 24,
   "prothomalo.com": 37,
   "bd-pratidin.com": 42,
   "somoynews.com.bd": 29,
-  "jamuna.tv": 2,
+  "jamuna.tv": 3,
   "atnnewstv.com": 10,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 10,
-  "sangbad.net": 17,
+  "sangbad.net": 16,
   "manobkantha.com.bd": 4,
   "suprobhat.com": 0,
   "bd-journal.com": 11,
@@ -31,6 +31,19 @@
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "প্রিন্স মাহমুদের হ্যাটট্রিক!",
+   "url": "https://www.jamuna.tv/entertainment/670527",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/28/Prince-Mahmud-6b3292403cbf8.jpg",
+   "published": "2026-12-28T22:03:52+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "ধ্বংসস্তূপে আটকে পড়া ১২১ মার্কিন সেনা, ২৫ বছর পরও ভুলতে পারেননি দর্শক",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zbmt4ZFNhMDUzZC1SRmpLS0V6c3JSd25nbEdTNGRaYXg0NHdQWjlKWnN5cHNIOFVEUWZHeXM1ajI2eXhOb2lCUnczeWltVklfbkgzby1aejAtLTZCSkNBRlFSZThRYjZZUnVyZFdn0gF7QVVfeXFMTkw3MndxRGU2V2E2UDZXaV9BUkZoVEs4S0QySThldFg1M0VoaDZ0UVlnd1VUeV9QaTZEeXlzWXYzR0tSY2d0VFNNQ1ROMW5sbG1BLTRBMk93bHdST0ZSeWhMX3cxRVFiSHBXZTZwcEt2VkJGVG82RVdnOFFN?oc=5",
@@ -345,22 +358,6 @@
    ]
   },
   {
-   "title": "আদালতে আত্মসমর্পণ করে জামিন পেলেন তানজিন তিশা",
-   "url": "https://sangbad.net/news/26928/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17984567038435_social.jpg",
-   "published": "2026-12-28T17:15:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "আলোচিত"
-   ]
-  },
-  {
    "title": "এক শীতের সন্ধ্যায় খবর এল, হ্যাপি আর নেই...",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56QXhIc01ZMUF3bjBQNmpBdmQ2NFRLanhqSHVnT3dSZnlaWUFaSGtLV0ZuS2VQdGlZRFhWS3VJdUt6cG1iY1ZFa3F1b2pTdUdIMmJGRlB0MEFnS1lkdlZNOGRGSW1WR1HSAXRBVV95cUxOWlNsaWtvZkFSZ21pVWQzY3F3T2JNZlhaOVp0Y2RJMTJJWkxnNWw4aGhHdU1fcU11VE5qbi1nRm5GSUdCdUhDUDJIN0dlQUYyX1lUcHRZZFFtbmhjQjFtTjhHMzNjWVNLdlgwOE9zYlNGZWhEeA?oc=5",
    "source": "prothomalo.com",
@@ -397,16 +394,15 @@
    "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/28/cc-6b324023aa1ef.jpg",
    "published": "2026-12-28T16:55:31+06:00",
    "trending": true,
-   "trend_term": "7টি সাইটে",
+   "trend_term": "6টি সাইটে",
    "also": [
     "ajkerpatrika.com",
     "bd-pratidin.com",
     "dailyinqilab.com",
     "kalbela.com",
-    "risingbd.com",
-    "sangbad.net"
+    "risingbd.com"
    ],
-   "trend_score": 7000,
+   "trend_score": 6000,
    "mw": [
     "আলোচিত"
    ]
@@ -548,7 +544,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HWFhuOHBqM0dYcFpENHJ3R2xVcnhwWC1hSl9yU2pJcERsVjBwdmxRS2VTUi1lQkxIbWRMeE1GcnpvYVU0SXRpWHd3T09mR3Y1bnh1OXVHenF2ckpacDF3R2dmNmdBWE5keVZXT29B0gF7QVVfeXFMTmNwR1luNkRBZjFOM0I2TjR5Y3JRNEc3TTktMlFONnloTmo1YlhWZzJia2ZOV1NWNmp1ZG16YWNZNlFwV3VSVmZJVjZvU2RBd19uZWlmX1BFQk9tNnpMLWhJWDJpV0pNTzVuOXpnMUFxQ1YyZ3ZMeDlfclVr?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.va97bbssJYV5mwa3F9Fqlg&pid=News",
+   "image": null,
    "published": "2026-12-28T08:30:00+00:00",
    "trending": false,
    "trend_term": null,
