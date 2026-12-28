@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T23:30:01.896288+00:00",
+ "generated_at": "2026-12-28T00:50:48.095258+00:00",
  "date_bd": "2026-12-28",
  "per_site": {
   "risingbd.com": 19,
   "prothomalo.com": 25,
-  "bd-pratidin.com": 33,
+  "bd-pratidin.com": 34,
   "somoynews.com.bd": 23,
   "jamuna.tv": 1,
   "atnnewstv.com": 6,
@@ -85,6 +85,19 @@
    "mw": [
     "আলোচিত"
    ]
+  },
+  {
+   "title": "অন্যরকম পূর্ণিমা",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xTFZUTktmT0VTRURzTTdSejcxR25wTlJ3Wi1ERjNMelJRVTJfUjZuOFRZd2lxallic3BqdTBTeHBUTnFqaS1Tb1hDbktsTnJ4RUVvbWhKdVI2ZHhzQkw4aEVsZXBKY1ZZYVRBWTNQajB1S1U?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-27T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "প্রদর্শক কেন নেই সিনেমা নির্মাণে",
