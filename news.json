@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:49:55.959197+00:00",
+ "generated_at": "2026-12-28T03:55:02.365953+00:00",
  "date_bd": "2026-12-28",
  "per_site": {
   "risingbd.com": 19,
@@ -27,10 +27,38 @@
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 1,
   "bd-bulletin.com": 3,
-  "ajkerpatrika.com": 10,
+  "ajkerpatrika.com": 12,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "বলিউডের আলোচিত ঘটনা",
+   "url": "https://www.ajkerpatrika.com/entertainment/bollywood/ajp3k2cgl3429",
+   "source": "ajkerpatrika.com",
+   "category": "বলিউড",
+   "image": "https://images.ajkerpatrika.com/og-images/935666936_4054119401563433_7827079744195360910_n-8b89f1.og-image-overlay-1f0cd8.jpg",
+   "published": "2026-12-28T03:40:47.859711+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "পাকিস্তানি ইন্ডাস্ট্রির রেকর্ড গড়ার বছর",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajpya8ge1k734",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/PAKISTANI-INDUSTRY1-copy-82f32f.og-image-overlay-4d80b5.jpg",
+   "published": "2026-12-28T03:09:42.461504+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "নতুন অধ্যায়ে পার্থ-উর্বী-নীহা",
    "url": "https://www.ajkerpatrika.com/entertainment/ajp1owwzgz625",
@@ -824,10 +852,10 @@
    "category": "অন্যান্য",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983580031213_social.jpg",
    "published": "2026-12-27T13:47:00+06:00",
-   "trending": true,
-   "trend_term": "ক্রিকেট",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1295,6 +1323,19 @@
    "mw": []
   },
   {
+   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-26T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "১৮ বছর পর জেনেলিয়া",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SaVZEQTA2V0taWk90UGZWYk01MlVhclVLMGNDZm11SGlKSUNyZGdvd2VxQVlWa0lyV2xqTnBhOEUyZ0ZPRi1FRzBwUnlCU1BkZEJYNFVsa3JZaFRzcEc3elpHTGR5VWlSZU9RU3FHMkw1U1E?oc=5",
    "source": "bd-pratidin.com",
@@ -1312,19 +1353,6 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82bjhST0JZWldZamhLQlY3LTluV2liMTRBNk5wMUJuOGRkTngxRGphNlV2TlUtNFpmSlVySnVwOUlKRFZNcEhWaXdGLUgwbzlyT2VVN3QyR0l0bkIzYWN1Sm5uaE9WVHRPR1NpbnhoQ04zLWM?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-26T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "বলিউড",
    "image": null,
    "published": "2026-12-26T18:00:00+00:00",
    "trending": false,
@@ -1728,7 +1756,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54S3ZsbTRQOW56dHc4aGVmUjBzU2k1UFBWeld6TkVBSE1uSnZlMnRKOWRkaU9wcTJXQXZmXzM1UUltUTRUOXM2TExkUnBlbEJzRUdLb2FsdWNSX2xiN05rMEo5Um_SAXJBVV95cUxNcjVEZ2NQMDdXbjVvNTNaSHB0NUo0dkRDcWNLMjdtLURFS0ZUUVhJX1N1Q3F6bW5nQkp1aC1xWFhSV1E4T2QweldNSkNXV2lOd1pSSkh6aUYxME1DQW41dTRtUzFYUTdzTzh1NHp6cFFnWmc?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.PaZiHMbwod5-6X97bn6tgQ&pid=News",
+   "image": null,
    "published": "2026-12-26T12:30:00+00:00",
    "trending": true,
    "trend_term": "2টি সাইটে",
