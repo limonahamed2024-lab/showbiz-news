@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:02:28.437524+00:00",
+ "generated_at": "2026-12-28T02:49:55.959197+00:00",
  "date_bd": "2026-12-28",
  "per_site": {
   "risingbd.com": 19,
@@ -11,9 +11,9 @@
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 8,
   "sangbad.net": 11,
-  "manobkantha.com.bd": 0,
+  "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
-  "bd-journal.com": 0,
+  "bd-journal.com": 10,
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 7,
   "khoborpatrabd.com": 2,
@@ -27,10 +27,23 @@
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 1,
   "bd-bulletin.com": 3,
-  "ajkerpatrika.com": 9,
+  "ajkerpatrika.com": 10,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "নতুন অধ্যায়ে পার্থ-উর্বী-নীহা",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajp1owwzgz625",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/dfhfngjmk-a7bdce.og-image-overlay-cbcbb5.jpg",
+   "published": "2026-12-28T02:22:38.422312+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘চা গরম’, ‘হেডলাইন’ থেকে ‘চক্র ২’ কেমন গেল ওটিটির বছর",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKYXNTWU43bTZCV3Q1NktiWGRnVFRCc0pHZlM4R0VLTmRiWHdYYjEtbDRRZW5PRXhzVm9qY01KZmxiNUUyaEZ4SFJrYmJJM3YtNnZtWk44WWZGSWNfRjlSNHlKOXd1d9IBc0FVX3lxTE01NGlDNDhmOEJZLXVsVUNWcWhxZkdjM0ZraDBLN1QxMl82aHJ4ZjVEbjdORkQ1Y3NVLUlEOC0waUp4QkstTGtDUVJFMS1KZmxfR09jQTY3OGJLb0JBbnk3eWVXVng1Y25qVTFVdVNkMXNiRG8?oc=5",
@@ -100,10 +113,10 @@
    ]
   },
   {
-   "title": "অন্যরকম পূর্ণিমা",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xTFZUTktmT0VTRURzTTdSejcxR25wTlJ3Wi1ERjNMelJRVTJfUjZuOFRZd2lxallic3BqdTBTeHBUTnFqaS1Tb1hDbktsTnJ4RUVvbWhKdVI2ZHhzQkw4aEVsZXBKY1ZZYVRBWTNQajB1S1U?oc=5",
+   "title": "প্রদর্শক কেন নেই সিনেমা নির্মাণে",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iY0pQbC1ZU3FLeDd0bHlwUHI0R1R1VHp6OUh4YzFaa3NXdEdVcjUwa0dpNkZKSTAybW1qQmlEMVd1WUxhVDNCaHh2bzZqMEFDTVJIWjRnYzlUU1VPSVJmVGpSNi16TEZ2R21hVzFKVXpPWmc?oc=5",
    "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
+   "category": "ঢালিউড",
    "image": null,
    "published": "2026-12-27T18:00:00+00:00",
    "trending": false,
@@ -113,10 +126,10 @@
    "mw": []
   },
   {
-   "title": "প্রদর্শক কেন নেই সিনেমা নির্মাণে",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iY0pQbC1ZU3FLeDd0bHlwUHI0R1R1VHp6OUh4YzFaa3NXdEdVcjUwa0dpNkZKSTAybW1qQmlEMVd1WUxhVDNCaHh2bzZqMEFDTVJIWjRnYzlUU1VPSVJmVGpSNi16TEZ2R21hVzFKVXpPWmc?oc=5",
+   "title": "অন্যরকম পূর্ণিমা",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xTFZUTktmT0VTRURzTTdSejcxR25wTlJ3Wi1ERjNMelJRVTJfUjZuOFRZd2lxallic3BqdTBTeHBUTnFqaS1Tb1hDbktsTnJ4RUVvbWhKdVI2ZHhzQkw4aEVsZXBKY1ZZYVRBWTNQajB1S1U?oc=5",
    "source": "bd-pratidin.com",
-   "category": "ঢালিউড",
+   "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-27T18:00:00+00:00",
    "trending": false,
@@ -194,6 +207,22 @@
    "mw": []
   },
   {
+   "title": "মাবরুর রশিদ বান্নাহর সঙ্গে সানিয়ার বিবাহবিচ্ছেদ সম্পন্ন: Daily Manobkantha",
+   "url": "https://manobkantha.com.bd/news/entertainment/679339",
+   "source": "manobkantha.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://file.manobkantha.com/assets/img/202612/og_1798388762_7ad4d8a419c2d31e5bad.jpg",
+   "published": "2026-12-27T22:23:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিচ্ছেদ",
+    "বিয়ে"
+   ]
+  },
+  {
    "title": "তানজিন তিশার বিরুদ্ধে গ্রেপ্তারি পরোয়ানা",
    "url": "https://www.ajkalerkhobor.net/news/211024",
    "source": "ajkalerkhobor.net",
@@ -231,10 +260,10 @@
    "category": "অন্যান্য",
    "image": "https://sorejominbarta.com/news-share/1006223/5eb06e27edcfad9b.jpg",
    "published": "2026-12-27T15:04:11+00:00",
-   "trending": true,
-   "trend_term": "টিভিতে আজকের খেলা",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 0,
    "mw": [
     "বিচ্ছেদ",
     "বিয়ে"
@@ -798,7 +827,7 @@
    "trending": true,
    "trend_term": "ক্রিকেট",
    "also": [],
-   "trend_score": 100,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -1168,6 +1197,20 @@
    "mw": [
     "বিয়ে"
    ]
+  },
+  {
+   "title": "৬০ বছরের অভিনয়জীবনের স্বীকৃতি, আজীবন সম্মাননা পেলেন দিলারা জামান: Daily Manobkantha",
+   "url": "https://manobkantha.com.bd/news/entertainment/679250",
+   "source": "manobkantha.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://file.manobkantha.com/assets/img/202612/og_1798326705_d1722138c942bd5dcc34.png",
+   "published": "2026-12-27T05:10:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "৮ বছরেও ফ্ল্যাট বুঝে পাননি অপু বিশ্বাস, রিহ্যাব মেলায় প্ল্যাটিনাম হোল্ডিংসকে হুঁশিয়ারি",
@@ -1615,6 +1658,19 @@
    "mw": []
   },
   {
+   "title": "‘আমি গরিব-ফকির নই’, রফিককে পাল্টা জবাব সুবহার: Daily Manobkantha",
+   "url": "https://manobkantha.com.bd/news/entertainment/679206",
+   "source": "manobkantha.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://file.manobkantha.com/assets/img/202612/og_1798290953_d2140ed438d3bc56d0d4.jpg",
+   "published": "2026-12-26T19:14:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "চলচ্চিত্র পরিচালক সমিতির নির্বাচনে ভোট পড়েছে ৭৬ শতাংশ, চলছে গণনা",
    "url": "https://somoynews.com.bd/news/entertainment/65b2c34175f1",
    "source": "somoynews.com.bd",
@@ -1672,7 +1728,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54S3ZsbTRQOW56dHc4aGVmUjBzU2k1UFBWeld6TkVBSE1uSnZlMnRKOWRkaU9wcTJXQXZmXzM1UUltUTRUOXM2TExkUnBlbEJzRUdLb2FsdWNSX2xiN05rMEo5Um_SAXJBVV95cUxNcjVEZ2NQMDdXbjVvNTNaSHB0NUo0dkRDcWNLMjdtLURFS0ZUUVhJX1N1Q3F6bW5nQkp1aC1xWFhSV1E4T2QweldNSkNXV2lOd1pSSkh6aUYxME1DQW41dTRtUzFYUTdzTzh1NHp6cFFnWmc?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.PaZiHMbwod5-6X97bn6tgQ&pid=News",
    "published": "2026-12-26T12:30:00+00:00",
    "trending": true,
    "trend_term": "2টি সাইটে",
@@ -1852,7 +1908,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MmE0ZVc0Sm5RWWlsUTl1dk1vcVVvUlBiUVpTbEwwUFBQZi1STnhVa2pQX0R4ajZDcXMxZ1dJWTBXVVoxSWdLZkNOcW0za0FGNUJ1azdGNHg2aFBSaWJrZC1YMTRtMUZIMERyUDln0gF7QVVfeXFMT3IyaEh0UUpiTG1zQkY2Rm94VVRnaEw5c0lnM2JzMTAtVnE3UmJ6YldNbWdKU0Q1ZlNaZGtJc2xaRllyR1ZRLUlWeV8zc1FSRnNRMWMtY0YxNmJHWlBlVW1lc0JwM3NFbTkwR2loOHQ5dGZxVlV3ZFc3LTNR?oc=5",
    "source": "prothomalo.com",
    "category": "গান",
-   "image": "https://www.bing.com/th?id=ONUT.O2f625YC4Ci3krkpUQ3Dig&pid=News",
+   "image": null,
    "published": "2026-12-26T10:30:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -2051,10 +2107,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-26T08:23:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "manobkantha.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
