@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T10:48:12.000564+00:00",
+ "generated_at": "2026-12-29T11:43:38.739787+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
   "risingbd.com": 17,
-  "prothomalo.com": 31,
-  "bd-pratidin.com": 35,
-  "somoynews.com.bd": 25,
+  "prothomalo.com": 32,
+  "bd-pratidin.com": 34,
+  "somoynews.com.bd": 27,
   "jamuna.tv": 2,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 11,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 12,
@@ -20,7 +20,7 @@
   "kalbela.com": 13,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 10,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,62 @@
   "dainikbangla.com.bd": 11
  },
  "items": [
+  {
+   "title": "মাকে স্মরণ করে দীঘির আবেগঘন পোস্ট, চাইলেন দোয়া",
+   "url": "https://www.atnnewstv.com/details/34939",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35563.webp",
+   "published": "2026-12-29T17:23:04+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ভারতেই দেড় শ কোটি ভিউ! অভিযোগ নিয়ে মুখ খুললেন ‘দার-এ-নাজাত’–এর আবু বকর",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15N24wWEsxbUdmTm4xSzhKa29jbnU5M3lLRGVjdFh3QWYtSzlIWU5WV2c0SWQzckh6b2dSX0VlSlFSSTd3SkxDalBLZi01emx1aml0ZnE4dmFKSDFsX2xoSVoyMWXSAXJBVV95cUxNaE11YlgyWU1HcUk4RHhScTdhbWZ3eE5ZTmJaaXV3UjI3WlppZTB2WmU0QmpXSUtPSVJkdWxLLWR5d3RTSnFwUU1ZX1JkVkVqMUhSVTRYeFl5dzNRMFpMWmEwRV93YWVEYXVsV0NxR0h1a1E?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-29T11:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "‘কিং’-এর যে দৃশ্যে ক্ষুব্ধ অভিজিৎ, শাহরুখকে দিলেন প্রকাশ্য হুঁশিয়ারি",
+   "url": "https://somoynews.com.bd/news/entertainment/15779f31277c",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/63-1798542754.jpg",
+   "published": "2026-12-29T11:14:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আমেরিকার চাকরি ছেড়ে নায়িকা, প্রথম সিনেমাতেই বাজিমাত",
+   "url": "https://somoynews.com.bd/news/entertainment/3e8a09fc9d79",
+   "source": "somoynews.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/236333-1798542651.jpg",
+   "published": "2026-12-29T11:11:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "শাকিবের পক্ষে পুরস্কার নিলেন বুবলী",
    "url": "https://somoynews.com.bd/news/entertainment/4adfaa14b2bc",
@@ -320,7 +376,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZaGdyemtQY2dZM2tQMG9meU9NX1k4S3FEMndTQTZOTkZPbFo3OWdRUVRMeEtwRUctRmNmczhGZi14ZGpMVjFybmlNZHY2NWdibXA4NXhwdTVkYmhhOTg2RnNuSUo?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.WCkm-KKXxHIMbu-aBr15GA&pid=News",
+   "image": null,
    "published": "2026-12-29T05:52:07+00:00",
    "trending": false,
    "trend_term": null,
@@ -470,10 +526,12 @@
    "category": "ঢালিউড",
    "image": "https://www.atnnewstv.com/assets/img/news/35531.webp",
    "published": "2026-12-29T10:16:30+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1285,10 +1343,12 @@
    "category": "অন্যান্য",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/63-1798445517.jpg",
    "published": "2026-12-28T08:13:16+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "prothomalo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1749,8 +1809,8 @@
    ]
   },
   {
-   "title": "অন্যরকম পূর্ণিমা",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xTFZUTktmT0VTRURzTTdSejcxR25wTlJ3Wi1ERjNMelJRVTJfUjZuOFRZd2lxallic3BqdTBTeHBUTnFqaS1Tb1hDbktsTnJ4RUVvbWhKdVI2ZHhzQkw4aEVsZXBKY1ZZYVRBWTNQajB1S1U?oc=5",
+   "title": "ক্ষুব্ধ নেহা ধুপিয়া",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcmxTTmZ1ZFhMcUtEel9kVm9hQm45QnY0ZU5Lb1FaTG8yQWxybVRwRmdWWjJOd0x1dmlIR2dhUVNnTEFLNWhpaGlRNnQwcGlGbjFHb1pIX09PYmtuUVBDREdMSVVwTVJleFpwMVJnbzRuTXc?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
@@ -1762,8 +1822,8 @@
    "mw": []
   },
   {
-   "title": "ক্ষুব্ধ নেহা ধুপিয়া",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcmxTTmZ1ZFhMcUtEel9kVm9hQm45QnY0ZU5Lb1FaTG8yQWxybVRwRmdWWjJOd0x1dmlIR2dhUVNnTEFLNWhpaGlRNnQwcGlGbjFHb1pIX09PYmtuUVBDREdMSVVwTVJleFpwMVJnbzRuTXc?oc=5",
+   "title": "অন্যরকম পূর্ণিমা",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xTFZUTktmT0VTRURzTTdSejcxR25wTlJ3Wi1ERjNMelJRVTJfUjZuOFRZd2lxallic3BqdTBTeHBUTnFqaS1Tb1hDbktsTnJ4RUVvbWhKdVI2ZHhzQkw4aEVsZXBKY1ZZYVRBWTNQajB1S1U?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
