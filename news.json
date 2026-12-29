@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T05:48:32.152755+00:00",
+ "generated_at": "2026-12-29T07:11:15.341387+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
-  "risingbd.com": 14,
-  "prothomalo.com": 28,
+  "risingbd.com": 15,
+  "prothomalo.com": 29,
   "bd-pratidin.com": 34,
-  "somoynews.com.bd": 19,
+  "somoynews.com.bd": 20,
   "jamuna.tv": 2,
-  "atnnewstv.com": 9,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 7,
   "sangbad.net": 12,
@@ -17,20 +17,90 @@
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 6,
   "khoborpatrabd.com": 2,
-  "kalbela.com": 8,
+  "kalbela.com": 9,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 10,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 3,
-  "ajkerpatrika.com": 14,
+  "ajkerpatrika.com": 15,
   "dainikbangla.com.bd": 11
  },
  "items": [
+  {
+   "title": "আতিফ আসলামের ‘জিনা জিনা’ গেয়ে চমকে দিলেন সিমোন অ্যাশলি",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCR0NJbDVDMjFmWEV2enVpdDRWMkcxeC0wdmpHLWVKTUtrUFFjLWVPNGxROGFDWmV1Sk52ZEpXX1FQM0oyYkw1Nnc1TU9qbk1ldnB1WWkydF9KQWZIS3dRZ0RuejJTTVU4OG5YWg?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-29T07:06:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "১০১ বছর বয়সে মারা গেলেন হলিউড অভিনেত্রী ইভ ব্রেনার",
+   "url": "https://somoynews.com.bd/news/entertainment/1555aac1b514",
+   "source": "somoynews.com.bd",
+   "category": "হলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/2365522-1798527323.jpg",
+   "published": "2026-12-29T06:57:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "নজর কেড়েছেন যেসব তরুণ মুখ",
+   "url": "https://www.ajkerpatrika.com/entertainment/television/ajp8mlan6kxz8",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/LEAD-074c66.og-image-overlay-7d3c76.jpg",
+   "published": "2026-12-29T06:30:48.691296+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সবুজ চোখের সুবাদে ‘কিং’-এ সুযোগ পান অমরিন ভুঁই",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZaGdyemtQY2dZM2tQMG9meU9NX1k4S3FEMndTQTZOTkZPbFo3OWdRUVRMeEtwRUctRmNmczhGZi14ZGpMVjFybmlNZHY2NWdibXA4NXhwdTVkYmhhOTg2RnNuSUo?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.WCkm-KKXxHIMbu-aBr15GA&pid=News",
+   "published": "2026-12-29T05:52:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিতর্ক মাথায় নিয়ে কত টাকা আয় করল ‘কিং’?",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSS1JZU3VOcVJzbzN1WVY5SWRuTWM3aC1LOTg1UnNEOU14YjBSa0ZkMmRxRUVPb2ltZmcyaDFFY0FXTEdIMEZRdnJRalZPLUJnaXhLMjlRdVQ0TW11eW9V0gFSQVVfeXFMT3laTFRmSjFJMFdCcHNqVDFtRFp1dllua04zMlBuTlZnajlrMkI5dEFmcXNfZTdwRHBDNVJqWmZXYVhCM0QwU19MalpCTGIyWml5UQ?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-29T05:36:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
   {
    "title": "শাকিবের সেরা অভিনেতার পুরস্কার গ্রহণ করলেন বুবলী, জানালেন অনুভূতি: Daily Manobkantha",
    "url": "https://manobkantha.com.bd/news/entertainment/679497",
@@ -51,6 +121,19 @@
    "category": "ওটিটি",
    "image": "https://images.ajkerpatrika.com/og-images/%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AB%E0%A7%87-%E0%A6%86%E0%A6%AE%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%BE-0155a5.og-image-overlay-14a553.jpg",
    "published": "2026-12-29T05:30:33.936418+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শান্ত–লামহা–তুলনার নাটকের ১৫৬ কোটি ভিউ, কী আছে ‘দুনিয়া টাকার গোলাম’–এ",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fdFpTX3lHbDRfUDJxbVBLbktLTnppVmhQR2NJQzd5c3N0NHlWTjhzTUNaclNjRm9CQ2tCRkIzV2pJQnpYT0NSYmU2aGdhOFVrZDZBV2ZWYkZ6VzVmaGE3RlFkTnHSAXJBVV95cUxNUUQ4RzMzTEFZbTlZNVJGWU9TU25XNXBPNm9VNmdPaTJrWmp6Z1dtUVZsQTBmZEJEV0lCNzRpQzhVUTdKQW5XSEo3OFJaQk5POGJsM0E3ZWtsZ0dEcVB6N0VpMWRneG5NZkl1eHhCYVMwSmc?oc=5",
+   "source": "prothomalo.com",
+   "category": "টেলিভিশন",
+   "image": null,
+   "published": "2026-12-29T05:30:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -299,8 +382,8 @@
    "mw": []
   },
   {
-   "title": "শিল্পীর নামেই ছবি হিট",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfaHpqc0xEcl8xWGZLbUJHYkdKS3hCcV9JeFNGN3pYNDFmOVp6dWpYRDF1Z2Mxd0pPcjUzQ1AwWm4taENhOUZPeTNIN29xTGxvU3drZklFN3dtTlBRN2ZfclY0TkVjZDllWUlnQzlCeElPNzQ?oc=5",
+   "title": "বিরতি চান জেন্ডায়া-টম হল্যান্ড",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRQ21pTlByZ1hTRGJWVUVtSTMzLXJJR2pVSExBSTBRU2dueGNmbHFDeVoxRXhxVjhmZk1sd1Rqb1pNNXFKRl9EdnRRakYyMmpLandNekhFWmRoVjd0cjJ1aVZnRnVqT0ZhREpuTUdQZXoxb2s?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
@@ -312,8 +395,8 @@
    "mw": []
   },
   {
-   "title": "বিরতি চান জেন্ডায়া-টম হল্যান্ড",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRQ21pTlByZ1hTRGJWVUVtSTMzLXJJR2pVSExBSTBRU2dueGNmbHFDeVoxRXhxVjhmZk1sd1Rqb1pNNXFKRl9EdnRRakYyMmpLandNekhFWmRoVjd0cjJ1aVZnRnVqT0ZhREpuTUdQZXoxb2s?oc=5",
+   "title": "শিল্পীর নামেই ছবি হিট",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfaHpqc0xEcl8xWGZLbUJHYkdKS3hCcV9JeFNGN3pYNDFmOVp6dWpYRDF1Z2Mxd0pPcjUzQ1AwWm4taENhOUZPeTNIN29xTGxvU3drZklFN3dtTlBRN2ZfclY0TkVjZDllWUlnQzlCeElPNzQ?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
@@ -502,10 +585,12 @@
    "category": "বলিউড",
    "image": null,
    "published": "2026-12-28T13:08:04+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "risingbd.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
