@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-29T13:58:14.685895+00:00",
+ "generated_at": "2026-12-29T14:46:25.822729+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
-  "risingbd.com": 19,
+  "risingbd.com": 20,
   "prothomalo.com": 34,
   "bd-pratidin.com": 34,
-  "somoynews.com.bd": 29,
+  "somoynews.com.bd": 30,
   "jamuna.tv": 2,
   "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
-  "sangbad.net": 13,
+  "sangbad.net": 14,
   "manobkantha.com.bd": 4,
   "suprobhat.com": 0,
   "bd-journal.com": 6,
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 6,
-  "khoborpatrabd.com": 2,
+  "khoborpatrabd.com": 3,
   "kalbela.com": 13,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
@@ -32,6 +32,47 @@
  },
  "items": [
   {
+   "title": "বিয়ে ভাঙার কারণ জানালেন ৩ ফুট উচ্চতার অভিনেতা",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42a29ENjBtWVRCdGQyek5KY3I4RHo5MGFiUTdzZmZGZDFveEdoNEpYQzB2emR0bHpHVDFyYlVjcEdrdnB3c2JSS25zenZUOG1QZ09TY1NJYUw3Wi11bW1N0gFSQVVfeXFMT0FJWHlIci1sY1FwcUNlUWV2alBtUnlfXzBUTmhMeWZzZ19iX3IydWN4ZnhDTUd1UE1wMGZmWHpXeHJ3RVRBdU5uN2h0dFRfVDF4QQ?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-29T14:01:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
+   "url": "https://sangbad.net/news/27084/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17985527529562_social.jpg",
+   "published": "2026-12-29T19:58:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিটিএসের কনসার্টে যেতে চাকরি ছাড়লেন ইন্দোনেশিয়ান তরুণী আজকিয়া",
+   "url": "https://somoynews.com.bd/news/entertainment/2fa2679a1ed5",
+   "source": "somoynews.com.bd",
+   "category": "গান",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/66-1798552489.jpg",
+   "published": "2026-12-29T13:56:20+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "তিন দিনেই ৪ কোটি ৬৮ লাখ দর্শক, নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
    "url": "https://somoynews.com.bd/news/entertainment/d6dfbd63f239",
    "source": "somoynews.com.bd",
@@ -39,11 +80,12 @@
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/88-1798549792.jpg",
    "published": "2026-12-29T13:11:21+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
-    "dainikbangla.com.bd"
+    "dainikbangla.com.bd",
+    "sangbad.net"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -67,10 +109,12 @@
    "category": "গান",
    "image": null,
    "published": "2026-12-29T13:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -316,11 +360,12 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35555.webp",
    "published": "2026-12-29T15:17:18+06:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "khoborpatrabd.com",
     "risingbd.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "মৃত্যু"
    ]
@@ -934,6 +979,23 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে বিটিভির বিশেষ আয়োজন",
+   "url": "https://khoborpatrabd.com/news/22005",
+   "source": "khoborpatrabd.com",
+   "category": "অন্যান্য",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-14.jpg",
+   "published": "2026-12-29T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
   },
   {
    "title": "এইচবিওতে দর্শকসংখ্যার নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
@@ -3004,7 +3066,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rWEdpZWlaUk5IQlA1SVhxOUtYVncyZGdHZVczOVlOcXNtc1E2bkxhV0x6QVpNamJRenY1N3RLeUFiVlp5UVVlNnVjeENWT25jelJXUjdwWEV4dnFVQkw40gFSQVVfeXFMUDFCU2JMMnlxRl9ubGF0VTBLRk9JaWJLOHQ0MXdJR1FKamdmUWR0NEJGU0lCUHY5STdrX1hZVy1VaFdvUUdoa3dXUHI5YVMzZTRudw?oc=5",
    "source": "risingbd.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.Dfb_-PHrA8oriyd8EoKpcw&pid=News",
    "published": "2026-12-27T05:48:00+00:00",
    "trending": false,
    "trend_term": null,
