@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T12:51:38.789126+00:00",
+ "generated_at": "2026-12-29T13:58:14.685895+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
   "risingbd.com": 19,
-  "prothomalo.com": 33,
+  "prothomalo.com": 34,
   "bd-pratidin.com": 34,
-  "somoynews.com.bd": 27,
+  "somoynews.com.bd": 29,
   "jamuna.tv": 2,
-  "atnnewstv.com": 12,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 13,
@@ -20,17 +20,74 @@
   "kalbela.com": 13,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 10,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 3,
-  "ajkerpatrika.com": 15,
+  "ajkerpatrika.com": 16,
   "dainikbangla.com.bd": 16
  },
  "items": [
+  {
+   "title": "তিন দিনেই ৪ কোটি ৬৮ লাখ দর্শক, নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
+   "url": "https://somoynews.com.bd/news/entertainment/d6dfbd63f239",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/88-1798549792.jpg",
+   "published": "2026-12-29T13:11:21+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "জোভান-সাদনিমার নাটক দিয়ে শুরু হচ্ছে ‘গোধূলি’র যাত্রা",
+   "url": "https://www.ajkerpatrika.com/entertainment/television/ajpv3j2jr5h0b",
+   "source": "ajkerpatrika.com",
+   "category": "টেলিভিশন",
+   "image": "https://images.ajkerpatrika.com/og-images/Jovan-ebb58b.og-image-overlay-f5fe6a.jpg",
+   "published": "2026-12-29T13:07:14.669388+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিটিএসের কনসার্টে যেতে চাকরি ছাড়লেন আজকিয়া",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45TDZZMkVMcWdHcEQzYTlBQmxpOFFYOFdUcG9DWHoxMGVOTm1nRFdlVERXR3BGOGpzdXR2MDRnU3JQSkJSS2x1ek9hajNia1dTM0ZQdWl6UnhQRUQ4SFRsTzVsNUdRdTTSAXRBVV95cUxOR21kdzJGQUlnX0JiRnRtYXNaQU1PMXhDc2d6Y01RQmdnU0MxU3RZNk9XX1FQQlZLaG5FR1pMb3lYZXE1NTA3c0ZnMnBzbDNNSFp6ZEhuN0s4UnBYZGNtaUVyaTc2ejRMSXg4cWlvVUo3bFZucg?oc=5",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-29T13:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘ধর্মীয় প্রচারণার অভিযোগে’ মুখ খুললেন ‘দার-এ-নাজাত’-এর আবু বকর",
+   "url": "https://somoynews.com.bd/news/entertainment/c4cf11a4e882",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/95-1798548733.jpg",
+   "published": "2026-12-29T12:54:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
   {
    "title": "পাঁচ সিনেমায় হাজার কোটি ছাড়াল মমিতার বক্স অফিস আয়",
    "url": "https://www.atnnewstv.com/details/34942",
@@ -243,10 +300,12 @@
    "category": "টেলিভিশন",
    "image": "https://www.bing.com/th?id=ONUT.LxzRu4I-Zkw4MCdLbDifcA&pid=News",
    "published": "2026-12-29T09:20:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "ajkerpatrika.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -849,20 +908,6 @@
    "mw": []
   },
   {
-   "title": "এইচবিওতে দর্শকসংখ্যার নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
-   "url": "https://www.dainikbangla.com.bd/entertainment/92240",
-   "source": "dainikbangla.com.bd",
-   "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_8_1.%5B22%5D.jpg",
-   "published": "2026-12-29T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "ওটিটিতে দুলকারের নতুন সিনেমা, আলোচনায় ভিন্নধর্মী গল্প",
    "url": "https://www.dainikbangla.com.bd/entertainment/92238",
    "source": "dainikbangla.com.bd",
@@ -886,6 +931,21 @@
    "trending": false,
    "trend_term": null,
    "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এইচবিওতে দর্শকসংখ্যার নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92240",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_8_1.%5B22%5D.jpg",
+   "published": "2026-12-29T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -2944,7 +3004,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rWEdpZWlaUk5IQlA1SVhxOUtYVncyZGdHZVczOVlOcXNtc1E2bkxhV0x6QVpNamJRenY1N3RLeUFiVlp5UVVlNnVjeENWT25jelJXUjdwWEV4dnFVQkw40gFSQVVfeXFMUDFCU2JMMnlxRl9ubGF0VTBLRk9JaWJLOHQ0MXdJR1FKamdmUWR0NEJGU0lCUHY5STdrX1hZVy1VaFdvUUdoa3dXUHI5YVMzZTRudw?oc=5",
    "source": "risingbd.com",
    "category": "বলিউড",
-   "image": "https://www.bing.com/th?id=ONUT.Dfb_-PHrA8oriyd8EoKpcw&pid=News",
+   "image": null,
    "published": "2026-12-27T05:48:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -3080,7 +3140,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBRWRtT2c3VWtvSE5KcVo3b0pXdjlvN20zWkF4cUhnM01vWjk5WEZvVnpBRXdJSlZWODlNdlFVR2ZuN2NKTTBtY3hCWkkxRFRUTnFZZE9QUHhsZnFqYmw00gFSQVVfeXFMUGMxNThEN2pqMWNsVzF2X2tpQmVBajRVVXFPZWFNWlVjenZMcEJFdUN4UWtmenZTMVZycDdBWHJuYTZ6SE5NX1hpbVhiSHJIVWlQUQ?oc=5",
    "source": "risingbd.com",
    "category": "ঢালিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.ytRBFFc6KCKqvN9xXO3JPQ&pid=News",
    "published": "2026-12-27T01:45:00+00:00",
    "trending": false,
    "trend_term": null,
