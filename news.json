@@ -1,36 +1,78 @@
 {
- "generated_at": "2026-12-29T15:45:57.355679+00:00",
+ "generated_at": "2026-12-29T16:45:58.206477+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
   "risingbd.com": 20,
-  "prothomalo.com": 35,
-  "bd-pratidin.com": 35,
+  "prothomalo.com": 36,
+  "bd-pratidin.com": 36,
   "somoynews.com.bd": 30,
   "jamuna.tv": 2,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 13,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
-  "sangbad.net": 14,
-  "manobkantha.com.bd": 4,
+  "sangbad.net": 9,
+  "manobkantha.com.bd": 5,
   "suprobhat.com": 0,
-  "bd-journal.com": 10,
+  "bd-journal.com": 11,
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 6,
   "khoborpatrabd.com": 3,
   "kalbela.com": 13,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 10,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
-  "bd-bulletin.com": 3,
+  "bd-bulletin.com": 4,
   "ajkerpatrika.com": 16,
   "dainikbangla.com.bd": 16
  },
  "items": [
+  {
+   "title": "ভোর ৫টায় ঘুম, দিনে এক বেলা খাবার: ৬১তেও ফিট শাহরুখ খান",
+   "url": "https://www.bd-bulletin.com/entertainment/18866",
+   "source": "bd-bulletin.com",
+   "category": "বলিউড",
+   "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/29/resize-600x315x1x0-image-18866-1798561328.webp",
+   "published": "2026-12-29T22:22:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে বিটিভির বিশেষ অনুষ্ঠানমালা: Daily Manobkantha",
+   "url": "https://manobkantha.com.bd/news/entertainment/679552",
+   "source": "manobkantha.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://file.manobkantha.com/assets/img/202612/og_1798561040_85f181ac838d2feb1025.jpg",
+   "published": "2026-12-29T22:11:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "কবুতরের নামও ছিল ‘হ্যান্ডসাম’",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uZjZfRVJhNjRQWjZFbFk1b0gxMVV0dVRsZVRBbm51cGN6VG5pU1d2b0EtSmZCN1lZbk5XTHFBUlNYN1ZtUVFoS1hyQ1pTT0plYmg1VF9naE9KckJVSXhwOUJtaEZnVHYxNUUyMEVB0gF7QVVfeXFMTVlVX1hZeC1DUTFFZTRlOWQtSjFDMFV1eExSdTFyRkVUTTByeFdoVzlldDI4bkdXY2wxMGVUYlF4Umg0THVqT0VFZEc5N1F3SUtlcHV6TzAySkFXdzViNGp5V1p0SEZaQTlMaEloQi1PdzZEcnZ3Y1BrdWh3?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-29T15:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "শাড়ি নিয়ে মামলায় আত্মসমর্পণ করে জামিন পেলেন তানজিন তিশা",
    "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxOSE93djUtWEk2cTlqVlJDd3Zpb1R3UHRsV09iUlpwekRCbUFUYS1vN01fTGU0NDFCNmYxWFNLQzBydGxYLVlqOUFXVWtoVk9UbXp1dkxkOEREdlVuOHdMNVBFQ0swRFpTSlZSeTVVODZrMlhkeXBhRUp5UGdfMVlkMnpHNVdfMTUyLUFMbWpnbWw3dUROZnphLTd0YzFiZ3FxX2dMaU5HVkNmNmxiVldzUU1KOUVNdmgxaGNKUnNrdTFkTjlhQUVoREdBbFhtWTVIVU9LTzhhYXp6YjNySWdrZU9QOUw4VWRkLTFHUmxfRTM0Ny1td1ZaWkJhRjdrRllEYW5uRjcwNjNrRXRTNXVNbXV3d1lsRmRDbjE2VG0yRXVWcVc5eTVnX3BkajJHeERyQXNJYjluYmx3MnV1c1ZaMGx1amR4OGJfTm5nams4azlKTG1hSG14MEp4MjNqT3VSTklOblZUQ2w5dk4xQzR3Zktyb2tCWHNQNlFReTZGOG1JR25qZk5TSlNOc3JKX2otdVk3dnkxRUlYNE9fUXZmdV9iTXhXVE9WN3JNQk9Fcndiby1KNGtPeXNtYTFDd0FyOF9WQmZUYzhaUGp1Tm5uSDQzN2Q3dmotRTFsRXBDMjZkckJrVDJ3aUdfUHEzeWppNjJTRkdZLUpicGJ2emZnanFEbWNlWUh4M3JqbWplRWZhTWFMb1NzdGRxd28yYjVZNnkwVExKY05EWFZweXhBYnlVdHd5OUtiWE5CTUxCZkR0QWE5NFJFVTd1YnYxcV9fbTJyQ0k3TVJsU0lMcVR2Tl8tNUpGT05EUUJpUDZMbW1ZU1dKLXpIb0E5TXZNc3lmTl9pemtWVTVyOHI1ZGJDdEdtT1pmYUVJcklB?oc=5",
@@ -46,6 +88,20 @@
    "mw": [
     "আলোচিত"
    ]
+  },
+  {
+   "title": "নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
+   "url": "https://sangbad.net/news/27084/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17985527529562_social.jpg",
+   "published": "2026-12-29T20:58:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "নতুন বছরে নুসরাত ফারিয়ার চমক ‘লায়লা’",
@@ -76,19 +132,18 @@
    "mw": []
   },
   {
-   "title": "বোরখা পরা নারীকে বিস্ফোরণ ঘটাতে দেখানোয় ‘কিং’ নিয়ে নতুন বিতর্ক",
-   "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxPNTlEVk9FLXNPN1gxbUdaakowSUNJOGg5OGhQZm03YUdzdXR4NG1SRDB1SFFaenFoQ3ltTFpWRUJvSWxKX015WFVXYV9WeUlCMmwzQ3pLYTdLQTVfN2p2T2Zuem9uRlFPS2ZKakFqYmttRXdQdElsT0EwZWtRNmxPcUN0SXd3UXg2QUJqWm9xbUM4RmUzakV0elNfaU1WTnl5MUNSVnc0eWVfQVE2d0dSOEM0aU5jNmdiMmlZbWxQcEgyMFpWNXhMTTF0MER2b1lLMmcyV3VfRU52LU9kbHlOTFZsSEZvVlk0Yng2V3FmaUxaNkhwRWduOTVfTjhDMWRpLVFkNTNSaldkQWMtQjZKVzZ4LWJzUTYzdHB5VjJKaXVpSzFQaElpYXFGbTRhY3dERTNPNF9MTlgxbUEzS1I4Ung0MXY4VGJXOFBISHlFYTJjT2VqQ0huMDlMZ1NRS0IxSDUzNmk3SG1ocGZ4a1NkN0J3ZTZJV0FUdnduMHFiWnZjS0J3LUZyTzY5VU1SdjQ5T19oM3M5LUViVGdVM080d3A0b3hzSGdmaFgweGFMRDdrc1NKTnJ4STg4SG41TVBqdlpWQ3IzZG8ySkt6ZmdPUFN5YnpnTXpJYklDV2NQNWdFSGFpbTdFbExEdDJyYzI5UzgyT1pYZjNXZzlkREdlRzNTS29NekNndzlNOF9XSk9feFRxdGk0SUdaZzRqT0F2WGM4cy0wNTBFY2lHZzhzNHNtTzRlc0ZhNWJ1S2p3SE52Q1FScVFJRXBuUmNOVlJKSy10VjYwZ3A3R284MnhuNGd3WTc1aDJ0VFRabW1DMmtXbTlITlM5T2tPSWc4RDNOUW9yYnh1QzBidEl0dHF1bUZVMjJiRWhNa2llNlpCZ24xOUtpdElFcS1OMGdJb216RkRZRy11d0RDREkyT2ZvdGpxY3l1NDlseFhyZQ?oc=5",
+   "title": "একের পর এক হিট সিনেমা, বক্স অফিসে হাজার কোটির পথে মামিথা বাইজু",
+   "url": "https://news.google.com/rss/articles/CBMiwwVBVV95cUxNeENzQjktR29lQmE3azJtbGhQZ0ZWdnpsQkpJZmF0UGZLTjFtcDBZaUtUbmRnRnBkanVGM1ZKcDV0cXNZemZTS2ZURmIwUjdmQkF1ZDNFN2gtMk1fbTFwM01YcjFidkFnWTIwc0Z2dE0tSlNZM0xuWE9YcVV4UkJpZEJSZThBUmx6TjRjUUVUdjZJQjZCLWlyXy0yVi15NjJkVmJERTNzbTF6VkRWZ2NGV1VkamNXdjRmcGZzOFVMTEFJT0J5R2x4eWc2bEVTWkliQnk1bkJONGpSMTNOTWcyWmw5UjM5T0x2cHUzSlVjUnFmek9pYTdCY0p6QjNDVi1xeXRwdTFkRGZQRFBTT1NjZ3JwMTc3bGk2dXZ2YW9jUnpLaFduMkRXRzNwVUVxNTdHbW5DVGJhbzNaQ1V5aUdDSXg5ejZtdGVwOHBGSGVzMXdGaEYyVWZ1Q1FnTmlKZ3ZhdEI0VmNXTThBUTAzOFpwVU1kZVpuUXhoTkw4SEFqbnFDU3N3dWtzVXI3cHlqdDNaM3NlaDVpeHpweUVmQ3NsLTFEUU1RZ1JvVU9oaXZHWHBRbGVLMnBSNjMxSGZNWmpEalhBaWZUMndFZmt1Z2dIT0RqMDMtd3dkMmY3UVFuWXRqaHBQN3h2UFZFdHc4UnRYOHEzRnpRN2tWb1h1Tk1QTENZTVctQzd2RV9sWHhsR0lkNXFvUWIwZmR3WmFKbkVsOUFid3J4bFJWekUwMGFfRVVndmtYQll0c3ZuakJOd2pjOGlkUmR5WERVN3Yxa3k3aWoyZlVNSWxYUUxtNlpvdEtoYVJIMUJvOTVMbE9DQTBnWEJfXzBCQUNoZldoTE4xMnJ1aEZnWENJZk1VejBrMWcyWTJsallwam9NWjE5RHZ6VndEeEZlcWZXREo1eFFVa3p3NVBwS2w4VXZxZEl2a3hGQQ?oc=5",
    "source": "bd-journal.com",
-   "category": "অন্যান্য",
+   "category": "ঢালিউড",
    "image": null,
    "published": "2026-12-29T14:45:00+00:00",
    "trending": false,
    "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
-   "mw": [
-    "আলোচিত"
-   ]
+   "mw": []
   },
   {
    "title": "বোরখা পরা নারীকে বিস্ফোরণ ঘটাতে দেখানোয় ‘কিং’ নিয়ে নতুন বিতর্ক",
@@ -114,20 +169,6 @@
    "published": "2026-12-29T14:01:00+00:00",
    "trending": false,
    "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
-   "url": "https://sangbad.net/news/27084/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17985527529562_social.jpg",
-   "published": "2026-12-29T19:58:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -190,6 +231,19 @@
     "somoynews.com.bd"
    ],
    "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "বিয়ে নিয়ে প্রশ্নে বিরক্ত ভাবনা",
+   "url": "https://www.atnnewstv.com/details/34944",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35568.webp",
+   "published": "2026-12-29T18:55:18+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -393,10 +447,12 @@
    "category": "ঢালিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/actress-1798536756.jpg",
    "published": "2026-12-29T09:36:02+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-journal.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -435,12 +491,13 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35555.webp",
    "published": "2026-12-29T15:17:18+06:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "khoborpatrabd.com",
+    "manobkantha.com.bd",
     "risingbd.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": [
     "মৃত্যু"
    ]
@@ -519,6 +576,7 @@
    "published": "2026-12-29T08:13:00+00:00",
    "trending": false,
    "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -908,16 +966,18 @@
    ]
   },
   {
-   "title": "‘আমলনামা’র জয়জয়কার, পুরস্কার পেলেন জয়া থেকে তটিনী, আর কারা",
+   "title": "চ্যানেল আই ডিজিটাল মিডিয়া অ্যাওয়ার্ডসে চরকির জয়জয়কার",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05NkIzVDlueG5ybVNOQWcyYmExcVlSUmpDYnBTS1doZVRxd05qamxMbGYzbHRzMHBQbWo4dE1BcXVyU3g3LWtjYkJhTTY5VXYwN093S1lIQ25tZUJzSnZlbmRGRmd0QdIBc0FVX3lxTE4teVNmcWpYV3RvMUdka3g3eDlORGxrOThoMTJFZG0zVGRfeFVlUS1aeUZ1Z2NjQmlDYXpNcThrbk1OYS1hOEtfOTNtcVpxdzc1V1laUDdPY3VuNk9LSnU2b0tscHpZcnNhYmdjU3dwVGIyUk0?oc=5",
    "source": "prothomalo.com",
-   "category": "অন্যান্য",
+   "category": "ওটিটি",
    "image": null,
    "published": "2026-12-28T18:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "risingbd.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2670,21 +2730,6 @@
    ]
   },
   {
-   "title": "শাহরুখের মাথার দাম ২৫ লাখ রুপি পুরস্কারের ঘোষণা",
-   "url": "https://sangbad.net/news/26793/",
-   "source": "sangbad.net",
-   "category": "বলিউড",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983688557762_social.jpg",
-   "published": "2026-12-27T16:52:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "আলোচিত"
-   ]
-  },
-  {
    "title": "তানজিন তিশার বিরুদ্ধে গ্রেপ্তারি পরোয়ানা জারি",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zNEJlUnB2d3dkcmk5ZWJjRXlXNlczVFpqTG5TWnlaeDdzQUh4T2hfZU9qNjFKSFlaZS1ZdXlVajNEOWE5UU1PSGdTYjhyVUVOX0hWZzdBenFOeXJyVzVv0gFSQVVfeXFMTlBqNlFodlRpcnlUS2xfRmhRNWs5Q3lDN21RaUFQdmc2UmI0RGNPaHJzVEwtZGNPemtCYlVDRmJuaTNHcGN1WlZ0X0xjTHZrNGlMdw?oc=5",
    "source": "risingbd.com",
@@ -2699,19 +2744,6 @@
    "mw": [
     "আলোচিত"
    ]
-  },
-  {
-   "title": "তিন দিনে কত আয় করলো শাহরুখের ‘কিং’",
-   "url": "https://sangbad.net/news/26786/",
-   "source": "sangbad.net",
-   "category": "বলিউড",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983677673470_social.jpg",
-   "published": "2026-12-27T16:35:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
   },
   {
    "title": "অভিনেত্রী তানজিন তিশার জামিন বাতিল করে গ্রেপ্তারি পরোয়ানা জারি",
@@ -2934,19 +2966,6 @@
    "mw": []
   },
   {
-   "title": "ভক্তদের আচরণে ক্ষুব্ধ বিরাট কোহলি",
-   "url": "https://sangbad.net/news/26743/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983580031213_social.jpg",
-   "published": "2026-12-27T13:47:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "পূর্ব এশীয় সিনেমার বড় উত্থান",
    "url": "https://www.ajkerpatrika.com/entertainment/cinema/ajpv68tdak10h",
    "source": "ajkerpatrika.com",
@@ -2987,22 +3006,6 @@
    "mw": []
   },
   {
-   "title": "তানজিন তিশার জামিন বাতিল, গ্রেপ্তারি পরোয়ানা জারি",
-   "url": "https://sangbad.net/news/26741/",
-   "source": "sangbad.net",
-   "category": "অন্যান্য",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983569034125_social.jpg",
-   "published": "2026-12-27T13:25:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "আলোচিত"
-   ]
-  },
-  {
    "title": "ঢাকা আন্তর্জাতিক চলচ্চিত্র উৎসবে বাংলাদেশের সাত সিনেমার লড়াই",
    "url": "https://somoynews.com.bd/news/entertainment/6bf67cfa86de",
    "source": "somoynews.com.bd",
@@ -3022,11 +3025,13 @@
    "category": "বলিউড",
    "image": "https://www.atnnewstv.com/assets/img/news/35447.webp",
    "published": "2026-12-27T13:13:02+06:00",
-   "trending": false,
-   "trend_term": null,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "dailyinqilab.com",
+    "somoynews.com.bd"
+   ],
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -3037,14 +3042,13 @@
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/1-1798355466.jpg",
    "published": "2026-12-27T07:11:54+00:00",
    "trending": true,
-   "trend_term": "5টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "bd-journal.com",
     "kalbela.com",
-    "risingbd.com",
-    "sangbad.net"
+    "risingbd.com"
    ],
-   "trend_score": 5000,
+   "trend_score": 4000,
    "mw": [
     "আলোচিত"
    ]
@@ -3063,23 +3067,17 @@
    "mw": []
   },
   {
-   "title": "শাহরুখকে হত্যার হুমকি, মাথার দাম ২৫ লাখ রুপি ঘোষণা",
-   "url": "https://sangbad.net/news/26738/",
-   "source": "sangbad.net",
+   "title": "দুর্গার সাজে নারীদের মারামারির দৃশ্য, আইনি নোটিস পেল শাহরুখের ‘কিং’",
+   "url": "https://news.google.com/rss/articles/CBMi_AVBVV95cUxPVlk2VUJwVDVOS3NLN2tIQUltUW9kMDRJWFctcnp1b0dpOWN0MUhCX0d5Njh5QUU2SjZ6b1RuenZjdzFjV1NBQ1ZPS3FnWjNuY2Rray1sT3BibldCQXQxbTVvSWVBMURBcFc4OTN2SV9ZMFl5UmYzODZMaWNaSWVLbGdiX3BXQ3JIZmJ4Q25VTTdnbGlhYzB3LWtaTFdCaEdPclozdzJYV2pTTGtrWGdMZlhQMGFpdU5hUGRRZ2xPV3lCNHJyVFpDUFNfc01kSVNYbGZKVjd1eUlhUW1CdThjR0V1MHNQcEFYTnM5OU9OeEpDSlg0WU42dk5kSkx0MTZFYWxMMzQ1aGp4eU1jLVlpekdDMGFUSzhxcnpnbjdXQ0Riekx0YmtuakNsaDM2Q3pyT3k4SFRtQ2hkeHdXeXpvcVlLWDhFZDlvVTQ3WGdMdTltMy1JWXg3bEp3aE1jRldDZDZ2R2E0MVhaWkxmY1otSnFISVFVdDdMdGZSXzZvWC1relRDaFNUQWphUnJQMjNwZktvbXpQRWtlZXBsUmpJYWpVM2Vad2NtaDhxUEh5ZW1rRThqS0M1QVotN2ZfWXJwcFJwbDZHSzRrUTRiNzlXbHFvUnhFcjBhVzR4cWtfb1JFWktYQlRtUmFwQU1aa2V3bERvZVctZEtQYXljWlFWVHgyZ1RON1l5UlZVUG1YOWcwV20yTU15TWxJQjFOMmg5dWp0TFUxUGJHNFBOQmVENEhfNkhpUzlZYWZCdHZiR0dRWVkwenpHZDh3TWQ4QTFWWkZLZ3JPYWtPQ3MzUHk4SVQwdFlsaTRxSnJkYXJDM3ZubDZMZVZhY2N3YXZuNEhSQ3A2S0tLMmxfTEJEZGFlOUpmOV9ocEg4dGJCeE5CSVlScWIxQlZKZTFxc1RWRXhjM1Y4Sjd3NWFSQ0J6ZzVESFIxN0NCSngyVWJjYndidDJwZVVzdkllYVFJeDNUMG9LdE4tSVQxZmFFRFA1NFdrd0s2bGhkSVRhNXJUaA?oc=5",
+   "source": "bd-journal.com",
    "category": "বলিউড",
-   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17983553805835_social.jpg",
-   "published": "2026-12-27T13:07:00+06:00",
-   "trending": true,
-   "trend_term": "4টি সাইটে",
-   "also": [
-    "atnnewstv.com",
-    "dailyinqilab.com",
-    "somoynews.com.bd"
-   ],
-   "trend_score": 4000,
-   "mw": [
-    "আলোচিত"
-   ]
+   "image": null,
+   "published": "2026-12-27T07:08:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "নতুন বছর চমক দেখাবে শ্রেক-এলসা থেকে সুপারম্যান",
@@ -3409,6 +3407,19 @@
    "mw": []
   },
   {
+   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-26T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "১৮ বছর পর জেনেলিয়া",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SaVZEQTA2V0taWk90UGZWYk01MlVhclVLMGNDZm11SGlKSUNyZGdvd2VxQVlWa0lyV2xqTnBhOEUyZ0ZPRi1FRzBwUnlCU1BkZEJYNFVsa3JZaFRzcEc3elpHTGR5VWlSZU9RU3FHMkw1U1E?oc=5",
    "source": "bd-pratidin.com",
@@ -3426,19 +3437,6 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82bjhST0JZWldZamhLQlY3LTluV2liMTRBNk5wMUJuOGRkTngxRGphNlV2TlUtNFpmSlVySnVwOUlKRFZNcEhWaXdGLUgwbzlyT2VVN3QyR0l0bkIzYWN1Sm5uaE9WVHRPR1NpbnhoQ04zLWM?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-26T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "শাহরুখের ‘কিং’ ছাঁটা হবে ১৫ মিনিট",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVkxCTlhuTkpmV1g2LVRDdFZEdExyYkYzb05scVdhLTVoajRHUk5HS3dLcG04UW5Ta1lUM2dTejZVcjBkWHN6VGR6NjRLZm1QbUJzODN2M2hXT0FXekxtRWpfb2dCYnZMOWViaU4xbGRBTWc?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "বলিউড",
    "image": null,
    "published": "2026-12-26T18:00:00+00:00",
    "trending": false,
