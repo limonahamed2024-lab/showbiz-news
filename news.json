@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T09:50:08.034007+00:00",
+ "generated_at": "2026-12-29T10:48:12.000564+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
-  "risingbd.com": 16,
-  "prothomalo.com": 30,
-  "bd-pratidin.com": 34,
-  "somoynews.com.bd": 23,
+  "risingbd.com": 17,
+  "prothomalo.com": 31,
+  "bd-pratidin.com": 35,
+  "somoynews.com.bd": 25,
   "jamuna.tv": 2,
-  "atnnewstv.com": 10,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 12,
@@ -20,7 +20,7 @@
   "kalbela.com": 13,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 10,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,61 @@
   "dainikbangla.com.bd": 11
  },
  "items": [
+  {
+   "title": "শাকিবের পক্ষে পুরস্কার নিলেন বুবলী",
+   "url": "https://somoynews.com.bd/news/entertainment/4adfaa14b2bc",
+   "source": "somoynews.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/125363-1798540824.jpg",
+   "published": "2026-12-29T10:41:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "স্ত্রীর স্বপ্ন পূরণে স্বামীর লড়াই, মন ছুঁয়েছে ‘আকাশমলো ওকা তারা’",
+   "url": "https://somoynews.com.bd/news/entertainment/4e825236ce90",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/1-1798540325.jpg",
+   "published": "2026-12-29T10:33:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এবার বোরকা বিতর্কে ‘কিং’, শাহরুখের সিনেমা নিয়ে থানায় অভিযোগ",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lOVR5Ylo5NmhRN1d3cEg0RE9USW0tdVBXQ1BQRElqaVNmQ2R3NGV6OUl4T3FYcldabDZIa0VEdjFUZk9hMVloYjI5T3FnVVY1elJiYzlOMExzem5QaC1NOVJHamZHS2d2R1ZkVjNB0gF7QVVfeXFMUGtQSXBjVnBmZGxvR3B6UW9XOFNlY09mZzVWeWNWMTBqeVY2NV9SX2ZmbXJUdU5KdTJ4NExFeEtKaGoxY3ZWMjBfWTdzaDdqTEZCVlRQYVlyRzRyQnBtX2hBMWhSQ0t4dTFHcl9xdDJDVE9PX045RFRaaUhR?oc=5",
+   "source": "prothomalo.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT.8zqp1FYIXboq9wc7SjN3HA&pid=News",
+   "published": "2026-12-29T10:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "জলসা বিবাদ নিষ্পত্তিতে মোটা অঙ্কের প্রস্তাব অমিতাভের",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHdno3NG54N1lDYkN1akRia2UtSW53SmFNMi05LWZjY1VrRmdhaFkyc0Z0VHZwNHBsS3FOeGtfWG5ubGtJb3dHTi1FeGpxUG9kcjVPSGtzM01URkcwWlYwRVZzckl4WUhTU1A2bA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-29T10:17:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "একের পর এক বক্স অফিস হিট সিনেমা, কে এই দক্ষিণী নায়িকা মামিথা বাইজু?",
    "url": "https://somoynews.com.bd/news/entertainment/e857d03297b4",
@@ -51,6 +106,19 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.ddfN3ka_V_5EIw0eaHj03A&pid=News",
    "published": "2026-12-29T09:28:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "তারকাবহুল ১৫ নাটক নিয়ে যাত্রা শুরু করছে ‘গোধূলি’",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hRzQ3bkhmbFFXQXZkSG9tNkw1cG54ckk1WE1QTkQwZ3d5NHFiaWxmZVhmeFZPSUFwcDZ1bDcwQ240cG42V3gtMW9TUW52S2doT3BndWZMc25JVmN4Zjdz0gFSQVVfeXFMTktCYlN6amtKYmdFYkZyQmpoS2UzZXFlQy1OVjhqQ1U3NG43N2tuLXBJd1JMWjhmUWZQVWgwQWJMQmxJSl9iWFFHYnNsQklYcUdXQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "টেলিভিশন",
+   "image": "https://www.bing.com/th?id=ONUT.LxzRu4I-Zkw4MCdLbDifcA&pid=News",
+   "published": "2026-12-29T09:20:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -283,10 +351,12 @@
    "category": "ঢালিউড",
    "image": "https://file.manobkantha.com/assets/img/202612/og_1798522533_684e6d2e306ab4af8f36.jpg",
    "published": "2026-12-29T11:32:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2864,7 +2934,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11VV9SSzdRbnNNNHdFQlJTT3NqOC0zOWwtcFNnX2hvX0dhYmFibTBuVWs2THBLT2Jub1BZUGdBUEIxNFlVN096ZF96TUNOaG1YSWlGcWJaMEdOZHFaVU54cw?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.WG_hRR6PNOSZZK--hWcDBw&pid=News",
+   "image": null,
    "published": "2026-12-26T20:54:09+00:00",
    "trending": false,
    "trend_term": null,
