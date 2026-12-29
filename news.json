@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T01:15:22.002126+00:00",
+ "generated_at": "2026-12-29T03:59:17.345282+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
-  "risingbd.com": 14,
-  "prothomalo.com": 24,
-  "bd-pratidin.com": 34,
+  "risingbd.com": 15,
+  "prothomalo.com": 26,
+  "bd-pratidin.com": 35,
   "somoynews.com.bd": 18,
-  "jamuna.tv": 0,
-  "atnnewstv.com": 7,
+  "jamuna.tv": 2,
+  "atnnewstv.com": 8,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 6,
   "sangbad.net": 12,
@@ -15,8 +15,8 @@
   "suprobhat.com": 0,
   "bd-journal.com": 6,
   "alokitobangladesh.com": 0,
-  "sorejominbarta.com": 4,
-  "khoborpatrabd.com": 1,
+  "sorejominbarta.com": 5,
+  "khoborpatrabd.com": 2,
   "kalbela.com": 5,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
@@ -31,6 +31,87 @@
   "dainikbangla.com.bd": 11
  },
  "items": [
+  {
+   "title": "শাকিবের পুরস্কার বুবলীর গলায়, মঞ্চে আবেগঘন মুহূর্ত",
+   "url": "https://www.atnnewstv.com/details/34905",
+   "source": "atnnewstv.com",
+   "category": "ঢালিউড",
+   "image": "https://www.atnnewstv.com/assets/img/news/35529.webp",
+   "published": "2026-12-29T09:49:15+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "স্ত্রীকে মহাকাশচারী বানাতে স্বামীর লড়াই, দুলকারের সিনেমায় মুগ্ধ দর্শক",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91OFpGQXprMmRONUNsZzNHSWRKU1I1aUg3c29jWXFvSUdZNVZLYmlZWEtUcWZ4cjFlaGlPanVKakpES0UtbW1hTTBuY3E3eUNEamJFeDlpY0N0MXVYQ3p4LVdsVFYxR2NfZVkteA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-29T03:10:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বছরের প্রভাবশালী ৬ খলনায়ক",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZdEdyeVhIU0hYVjlfYlo4ckJfRTJxNjhNeWg2SzlyMDJwVW9MYVR5X29vOUVIMkt5Mjctd1p4WVVzc0xmQVBxVEdfRkxiQ3pWVmdwTENKMTBkR29oS0tF0gFSQVVfeXFMTmZSNVNIZXM1TjI3TXFLV2FMR1VfSG5NZG5MbFlyNmg3UWRTcGdibzJWbExKUmZ1XzhVZjVuVTVpV2lEeGZJXzVDZGl3ckNwYzg2dw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-29T03:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাকিবের মেডেল বুবলীর গলায়, অনুভূতি জানালেন অভিনেত্রী",
+   "url": "https://sorejominbarta.com/entertainment/article/1006723",
+   "source": "sorejominbarta.com",
+   "category": "ঢালিউড",
+   "image": "https://sorejominbarta.com/news-share/1006723/9ed98415a65c47aa.jpg",
+   "published": "2026-12-29T02:48:10+00:00",
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "atnnewstv.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "ফিরেই চমকে দিলেন দুলকার, আলোচনায় অন্য রকম সম্পর্কের গল্প",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nZlJlQTZDS1NxQy1SM2JIdzNLSV85MnZQbUJDblJHMkR4amRzX2xtMDN5ZVVtZGlpS0VGVUZSZlQxT3hrNHBPcDQ4eVRxa0s4cnpYbndWU3ZRVzdXa3Z4ZkNRcXZIcjdNbUFrdjhn0gF7QVVfeXFMTkpqVjhDYWotSWhoWXFndE9raU9Rb3RxVUl0ZlBjWE9vZS1xVGcyUVNZSHhLdE4wMk9UUFJyX1MtSktaMlBmVm95OWRHdi1MUlFRVThvZ0EtZ3BFbjNrdGpFQUFFN3BUbGFrY0Y0dU1lVHcwNVFTSG1UM19j?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-29T02:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ভিউয়ে এগিয়ে কার নাটক",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWFhWWnlfM05IVWZpdEpUSHZlck13LUVaZDFXdnZ1REVoMDBEaFgtVzNqeUhLZE51OWhEcnBUdkloVnZGRmdEWWpCcTdDUlhRMzROYnBRNDRQSE8wMHUxbmtkeXDSAXJBVV95cUxPZ2UzM2lVQTB1cDM5NmhfdHhPZUdXQ0wxQm9aSnplSG9GWGxFVTJHbEJ5MkV5eHdYWEZhRlRvUXZ1ZEtRc015VkRRZXZaWXpNX2hDQ1BkVFB4TnF0UjNxVGUtZEVaRE5TX0ttdFhwLXlaV0E?oc=5",
+   "source": "prothomalo.com",
+   "category": "টেলিভিশন",
+   "image": null,
+   "published": "2026-12-29T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "আদালতে আত্মসমর্পণ করে জামিন পেলেন তানজিন তিশা",
    "url": "https://sangbad.net/news/26928/",
@@ -126,12 +207,39 @@
    "mw": []
   },
   {
+   "title": "সর্বকালের সেরা ৩৭টি ফ্যাসিবাদবিরোধী চলচ্চিত্র",
+   "url": "https://khoborpatrabd.com/news/21965",
+   "source": "khoborpatrabd.com",
+   "category": "ঢালিউড",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-13.jpg",
+   "published": "2026-12-29T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "‘কিং’ সিনেমায় সুহানার কঠোর প্রশিক্ষণ, মেয়ের পরিশ্রমে গর্বিত শাহরুখ",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YMlpHRkpYVzl6N1EtbEZnekZNMExPczA3MWk3bHRqVDhjNjlMN2JLcERoMU41WWVWWG05NWVTaXhRSHlDUjJydERrNlRHRnExak92R3dRTmtVbXR1TVlzMzA0SGs4Zw?oc=5",
    "source": "dailyinqilab.com",
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.4vLlCp9cPDYZYLfm6pEF0w&pid=News",
    "published": "2026-12-28T17:59:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রিন্স মাহমুদের হ্যাটট্রিক!",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ITTR0Zy1VSzJmbmhnckk5aHR4MFpxNFI1SXpwdDNfejBsU0diUzdQbU5oUl80X2dZQ3Nkd0hEb3hxUGtFdUhaVXBVZzNwX0JleUJSVg?oc=5",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-28T16:03:52+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -315,10 +423,10 @@
    "category": "অন্যান্য",
    "image": "https://www.ajkalerkhobor.net/2026/12/28/ak_1798439396.jpg",
    "published": "2026-12-28T12:26:45+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "বাংলাদেশ পুলিশ",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -491,6 +599,26 @@
    "mw": [
     "আলোচিত"
    ]
+  },
+  {
+   "title": "আদালতে হাজির হয়ে জামিন পেলেন তিশা",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZblNVa0F3MGNaeGt2VHVwcWo1STc3RUpXeFRDbEc3algtUkJVSTFmWkppZlJkbFFsZW41MWE5NmxTVkFaTEN1VjNKWFJZX3AwbFY2Sg?oc=5",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-28T10:55:31+00:00",
+   "trending": true,
+   "trend_term": "7টি সাইটে",
+   "also": [
+    "ajkerpatrika.com",
+    "bd-pratidin.com",
+    "dailyinqilab.com",
+    "kalbela.com",
+    "risingbd.com",
+    "sangbad.net"
+   ],
+   "trend_score": 7000,
+   "mw": []
   },
   {
    "title": "আদালতে হাজির হয়ে জামিন পেলেন তিশা",
@@ -1686,7 +1814,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zNEJlUnB2d3dkcmk5ZWJjRXlXNlczVFpqTG5TWnlaeDdzQUh4T2hfZU9qNjFKSFlaZS1ZdXlVajNEOWE5UU1PSGdTYjhyVUVOX0hWZzdBenFOeXJyVzVv0gFSQVVfeXFMTlBqNlFodlRpcnlUS2xfRmhRNWs5Q3lDN21RaUFQdmc2UmI0RGNPaHJzVEwtZGNPemtCYlVDRmJuaTNHcGN1WlZ0X0xjTHZrNGlMdw?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.iXtkvihE9u6Pw9poziPahQ&pid=News",
+   "image": "https://www.bing.com/th?id=ONUT.prngzbIceQb79dD64jeBLw&pid=News",
    "published": "2026-12-27T10:46:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1974,7 +2102,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VTkEwNmh6SjQxMDFBQUZ3UDdiVUg3UEZYQUU4eFdjSTJhNnhvSnlRSGxmVWZQZGF2akVyTmhKa1Ftbm9ndFNtREJ3d1phQk95V0k0UHBiUGxDZVZjVmpvRFFoT1R5Zw?oc=5",
    "source": "dailyinqilab.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.yuzxuEnrMMT0R2v6SCP0Gg&pid=News",
    "published": "2026-12-27T07:29:28+00:00",
    "trending": false,
    "trend_term": null,
