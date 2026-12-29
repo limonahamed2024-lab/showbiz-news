@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T08:52:53.788056+00:00",
+ "generated_at": "2026-12-29T09:50:08.034007+00:00",
  "date_bd": "2026-12-29",
  "per_site": {
   "risingbd.com": 16,
-  "prothomalo.com": 28,
+  "prothomalo.com": 30,
   "bd-pratidin.com": 34,
-  "somoynews.com.bd": 22,
+  "somoynews.com.bd": 23,
   "jamuna.tv": 2,
-  "atnnewstv.com": 9,
+  "atnnewstv.com": 10,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 12,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 6,
   "khoborpatrabd.com": 2,
-  "kalbela.com": 11,
+  "kalbela.com": 13,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 10,
@@ -32,12 +32,92 @@
  },
  "items": [
   {
+   "title": "একের পর এক বক্স অফিস হিট সিনেমা, কে এই দক্ষিণী নায়িকা মামিথা বাইজু?",
+   "url": "https://somoynews.com.bd/news/entertainment/e857d03297b4",
+   "source": "somoynews.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/actress-1798536756.jpg",
+   "published": "2026-12-29T09:36:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘কে কত বড় খান, দেখব’: শাহরুখের ‘কিং’ নিয়ে ক্ষুব্ধ অভিজিৎ",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKZWJqS2kwUGc5RDhiYWFJem1LcW9zVkpxbE9CUDhvQVVTS1pIOTJ3dTdJRHlQZ0FmY21MVlFnUUktTThTMkdlZkZac3RxVTd4N1FYb29QdXhPdHV5MDJERk5FSnc?oc=5",
+   "source": "kalbela.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT.ddfN3ka_V_5EIw0eaHj03A&pid=News",
+   "published": "2026-12-29T09:28:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী ঘিরে বিটিভির বিশেষ অনুষ্ঠানমালা",
+   "url": "https://www.atnnewstv.com/details/34931",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35555.webp",
+   "published": "2026-12-29T15:17:18+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "মিম থেকে ভাইরাল সংলাপ, নেট দুনিয়ায় আলোচিত সাত ঘটনা",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NQnBSa3cyOUczcWU3MjNuR2k1dEdoODlxM0ZFWDgzR3R3NVNFU2Rxc0hONGtyQ2x0OVNTeThfRHMxMHNCeWg4Y1NkSU9OSEZDSS13bkdvUWEzVVg5bTBkdWg0THZVNGVzdmhpNUF30gF7QVVfeXFMTVdNRTlORloyQ0ctckw4MWxDeUFZSm5TUXBua04zamx4Z0hYRmV1bm5WT29WT1ZwbVN5VWFaeVh2MTRTYWMta3VLX2hxN1htWjdWY3RwRmRTYk1naHlxZTV2OTEzMUtBRHRZaHJ5cmd4eUNGR1V4TUFVU0tB?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-29T09:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "রুচির বিবর্তন, দর্শক আর আকৃষ্ট হচ্ছেন না চটকদার প্রচারে",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16bFVuRGZtLWNVcEZWN09JTGJyUTUzNHYxTFhFblNTQzFlcXpuZ0lWbVpINXlmdmVLOE56VXh4LVJ5OU9vMEZoYi01QmdfcnpuOGpJcV9peDU1enU1a2xFQg?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.3W1jLku9WqcAXdyRcf85HA&pid=News",
+   "published": "2026-12-29T08:54:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "শাহরুখের ‘কিং’ দিয়ে বড় পর্দায় অমরিনের অভিষেক",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xcTQ0Tmw2RUFqcFBueUh5MFpaaFZJNndLdUdJeWhrOXM5ZDlQOHJTNUtkRWVGS1NwRk9MaWw0TDVHY0xoVnJxNTQ2QTJQcS1RWGpSN0tZWnRVT2tkX01JRDRoMC1rZw?oc=5",
    "source": "dailyinqilab.com",
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.-ldtmxPTt2ii0Xv8f6YOFA&pid=News",
    "published": "2026-12-29T08:35:36+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আলোচিত সিনেমার আইএমডিবি রেটিং কত",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ycHo3SnBFcmNDY0lCaElFVzcwbUdna1V4QjJ2d01pVHVlanhJeFY0c1BDS3pnemhSd2tlb3pRY1lldUNvRWl2MTRRc2I4MDNyRUFsdUJtM3FZRWNpdjh4RUwyYkx6cFRfcXFHTi1yc9IBfEFVX3lxTFBqemhXd0FOcm1XaWNYQjRSWW43aml5aGQ4TFg3VHhnbUhKMzdGLWZEZGtBeTZtS2N6dVNZZHJCZm5pb0Nlb0g4ZkJvbDZxNFBBaXpvVXZ6RnFmSVhrV3V2WmUyaXViMFZwVVVqNnJaUXF6ZjdDU0lLVzF2SkI?oc=5",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2026-12-29T08:30:14+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -118,7 +198,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IRnZxaVlLa01lNU1PUFlBOEVjbUxuNHdLRm80cFhiS216Umw0TVdIUktaa01xc25fZTV0Z2NKbkpvd01RcFVrRlBYVUpxVHk1TDZZdXZSLXBweGgzVWR3Z29lemVKX0E?oc=5",
    "source": "dailyinqilab.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.hScLRaFnrjoppNK4hrdi-A&pid=News",
    "published": "2026-12-29T07:20:45+00:00",
    "trending": false,
    "trend_term": null,
@@ -223,10 +303,10 @@
    "mw": []
   },
   {
-   "title": "শান্ত–লামহা–তুলনার নাটকের ১৫৬ কোটি ভিউ, কী আছে ‘দুনিয়া টাকার গোলাম’–এ",
+   "title": "১ দিনে ২ কোটি ভিউ! কী আছে ‘দুনিয়া টাকার গোলাম’–এ",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fdFpTX3lHbDRfUDJxbVBLbktLTnppVmhQR2NJQzd5c3N0NHlWTjhzTUNaclNjRm9CQ2tCRkIzV2pJQnpYT0NSYmU2aGdhOFVrZDZBV2ZWYkZ6VzVmaGE3RlFkTnHSAXJBVV95cUxNUUQ4RzMzTEFZbTlZNVJGWU9TU25XNXBPNm9VNmdPaTJrWmp6Z1dtUVZsQTBmZEJEV0lCNzRpQzhVUTdKQW5XSEo3OFJaQk5POGJsM0E3ZWtsZ0dEcVB6N0VpMWRneG5NZkl1eHhCYVMwSmc?oc=5",
    "source": "prothomalo.com",
-   "category": "টেলিভিশন",
+   "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-29T05:30:00+00:00",
    "trending": false,
@@ -549,19 +629,6 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.4vLlCp9cPDYZYLfm6pEF0w&pid=News",
    "published": "2026-12-28T17:59:10+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "প্রিন্স মাহমুদের হ্যাটট্রিক!",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ITTR0Zy1VSzJmbmhnckk5aHR4MFpxNFI1SXpwdDNfejBsU0diUzdQbU5oUl80X2dZQ3Nkd0hEb3hxUGtFdUhaVXBVZzNwX0JleUJSVg?oc=5",
-   "source": "jamuna.tv",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-28T16:03:52+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -927,26 +994,6 @@
    ]
   },
   {
-   "title": "আদালতে হাজির হয়ে জামিন পেলেন তিশা",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZblNVa0F3MGNaeGt2VHVwcWo1STc3RUpXeFRDbEc3algtUkJVSTFmWkppZlJkbFFsZW41MWE5NmxTVkFaTEN1VjNKWFJZX3AwbFY2Sg?oc=5",
-   "source": "jamuna.tv",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-28T10:55:31+00:00",
-   "trending": true,
-   "trend_term": "7টি সাইটে",
-   "also": [
-    "ajkerpatrika.com",
-    "bd-pratidin.com",
-    "dailyinqilab.com",
-    "kalbela.com",
-    "risingbd.com",
-    "sangbad.net"
-   ],
-   "trend_score": 7000,
-   "mw": []
-  },
-  {
    "title": "আদালতে হাজির হয়ে জামিন পেলেন তিশা",
    "url": "https://www.jamuna.tv/entertainment/670513",
    "source": "jamuna.tv",
@@ -967,6 +1014,26 @@
    "mw": [
     "আলোচিত"
    ]
+  },
+  {
+   "title": "আদালতে হাজির হয়ে জামিন পেলেন তিশা",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZblNVa0F3MGNaeGt2VHVwcWo1STc3RUpXeFRDbEc3algtUkJVSTFmWkppZlJkbFFsZW41MWE5NmxTVkFaTEN1VjNKWFJZX3AwbFY2Sg?oc=5",
+   "source": "jamuna.tv",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-28T10:55:31+00:00",
+   "trending": true,
+   "trend_term": "7টি সাইটে",
+   "also": [
+    "ajkerpatrika.com",
+    "bd-pratidin.com",
+    "dailyinqilab.com",
+    "kalbela.com",
+    "risingbd.com",
+    "sangbad.net"
+   ],
+   "trend_score": 7000,
+   "mw": []
   },
   {
    "title": "সেরাটা আসা এখনো বাকি—কী বার্তা দিলেন শাকিব খান?",
@@ -1016,7 +1083,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ESnNDTWtGal9tQnZWYTg4dTEzdktCSTBBM3NmU0Z4SDZQd0JGMU91aVMwZXA3bDRKc0xZRzY5dzU4dXRxRGd1dE5BVXhiSnpMQkJTbEFCUENjQVFpMFdpNDlxYUpfN1R3ZGRFQVJB0gF7QVVfeXFMUG0wREhVSU95clFoR3c5WDJiSmp4UEFUS2dkeFQwUmV6LXRXQnhkb2xTcEoyU0Q2SVd5S2xFZllmRjBuTlMydHpSV0FsUjhkLTdaQUFRYVVYeDhpT0FhdXlrcW9WYXVYclZRQlV4bUthbFR0Z2RDaHMwRG9N?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.-jCF83Ra22Ddi_gWqwritA&pid=News",
+   "image": null,
    "published": "2026-12-28T09:35:00+00:00",
    "trending": false,
    "trend_term": null,
