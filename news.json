@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T18:44:07.019442+00:00",
+ "generated_at": "2026-12-30T19:48:50.435251+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
   "risingbd.com": 16,
   "prothomalo.com": 22,
-  "bd-pratidin.com": 15,
+  "bd-pratidin.com": 16,
   "somoynews.com.bd": 23,
   "jamuna.tv": 0,
   "atnnewstv.com": 8,
@@ -31,6 +31,19 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "মুক্তির আগেই বাজিমাত রাশমিকার ‘মাইসা’",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xVHNxUEdRb2lHdnd0ckxBb1BBaVJFek0zbUNrSVVPVmxydTE3bEk2dTBMZ01GaC1JaXNxNjZHOWFnZFdNYTZaRnF4R01ZSm9oWDI5LWhmU1N1T1B1Z3pJQlIwV2FJSlF1VGlUMQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-30T18:45:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "বছর শেষে দেশের দর্শক নেটফ্লিক্সের কোন ১০ সিনেমায় মেতেছেন",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YTmhwenVtQ1FTdkZ5cE9rY1A2UG04NEpIRjVSZ0RxZE00U0ZsUjdQNThIdDhlcjFxaktjbXUwWE50bG5ySVU4bFlfUWZSOVZNSlJ3aWlUNnJycHpUN1ROVHEyd3FsVVRtUm1EbGxnTnZCZ9IBf0FVX3lxTE1ZSU8xbjA4eGxrcnJqT0xJWHkzOFk0U21pUGM0SnNjbjJOamk3eGp6bGZkeGJQcXVzcEU2Sy0yX1BtNElRUGs0R2dja3d1N0RmQ1NIcEU2N2p2QThNRXJzNFZ5RFlpODc1REg1aDRMMnN2VU5TOU5vQ3hmVElaZmM?oc=5",
@@ -414,10 +427,10 @@
    "category": "গান",
    "image": null,
    "published": "2026-12-30T09:07:10+00:00",
-   "trending": true,
-   "trend_term": "ভাইরাল ভিডিও",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 0,
    "mw": []
   },
   {
