@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-30T14:49:44.873020+00:00",
+ "generated_at": "2026-12-30T15:45:45.107210+00:00",
  "date_bd": "2026-12-30",
  "per_site": {
-  "risingbd.com": 22,
-  "prothomalo.com": 33,
-  "bd-pratidin.com": 23,
-  "somoynews.com.bd": 28,
+  "risingbd.com": 23,
+  "prothomalo.com": 34,
+  "bd-pratidin.com": 24,
+  "somoynews.com.bd": 29,
   "jamuna.tv": 2,
-  "atnnewstv.com": 12,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 11,
   "sangbad.net": 13,
   "manobkantha.com.bd": 4,
   "suprobhat.com": 0,
-  "bd-journal.com": 5,
+  "bd-journal.com": 0,
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 6,
   "khoborpatrabd.com": 3,
@@ -32,12 +32,52 @@
  },
  "items": [
   {
+   "title": "পরকীয়া, যুদ্ধ থেকে বন্ধুত্ব, হলিউডের বাইরের আলোচিত ১০ ছবি",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwbzNIQkY0MTU2V1pTUWh3blMtVy0zZGtGd1BXRUt2amxpS1FXekFXbThtZDhnNGRyT3RIWDZIX2trQy1PNlJfb093WXBtOUprMFNoLVRoaEx0UzFVVWZZblRKNkxBMmc3czBKRnF4MVZQd9IBf0FVX3lxTE1yS2Ffbkxzb0ZBcjNVdElMTlFwX3psMThDekI1cHE1eGxDVXRmSlA4NXdMMmNEY1ZoQXl4SEJBN3N0NC1VTjRQZVJQSGJIYWozWVVjejRjVUVaN1RRbGtQSmVhXzAzVzA0T3RPLVVUWWMxVmNKc0F2M1ZVb0hfVEE?oc=5",
+   "source": "prothomalo.com",
+   "category": "হলিউড",
+   "image": null,
+   "published": "2026-12-30T15:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এশিয়ার সেরা ২০ সিনেমার তালিকায় শীর্ষে বাংলাদেশের ৪ সিনেমা",
+   "url": "https://somoynews.com.bd/news/entertainment/b7afd61364c0",
+   "source": "somoynews.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/52-1798642203.jpg",
+   "published": "2026-12-30T14:51:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "এমন আন্তর্জাতিক স্বীকৃতি নিঃসন্দেহে আনন্দের: তুষি",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HcVZWRF9DM2RqT213OHlsdEx2dENONXMwMHQ3d2hvbWlxRUpWTjAzZ2hhVnkyRUpxZHFJVkxmblNDMmhFQzdUX2ZzeEtvTDA2T09SWlROVm1JVmZ5RV840gFSQVVfeXFMUEkwQ0VFRnQ0ak53cDQxRmZabkFrTUpJb3I2WHVrYV9wM2FIRF9KQjliSDZzLUhqTzFuMFFtMkNocWJ6OG9pWGZfMFpQNlYtZFFqdw?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-30T14:06:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এবার ‘জেলার ২’ পরিচালকের সঙ্গে জুটি বাঁধবেন শাহরুখ",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02TG5pZlJvTnZkNFNmam1IUWlCNGp4U0hiNG12U1R4N05XRndBdzc4ZGxXRVRjeGhWajVUeFc2dFdGd0wtazZyZG1Iak9XOFJRYTFBNmdwcXZtOUFGN19KZ0haZlVTcUY5N0NwaA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-30T13:45:18+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -128,7 +168,7 @@
    "mw": []
   },
   {
-   "title": "মান্না ভাই চিৎকার করলেও ভালো লাগত: আফরান নিশো",
+   "title": "‘অনেক পুরুষই সেই কথা বলতে চান না, কিন্তু মান্না ভাই স্বীকার করতেন’ বললেন নিশো",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mblhHaHUzZkQ2ZlBXTXJHOFUzckZ6VzhjUEJ6SUM5S0FxREZ3TkpZSU1kWTNpNzdVUmM5LTkyQjc3aFpFb09wTGdYSHE4cWJJTktYM0tsclFDNmp1a1kzYjRKN0Q3czRScTRRZ05jONIBfEFVX3lxTFAxMzUtNHVlcXk2TG9fNGgyR24wZUlhY3Vjd0ZoOW9zRDF1enczYTF6R3BOOHZUU3Y4d2swY2NlclplT1piNU4weE05VkpSdExzejdMZERsRnZPLVJlQ1plUzFKZmZLNXh6Q2R4TTNwUlBZT050czN5ZWRTNGg?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
@@ -362,13 +402,14 @@
    "image": "https://sorejominbarta.com/news-share/1007286/94d23c9a02f24442.jpg",
    "published": "2026-12-30T08:40:38+00:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
     "atnnewstv.com",
     "dainikbangla.com.bd",
-    "risingbd.com"
+    "risingbd.com",
+    "somoynews.com.bd"
    ],
-   "trend_score": 4000,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -2795,10 +2836,10 @@
    "category": "ঢালিউড",
    "image": "https://www.bing.com/th?id=ONUT.t98UmiBEG3v3k_jP57BKsg&pid=News",
    "published": "2026-12-28T06:31:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "বন্ধ",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
