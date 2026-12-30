@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T12:48:43.631464+00:00",
+ "generated_at": "2026-12-30T13:56:39.736505+00:00",
  "date_bd": "2026-12-30",
  "per_site": {
-  "risingbd.com": 20,
+  "risingbd.com": 22,
   "prothomalo.com": 32,
-  "bd-pratidin.com": 22,
-  "somoynews.com.bd": 27,
+  "bd-pratidin.com": 23,
+  "somoynews.com.bd": 28,
   "jamuna.tv": 2,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 12,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 11,
   "sangbad.net": 13,
@@ -20,7 +20,7 @@
   "kalbela.com": 20,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 2,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,50 @@
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "‘দার-ই-নিজাত’-এর শেষ পর্ব বাংলাদেশ ও ভারতের দর্শকদের উৎসর্গ",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTTmpLUzJaSUZOZlhRNC00eV9WXy1aWFROT2hHWVFHMzBWYnluZEJrRE1yMy1yXy1oUEdhSHFtbExaejMyaTREakZfUzRrb3p1S0N4VTBzQkM2cVhXS2dhZWJlRDZZY1lEOFA2aA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-30T13:09:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কেটি পেরি–ট্রুডোর বাগদান কি আসন্ন?",
+   "url": "https://somoynews.com.bd/news/entertainment/746b3b91f6aa",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/69-1798635421.jpg",
+   "published": "2026-12-30T12:59:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিয়ে"
+   ]
+  },
+  {
+   "title": "‘বাবা-মায়ের বিচ্ছেদ আমার জন্য আশীর্বাদ ছিল’",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02QWprdjJaMURMSVZzclVQSHR0TTVKYUJuelROSm9QSmdWeDhYSjIzSW9DOVo2eElDX2hWZ2FFWWNYSUxQZG5EQ1dDVXg1ZlVhN3RhS1NjMVNfRTMxNExN0gFSQVVfeXFMT0hIRGhnelloc0VxcGJvYTlra2xvT0xiZU1iSXppcGxBaURta2IyLWZQUjhRaWZjVVlDa08xMGd3czRwOWxveGt3d2lNcjdFMlFuZw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.LuRuU6eNxJyroFQCQPZVqg&pid=News",
+   "published": "2026-12-30T12:59:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিচ্ছেদ"
+   ]
+  },
   {
    "title": "আন্তর্জাতিক স্বীকৃতির ট্রফি হাতে নাজিফা তুষি",
    "url": "https://somoynews.com.bd/news/entertainment/a8b7320af002",
@@ -77,10 +121,12 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.AHSWG_J993vzfmNIPInd-w&pid=News",
    "published": "2026-12-30T11:11:04+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-pratidin.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -688,6 +734,21 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "বিতর্কিত ‘কিং’ সিনেমার জন্য কে কত টাকা পারিশ্রমিক নিলেন?",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TaWpZU1VWWVRLc0RKWFhfTi1ZQ0hYY1ZOS3B4bmdsSEs0TldoNFZVa0VNV0xpQ2tlVWJCSTg1bDVzV1NtcVhwb0s3ZTduTU1nNTFvdHREOWJwTUV2MU1j0gFSQVVfeXFMUG50elBzMXd6U0pRdlZVZjNiMmk5cVZvYTJZdHFyZGZfSU5aRnNOMktmQWFqbm8xU3NRVXVNLW53cFJMQ2VvbW1oc1B1TVg1dzNsUQ?oc=5",
+   "source": "risingbd.com",
+   "category": "ঢালিউড",
+   "image": "https://www.bing.com/th?id=ONUT.OlWAUgJnf3hJmiJ5jbdo8Q&pid=News",
+   "published": "2026-12-30T03:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
   },
   {
    "title": "বছরের শেষ রাতে কক্সবাজারে গাইবেন প্রীতম-রাফা",
