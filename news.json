@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T10:44:42.783941+00:00",
+ "generated_at": "2026-12-30T11:40:57.422834+00:00",
  "date_bd": "2026-12-30",
  "per_site": {
-  "risingbd.com": 18,
-  "prothomalo.com": 31,
+  "risingbd.com": 20,
+  "prothomalo.com": 32,
   "bd-pratidin.com": 22,
-  "somoynews.com.bd": 24,
+  "somoynews.com.bd": 26,
   "jamuna.tv": 2,
   "atnnewstv.com": 12,
   "arthoniteerkagoj.com": 0,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 6,
   "khoborpatrabd.com": 3,
-  "kalbela.com": 19,
+  "kalbela.com": 20,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 2,
@@ -28,9 +28,88 @@
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 5,
   "ajkerpatrika.com": 16,
-  "dainikbangla.com.bd": 10
+  "dainikbangla.com.bd": 11
  },
  "items": [
+  {
+   "title": "মান্না ভাই চিৎকার করলেও ভালো লাগত: আফরান নিশো",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mblhHaHUzZkQ2ZlBXTXJHOFUzckZ6VzhjUEJ6SUM5S0FxREZ3TkpZSU1kWTNpNzdVUmM5LTkyQjc3aFpFb09wTGdYSHE4cWJJTktYM0tsclFDNmp1a1kzYjRKN0Q3czRScTRRZ05jONIBfEFVX3lxTFAxMzUtNHVlcXk2TG9fNGgyR24wZUlhY3Vjd0ZoOW9zRDF1enczYTF6R3BOOHZUU3Y4d2swY2NlclplT1piNU4weE05VkpSdExzejdMZERsRnZPLVJlQ1plUzFKZmZLNXh6Q2R4TTNwUlBZT050czN5ZWRTNGg?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-30T11:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শেষ পর্ব বাংলাদেশ-ভারতের দর্শকদের উৎসর্গ করলেন নির্মাতা",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxQVFUWUxSTWsxMlM5MEVwOFJNQUxBeEoxTXIxZjNwcjdCNnRWNmoxNlhRWDU3S2FQLTBwWGJvVDYzNENZZ3ppeGNtdHU0dTFiRFB4MGM1T0xyN2oxaGtN?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.AHSWG_J993vzfmNIPInd-w&pid=News",
+   "published": "2026-12-30T11:11:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘থ্রি ইডিয়টস’ দেখে ভারতে আসার স্বপ্ন, শাড়ি পরে তাজমহলে জাপানি তরুণী",
+   "url": "https://somoynews.com.bd/news/entertainment/3ef9a1e939ea",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/214-1798628752.jpg",
+   "published": "2026-12-30T11:07:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এশিয়ার সেরা ২০ সিনেমার তালিকায় শীর্ষ দুইয়ে বাংলাদেশ, স্থান পেয়েছে চারটি চলচ্চিত্র",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4UmRhWmlKWVlYMDNEYmZ3c2pfYkFHbTRsVFNCaHVYTzJORUZ0ZVA3QlhaekRxSTI4bGN4NXRvSnllbmt6aUZOTTU2X1FGSGNNalVidlBSVFktYmtCSXhR0gFSQVVfeXFMTWg3Z0ZjYWE1NWxkdkR0endrZ05QT1JLNTZjd3dNRTlYdXhVTVZPRlpKanp2ZEt2eE1leEwwUkZfeGNPT0kwT1dudkVfamwybUdZZw?oc=5",
+   "source": "risingbd.com",
+   "category": "ঢালিউড",
+   "image": "https://www.bing.com/th?id=ONUT.I46KCHa8mZLOzxOKNZshfw&pid=News",
+   "published": "2026-12-30T11:04:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "১৬ বছরেই নায়ক হওয়ার স্বপ্নে বাড়ি ছাড়েন নাসিরুদ্দিন শাহ, মেলেনি হোটেলে চাকরিও",
+   "url": "https://somoynews.com.bd/news/entertainment/6df7093f34bf",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/68-1798627176.jpg",
+   "published": "2026-12-30T10:42:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বেগম খালেদা জিয়া স্মরণে ন্যানসির গান",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xWHZ4YURIUlFvaWpXQ3Nubm5qRUZOZmlaMkd0aGZTNW5VRUJ4SHhlMUR2aTJzMDM0X0k4WEE0cHZvY2wxckh4c05JbFRyU1VKZnBUX00yNEFDbmh0NURJ0gFSQVVfeXFMTXA1NDNPS01fQnhha1ZTVVE0VkZLMGwzTDZuQkZ6QWpUMnpNOFdOT3lGazFOZ2F3QkZwNEhxcnRzUDI1aHVyeFFnR1ZScGdRTWM3dw?oc=5",
+   "source": "risingbd.com",
+   "category": "গান",
+   "image": null,
+   "published": "2026-12-30T10:41:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "বাংলাদেশি দুলাভাইয়ের মুখে বাংলাদেশের ভক্তদের কথা জানতে পেরে যে বার্তা দিলেন পাকিস্তানি অভিনেতা",
    "url": "https://somoynews.com.bd/news/entertainment/4d3d3f4569b1",
@@ -88,7 +167,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5VHlGYTQ2UExOYTE1eHl2Z1hKVm1jNFFwQ0hGM2pMSllvMzk0ZEl0cC1JZlEwTzdIZXVzWjdZeG9Vd1g3RUFNOWV0VVd4RF9nN3VwRG90U29JSXBxM3BwbA?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.DzqdbrBc7mMO5_-cNOKYGw&pid=News",
    "published": "2026-12-30T09:57:21+00:00",
    "trending": false,
    "trend_term": null,
@@ -185,11 +264,12 @@
    "image": "https://sorejominbarta.com/news-share/1007286/94d23c9a02f24442.jpg",
    "published": "2026-12-30T08:40:38+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
-    "atnnewstv.com"
+    "atnnewstv.com",
+    "risingbd.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -661,6 +741,21 @@
    "published": "2026-12-29T23:58:00+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এথিকের ১৮তম প্রতিষ্ঠাবার্ষিকী উপলক্ষে শিল্পকলায় পাঁচ দিনব্যাপী নাট্যোৎসব",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92308",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_1.%5B34%5D.jpg",
+   "published": "2026-12-30T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1453,10 +1548,12 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/WhatsApp-Image-2026-12-28-at-13.07-446253.og-image-overlay-ff2ea3.jpg",
    "published": "2026-12-29T04:41:17.633805+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1490,7 +1587,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UZ0ZLWTlNbkNndWtXRU1GYTExRVNzSmcwSEs4dmI0LVVpaVJ5dUZidDJMZEVCSzRZTFpfUHMtenp2SXRLTE8xWmVKZFU5aS1CVzJBRkpnVE1raXhjNmZYelNmSm1QZEZKRzdoTnZB0gF7QVVfeXFMTU9CWm1YTVNKTEJhaE1xeTJOeXV5RlVfa2xlOTVlVjR6NDdQMUZhZmlMSFZfUThYdGp0LVYteUxhTXJFd3VucGI5U2xhTGg3aFRDSHc4ZlR2bkZCdnFCTjhwaXhRWmhuOVMtRTRDNENiUnUyd2ppS0JEYmc4?oc=5",
    "source": "prothomalo.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.SA0gQ5mjFVYeuPw_XhjS5g&pid=News",
    "published": "2026-12-29T04:30:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -1749,7 +1846,7 @@
    "url": "https://www.dainikbangla.com.bd/entertainment/92242",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_10_1.%5B13%5D.jpg",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_10_1.%5B13%5D.jpg",
    "published": "2026-12-29T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
