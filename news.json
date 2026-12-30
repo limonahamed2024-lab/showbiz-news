@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30T11:40:57.422834+00:00",
+ "generated_at": "2026-12-30T12:48:43.631464+00:00",
  "date_bd": "2026-12-30",
  "per_site": {
   "risingbd.com": 20,
   "prothomalo.com": 32,
   "bd-pratidin.com": 22,
-  "somoynews.com.bd": 26,
+  "somoynews.com.bd": 27,
   "jamuna.tv": 2,
-  "atnnewstv.com": 12,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 11,
-  "sangbad.net": 12,
+  "sangbad.net": 13,
   "manobkantha.com.bd": 4,
   "suprobhat.com": 0,
   "bd-journal.com": 5,
@@ -20,7 +20,7 @@
   "kalbela.com": 20,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 2,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -28,9 +28,35 @@
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 5,
   "ajkerpatrika.com": 16,
-  "dainikbangla.com.bd": 11
+  "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "আন্তর্জাতিক স্বীকৃতির ট্রফি হাতে নাজিফা তুষি",
+   "url": "https://somoynews.com.bd/news/entertainment/a8b7320af002",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/22-1798633453.jpg",
+   "published": "2026-12-30T12:25:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিনামূল্যে দেখা যাবে শাহরুখের ‘কিং’",
+   "url": "https://sangbad.net/news/27181/",
+   "source": "sangbad.net",
+   "category": "বলিউড",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17986315126028_social.jpg",
+   "published": "2026-12-30T17:51:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "মান্না ভাই চিৎকার করলেও ভালো লাগত: আফরান নিশো",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mblhHaHUzZkQ2ZlBXTXJHOFUzckZ6VzhjUEJ6SUM5S0FxREZ3TkpZSU1kWTNpNzdVUmM5LTkyQjc3aFpFb09wTGdYSHE4cWJJTktYM0tsclFDNmp1a1kzYjRKN0Q3czRScTRRZ05jONIBfEFVX3lxTFAxMzUtNHVlcXk2TG9fNGgyR24wZUlhY3Vjd0ZoOW9zRDF1enczYTF6R3BOOHZUU3Y4d2swY2NlclplT1piNU4weE05VkpSdExzejdMZERsRnZPLVJlQ1plUzFKZmZLNXh6Q2R4TTNwUlBZT050czN5ZWRTNGg?oc=5",
@@ -264,12 +290,13 @@
    "image": "https://sorejominbarta.com/news-share/1007286/94d23c9a02f24442.jpg",
    "published": "2026-12-30T08:40:38+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "atnnewstv.com",
+    "dainikbangla.com.bd",
     "risingbd.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -413,13 +440,14 @@
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/41-1798614691.jpg",
    "published": "2026-12-30T07:14:21+00:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
     "bd-bulletin.com",
     "bd-pratidin.com",
+    "dainikbangla.com.bd",
     "sangbad.net"
    ],
-   "trend_score": 4000,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -746,11 +774,69 @@
    "mw": []
   },
   {
+   "title": "সীমান্ত পেরিয়ে জনপ্রিয়তার শীর্ষে, এবার রুপালি পর্দায় ‘দার-এ-নিজাত’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92313",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_4_1.%5B31%5D.jpg",
+   "published": "2026-12-30T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "১১ বছর পর মনস্তাত্ত্বিক থ্রিলার দিয়ে ফিরছেন কঙ্গনা-মাধবন",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92310",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_2_1.%5B36%5D.jpg",
+   "published": "2026-12-30T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এশিয়ার সেরা ২০ সিনেমার তালিকায় বাংলাদেশের ৪ চলচ্চিত্র",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92311",
+   "source": "dainikbangla.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_3_1.%5B33%5D.jpg",
+   "published": "2026-12-30T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘মারদানি ৪’ সিনেমায় ফিরছেন রানি মুখার্জি",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92309",
+   "source": "dainikbangla.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_1_1.%5B40%5D.jpg",
+   "published": "2026-12-30T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "এথিকের ১৮তম প্রতিষ্ঠাবার্ষিকী উপলক্ষে শিল্পকলায় পাঁচ দিনব্যাপী নাট্যোৎসব",
    "url": "https://www.dainikbangla.com.bd/entertainment/92308",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_1.%5B34%5D.jpg",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_1.%5B34%5D.jpg",
    "published": "2026-12-30T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
