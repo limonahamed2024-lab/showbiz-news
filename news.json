@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-30T00:47:23.054538+00:00",
+ "generated_at": "2026-12-30T01:58:11.870892+00:00",
  "date_bd": "2026-12-30",
  "per_site": {
   "risingbd.com": 15,
-  "prothomalo.com": 27,
+  "prothomalo.com": 28,
   "bd-pratidin.com": 19,
   "somoynews.com.bd": 18,
   "jamuna.tv": 2,
-  "atnnewstv.com": 10,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 4,
+  "dailyinqilab.com": 8,
   "sangbad.net": 8,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
@@ -20,7 +20,7 @@
   "kalbela.com": 10,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 9,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,19 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "১৬ বছর বয়সে ঘর ছেড়ে মুম্বাই, হোটেলের চাকরিও পাননি নাসিরুদ্দিন শাহ",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SN291angxNE9sTWxvOGdFY2VlTVJfQWxBR01PWUhnaTd6OUFabjM2cV95cDQ5NXEyVllSdUdWZWJ1NzZ0T0Nnamo0amZLRDFFdFlteUVhLVF4Mjczb1Ffc2JsaU1OQnQwR1NxWk1B0gF7QVVfeXFMUExJYUE4OFJzZl9sQmxYS3hRMDkzX0RZYnQ5aGxZOVB1MnNsRVNZdnRTaFh5ZTA4WjQ3VnkyMEE2bkVINnozQUhrZW1SVjdUTUhxUmh5SDR5SGJSRU5FZFk2R2JJWUpMUTFsdU9lU19HUVJiYWxrTHJJLUc4?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-30T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "ক্লিন্ট ইস্টউড: যে নায়ক মানুষ ভালো ছিলেন না",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCV1ZlVW5mOTN2LThnamFvaUpBbE81U0dxWVZYZFNuWDVIOVBQS2RtQ2RhUXVCZUdIUTVkYlZzV3d6MHVxbThSeVU3NExjUkM1NjlhY0UwdFNUbnY2dElv0gFSQVVfeXFMTnFMZkc0Nl96bVVvRlRReWJTdUNrLUtjNDRFcG9pZC1DbU50S1NFVjE0enRVZHRYVDhFMEpTNWVSS0NnTm05a2N3MUxZNVBRWkx2Zw?oc=5",
@@ -2097,7 +2110,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EcHVGYnVQUTl2blJUNzF0NVkxRkg0TGtpWVZ3T0FnNkYybGJRWXJocXJxeDJYV1E5ZUQ5ZUtHU2JMakNXNk9ZYXRRMW9aX2NfVHVRcVFXbG5nZ092NWlHOThxVmNUQVk?oc=5",
    "source": "dailyinqilab.com",
    "category": "গান",
-   "image": "https://www.bing.com/th?id=ONUT.W1Zz7cQ5sDdrDAXM3iIWnQ&pid=News",
+   "image": null,
    "published": "2026-12-28T04:15:01+00:00",
    "trending": false,
    "trend_term": null,
