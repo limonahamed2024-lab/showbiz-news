@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:44:19.381431+00:00",
+ "generated_at": "2026-12-30T17:41:24.332591+00:00",
  "date_bd": "2026-12-30",
  "per_site": {
   "risingbd.com": 23,
@@ -9,9 +9,9 @@
   "jamuna.tv": 2,
   "atnnewstv.com": 12,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 11,
+  "dailyinqilab.com": 12,
   "sangbad.net": 13,
-  "manobkantha.com.bd": 0,
+  "manobkantha.com.bd": 4,
   "suprobhat.com": 0,
   "bd-journal.com": 5,
   "alokitobangladesh.com": 0,
@@ -31,6 +31,21 @@
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "সানা খানের সঙ্গে বিচ্ছেদের গুঞ্জন: যা বললেন মুফতি আনাস",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LR2FLcldhZ0VHVjJSWldFcXdfSV9sNUdnS1NUa0ROTUlLVHNvMDRjalUwYnZBd2xfZDlaR0lKZ2dtdGJSVEJTdlFORHlodnNRd0p0bkxpN2lxMXdwQ0J1VVM3MjFHQQ?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.shpqqN1jd02ymJ6uvgUtIg&pid=News",
+   "published": "2026-12-30T17:14:43+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিচ্ছেদ"
+   ]
+  },
   {
    "title": "পরকীয়া, যুদ্ধ থেকে বন্ধুত্ব, হলিউডের বাইরের আলোচিত ১০ ছবি",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwbzNIQkY0MTU2V1pTUWh3blMtVy0zZGtGd1BXRUt2amxpS1FXekFXbThtZDhnNGRyT3RIWDZIX2trQy1PNlJfb093WXBtOUprMFNoLVRoaEx0UzFVVWZZblRKNkxBMmc3czBKRnF4MVZQd9IBf0FVX3lxTE1yS2Ffbkxzb0ZBcjNVdElMTlFwX3psMThDekI1cHE1eGxDVXRmSlA4NXdMMmNEY1ZoQXl4SEJBN3N0NC1VTjRQZVJQSGJIYWozWVVjejRjVUVaN1RRbGtQSmVhXzAzVzA0T3RPLVVUWWMxVmNKc0F2M1ZVb0hfVEE?oc=5",
@@ -2836,10 +2851,10 @@
    "category": "ঢালিউড",
    "image": "https://www.bing.com/th?id=ONUT.t98UmiBEG3v3k_jP57BKsg&pid=News",
    "published": "2026-12-28T06:31:00+00:00",
-   "trending": true,
-   "trend_term": "বন্ধ",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
