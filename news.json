@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T02:48:11.661420+00:00",
+ "generated_at": "2026-12-30T03:50:22.115457+00:00",
  "date_bd": "2026-12-30",
  "per_site": {
   "risingbd.com": 15,
-  "prothomalo.com": 28,
+  "prothomalo.com": 29,
   "bd-pratidin.com": 19,
   "somoynews.com.bd": 18,
   "jamuna.tv": 2,
@@ -15,9 +15,9 @@
   "suprobhat.com": 0,
   "bd-journal.com": 5,
   "alokitobangladesh.com": 0,
-  "sorejominbarta.com": 4,
+  "sorejominbarta.com": 5,
   "khoborpatrabd.com": 0,
-  "kalbela.com": 10,
+  "kalbela.com": 11,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 9,
@@ -27,10 +27,90 @@
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 3,
-  "ajkerpatrika.com": 12,
+  "ajkerpatrika.com": 15,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "নভেম্বর-ডিসেম্বরে অনলাইনে পুরুষদের আচরণ আরও বেপরোয়া হয়ে যায়: কুশা কপিলা",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kTG51UGNXeWlzcHhLbGxZOUNBTDlJaGpvNFFjRGVnMzB0d0NBVFBYVXI4QVNVMThBRUxWTnNLMTk3YlZZVDFiYXhJTFpHdFBwUUM4VHp5WDVXT2ZQa1plTGlIRjc?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.1EHg3dwJwe-QHd2tE0eVZQ&pid=News",
+   "published": "2026-12-30T03:40:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সংগীতের আলোচিত ঘটনা",
+   "url": "https://www.ajkerpatrika.com/entertainment/music/ajpiz8mfju9y2",
+   "source": "ajkerpatrika.com",
+   "category": "গান",
+   "image": "https://images.ajkerpatrika.com/og-images/Untitled-1-ff8700.og-image-overlay-42feb9.jpg",
+   "published": "2026-12-30T03:40:14.013226+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রাপ্তি ও অস্থিরতার দোলাচলে দেশের সংগীতাঙ্গন",
+   "url": "https://www.ajkerpatrika.com/entertainment/music/ajpxla4mba56g",
+   "source": "ajkerpatrika.com",
+   "category": "গান",
+   "image": "https://images.ajkerpatrika.com/og-images/patar-bashori-(2)-111-72643b.og-image-overlay-287a28.jpg",
+   "published": "2026-12-30T03:07:50.328761+00:00",
+   "trending": true,
+   "trend_term": "পরীক্ষা",
+   "also": [],
+   "trend_score": 100,
+   "mw": []
+  },
+  {
+   "title": "তারকাদের ফেরা, স্বাধীন গানের উত্থান ও এআই-বিতর্ক",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajp9b8prnpcmq",
+   "source": "ajkerpatrika.com",
+   "category": "গান",
+   "image": "https://images.ajkerpatrika.com/og-images/BTS-c7da9e.og-image-overlay-39d5c1.jpg",
+   "published": "2026-12-30T03:03:43.430881+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "‘ঝগড়া কি জানতামই না, চিত্রনাট্য পড়ে ঝগড়া শিখেছি’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ySkV5VUV3dlY0Yzc1VGRaQklEWnVPV0V0RjB5TER2R3VqNFlSbWYwSXpoQWNyLUh0T1o2c3laa1JCbjkwN3IwNTRwTGdGOFE1bXROaTdxUS1QejU1NDgyWHhmSGnSAXJBVV95cUxObXFJajMzSnp0bGVTQUgwMnNRd0F5RzM1TVNoZzFjd1VZMTI0Skg5WkpMdUlsaVRBRlpuTXVUMVdxemtBdENzSHV5cl93bmVrSWZxRkM2ZjJnaDJGUkkyY25HZGlfSkxEdzNULURDbnN0YUE?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-30T03:03:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বছরের শেষ রাতে কক্সবাজারে গাইবেন প্রীতম-রাফা",
+   "url": "https://sorejominbarta.com/entertainment/article/1007161",
+   "source": "sorejominbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://sorejominbarta.com/news-share/1007161/7adef1dd761d8bcc.jpg",
+   "published": "2026-12-30T02:53:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে বিটিভির আয়োজন",
    "url": "https://www.ajkerpatrika.com/entertainment/television/ajpvscwqufsfu",
@@ -802,7 +882,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZaGdyemtQY2dZM2tQMG9meU9NX1k4S3FEMndTQTZOTkZPbFo3OWdRUVRMeEtwRUctRmNmczhGZi14ZGpMVjFybmlNZHY2NWdibXA4NXhwdTVkYmhhOTg2RnNuSUo?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.WCkm-KKXxHIMbu-aBr15GA&pid=News",
+   "image": null,
    "published": "2026-12-29T05:52:07+00:00",
    "trending": false,
    "trend_term": null,
@@ -1128,8 +1208,8 @@
    "mw": []
   },
   {
-   "title": "মেহজাবীনের স্বামীপ্রীতি",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DR1FlWjkxYmRZeFc1akhNTUo1dXV1VFNtY25OS18xUEhHWTZDUjBPa1Rlc1dKbVM5OU90bjF6R241UHpDZFBhbHU4N3BLX1J5bm9BS0plT1FuUjVsVGs4SHgwNjYxdFZ5UXJyQm5pbHhwMjQ?oc=5",
+   "title": "বিরতি চান জেন্ডায়া-টম হল্যান্ড",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRQ21pTlByZ1hTRGJWVUVtSTMzLXJJR2pVSExBSTBRU2dueGNmbHFDeVoxRXhxVjhmZk1sd1Rqb1pNNXFKRl9EdnRRakYyMmpLandNekhFWmRoVjd0cjJ1aVZnRnVqT0ZhREpuTUdQZXoxb2s?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
@@ -1141,8 +1221,8 @@
    "mw": []
   },
   {
-   "title": "বিরতি চান জেন্ডায়া-টম হল্যান্ড",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRQ21pTlByZ1hTRGJWVUVtSTMzLXJJR2pVSExBSTBRU2dueGNmbHFDeVoxRXhxVjhmZk1sd1Rqb1pNNXFKRl9EdnRRakYyMmpLandNekhFWmRoVjd0cjJ1aVZnRnVqT0ZhREpuTUdQZXoxb2s?oc=5",
+   "title": "মেহজাবীনের স্বামীপ্রীতি",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DR1FlWjkxYmRZeFc1akhNTUo1dXV1VFNtY25OS18xUEhHWTZDUjBPa1Rlc1dKbVM5OU90bjF6R241UHpDZFBhbHU4N3BLX1J5bm9BS0plT1FuUjVsVGs4SHgwNjYxdFZ5UXJyQm5pbHhwMjQ?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
