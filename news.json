@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-30T05:50:44.599607+00:00",
+ "generated_at": "2026-12-30T06:58:20.870904+00:00",
  "date_bd": "2026-12-30",
  "per_site": {
-  "risingbd.com": 15,
+  "risingbd.com": 16,
   "prothomalo.com": 30,
   "bd-pratidin.com": 19,
-  "somoynews.com.bd": 19,
+  "somoynews.com.bd": 20,
   "jamuna.tv": 2,
-  "atnnewstv.com": 11,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 11,
-  "sangbad.net": 8,
+  "sangbad.net": 9,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
   "bd-journal.com": 5,
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 5,
-  "khoborpatrabd.com": 0,
+  "khoborpatrabd.com": 3,
   "kalbela.com": 13,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
@@ -31,6 +31,60 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "২০২৬ সালে তারকাদের ব্যক্তিগত যেসব কাণ্ডে উত্তাল ছিল শোবিজ অঙ্গন",
+   "url": "https://somoynews.com.bd/news/entertainment/a8ce4e95e356",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/23621232-1798612932.jpg",
+   "published": "2026-12-30T06:44:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "‘থ্রি ইডিয়টস’ সিনেমা যেভাবে অনুপ্রেরণা হলো জাপানি তরুণীর",
+   "url": "https://www.ajkerpatrika.com/entertainment/bollywood/ajp5f80ujseen",
+   "source": "ajkerpatrika.com",
+   "category": "ঢালিউড",
+   "image": "https://images.ajkerpatrika.com/og-images/saki-d34d4d.og-image-overlay-b3b02d.jpg",
+   "published": "2026-12-30T06:34:18.653928+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘দুলাভাইয়ের সূত্রে বাংলাদেশে নতুন ভক্ত’, আলোচনায় শেহেরিয়ার মুনাওয়ার",
+   "url": "https://sangbad.net/news/27122/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17986118321387_social.jpg",
+   "published": "2026-12-30T12:19:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "জাদুকর কন্যা মা হতে যাচ্ছেন",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JV0VlaXhhd1pGV3UycTZac1poQ2htbW1fbEhfUlpZLWRyaDZpbmVtU1AtTFNBYzlMbVBBLTUtX2duVmZ0bGFkNEhrdzV4Wm9JNTExSmR0emJRY1pzNWdB0gFSQVVfeXFMTjlGYmhFOWJLcktpMEI0M3M0WkxXNDYydHVaelR6c0txajJxODBtVkZRbTJCWlpUd0g2YVNaWmNNRFJVX2xGME9OTmR0T2ZhcllDZw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.CPrEv-_rZak-zXDTtQRVAA&pid=News",
+   "published": "2026-12-30T05:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘কিং’ দিয়ে চমকে দিলেন শাহরুখ–কন্যা সুহানা",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaM05QaFFvRENHeF9CODl2QU5tc1NCeF9GNE1sbjdPYmxpNmZDb21KaHR2SUZUR3ZqRmxZMlk5bkZpTnFES0xFWENrcTA0SFN2OENrTFRqUDR5cDhXZEs5UFlQSmkxMUdSOXh2RVd30gF7QVVfeXFMT3gzRjVPSFpsWl8tUU1CQ3FRQ1E5UHpEb1dVc1pGZTIyYl9tb2t3VmZVYmo5MkV6ZHdaa3ZwTTA5aUdxTjRZNENaTjh2R1NPeTJGOEtpMVRQU0l0eVhldU5ycUFrZ0hnbzQ5SkY2TENFYW9xOUNqLU9wU21j?oc=5",
@@ -596,7 +650,7 @@
    "trending": true,
    "trend_term": "পুলিশ",
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -933,7 +987,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IRnZxaVlLa01lNU1PUFlBOEVjbUxuNHdLRm80cFhiS216Umw0TVdIUktaa01xc25fZTV0Z2NKbkpvd01RcFVrRlBYVUpxVHk1TDZZdXZSLXBweGgzVWR3Z29lemVKX0E?oc=5",
    "source": "dailyinqilab.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.hScLRaFnrjoppNK4hrdi-A&pid=News",
+   "image": null,
    "published": "2026-12-29T07:20:45+00:00",
    "trending": false,
    "trend_term": null,
@@ -1180,7 +1234,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BVUNaWXdlYWtsQWtmRkJuLThFMGhIZUxLU2ZXUzRuZkRuczdfaDhLbUVUNnc5NlJXWHpKUlp1Rl9CNDhOcmhVcTNpTjFzUGxCVHlpdHJQNjV3MEQ1ZmUwek9XWGltc1k?oc=5",
    "source": "dailyinqilab.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.tyf4XxyYhlGE6HhZ3OYGrg&pid=News",
    "published": "2026-12-29T03:33:29+00:00",
    "trending": false,
    "trend_term": null,
@@ -1353,6 +1407,20 @@
    "mw": []
   },
   {
+   "title": "সর্বকালের সেরা ৩৭টি ফ্যাসিবাদবিরোধী চলচ্চিত্র",
+   "url": "https://khoborpatrabd.com/news/21965",
+   "source": "khoborpatrabd.com",
+   "category": "ঢালিউড",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-13.jpg",
+   "published": "2026-12-29T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "বছরজুড়ে সফল মামিথা বাইজু, বক্স অফিসে হাজার কোটির হাতছানি",
    "url": "https://www.dainikbangla.com.bd/entertainment/92242",
    "source": "dainikbangla.com.bd",
@@ -1409,35 +1477,6 @@
    "mw": []
   },
   {
-   "title": "সর্বকালের সেরা ৩৭টি ফ্যাসিবাদবিরোধী চলচ্চিত্র",
-   "url": "https://khoborpatrabd.com/news/21965",
-   "source": "khoborpatrabd.com",
-   "category": "ঢালিউড",
-   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-13.jpg",
-   "published": "2026-12-29T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "এইচবিওতে দর্শকসংখ্যার নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
-   "url": "https://www.dainikbangla.com.bd/entertainment/92240",
-   "source": "dainikbangla.com.bd",
-   "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_8_1.%5B22%5D.jpg",
-   "published": "2026-12-29T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "dup": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে বিটিভির বিশেষ আয়োজন",
    "url": "https://khoborpatrabd.com/news/22005",
    "source": "khoborpatrabd.com",
@@ -1455,11 +1494,26 @@
    ]
   },
   {
+   "title": "এইচবিওতে দর্শকসংখ্যার নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92240",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_8_1.%5B22%5D.jpg",
+   "published": "2026-12-29T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "‘কিং’ সিনেমায় সুহানার কঠোর প্রশিক্ষণ, মেয়ের পরিশ্রমে গর্বিত শাহরুখ",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YMlpHRkpYVzl6N1EtbEZnekZNMExPczA3MWk3bHRqVDhjNjlMN2JLcERoMU41WWVWWG05NWVTaXhRSHlDUjJydERrNlRHRnExak92R3dRTmtVbXR1TVlzMzA0SGs4Zw?oc=5",
    "source": "dailyinqilab.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.4vLlCp9cPDYZYLfm6pEF0w&pid=News",
    "published": "2026-12-28T17:59:10+00:00",
    "trending": false,
    "trend_term": null,
@@ -2484,7 +2538,7 @@
    "trending": true,
    "trend_term": "পুলিশ",
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -2570,6 +2624,20 @@
    "mw": []
   },
   {
+   "title": "৬১ বছরেও কেন অবিবাহিত সালমান খান?",
+   "url": "https://khoborpatrabd.com/news/21841",
+   "source": "khoborpatrabd.com",
+   "category": "বলিউড",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/bino-12.jpg",
+   "published": "2026-12-28T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "ঈদে আসছে তারকাবহুল ড্রামা সিরিজ ‘কবুল’",
    "url": "https://www.dainikbangla.com.bd/entertainment/92157",
    "source": "dainikbangla.com.bd",
@@ -2589,20 +2657,6 @@
    "source": "dainikbangla.com.bd",
    "category": "টেলিভিশন",
    "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_7_1.%5B19%5D.jpg",
-   "published": "2026-12-28T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "৬১ বছরেও কেন অবিবাহিত সালমান খান?",
-   "url": "https://khoborpatrabd.com/news/21841",
-   "source": "khoborpatrabd.com",
-   "category": "বলিউড",
-   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/bino-12.jpg",
    "published": "2026-12-28T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
