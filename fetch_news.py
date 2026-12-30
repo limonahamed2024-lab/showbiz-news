@@ -148,11 +148,12 @@ def listing_links(pages):
     links = []
     site_rule = SITE_RULES.get(host_of(pages[0]), {}) if pages else {}
     scope = site_rule.get("link_scope")          # শুধু মূল তালিকার ভেতরের লিংক (পাশের অন্য বিভাগ বাদ)
+    selector = site_rule.get("link_selector")    # যে ধরনের লিংক শুধু মূল তালিকায় থাকে (আজকালের খবর)
     def sources():
         for page in pages:
             r, soup = soup_of(page)
             if soup:
-                yield page, r, soup.select(scope + " a[href]") if scope else soup.find_all("a", href=True)
+                yield page, r, soup.select(selector or scope + " a[href]") if selector or scope else soup.find_all("a", href=True)
         for part in post_pages(site_rule):
             yield pages[0], None, part.find_all("a", href=True)
     for page, r, anchors in sources():
@@ -170,7 +171,7 @@ def listing_links(pages):
             if host_of(u) != host_of(page) or not (rule or re.search(r"\d{4,}", path) or len(last) >= 8 and ("-" in last or len(last) >= 20)):
                 continue
             (ent if ENT_URL.search(path) else other).append(u)
-        for u in ent + other + ([] if scope else embedded_links(r.text, page)):
+        for u in ent + other + ([] if scope or selector else embedded_links(r.text, page)):
             if u not in links and u not in pages:
                 links.append(u)
     limit = SITE_RULES.get(host_of(pages[0]), {}).get("max_links", MAX_ARTICLES) if pages else MAX_ARTICLES
@@ -558,6 +559,37 @@ def add_images(items, site):
         it["image"] = next((img for k, img in pics if t == k or overlap(t, k)), None)
     print("   images added:", sum(1 for i in need if i["image"]), "of", len(need))
 
+def keep_old_images(items, old_items):
+    """আগের রানে পাওয়া ছবি হারাতে দেয় না (Google News থেকে খবর প্রতিবার ছবি ছাড়া আসে)।"""
+    old = {(o.get("source"), norm(o.get("title"))): o["image"] for o in old_items if o.get("image")}
+    for i in items:
+        if not i.get("image"):
+            i["image"] = old.get((i["source"], norm(i["title"])))
+
+def bing_image(item):
+    """Google News থেকে আসা একটি খবরের শিরোনাম দিয়ে Bing-এ খোঁজে; একই সাইটের মিল থাকলেই ছবি নেয়।"""
+    r = get(f"https://www.bing.com/news/search?q={quote(item['title'] + ' ' + item['source'])}&format=rss&setlang=bn&cc=BD")
+    if not r:
+        return None
+    try:
+        root = ET.fromstring(r.content)
+    except Exception:
+        return None
+    want = toks(item["title"])
+    for x in root.iter("item"):
+        img = next((c.text for c in x if c.tag.split("}")[-1] == "Image" and c.text), None)
+        found = toks((x.findtext("title") or "").split("|")[0])
+        if img and item["source"] in unquote(x.findtext("link") or "") and (want == found or overlap(want, found)):
+            return img.replace("http://", "https://", 1)
+    return None
+
+def add_images_by_title(items):
+    need = [i for i in items if not i.get("image") and "news.google." in i["url"]]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for i, img in zip(need, pool.map(bing_image, need)):
+            i["image"] = img
+    print("title search images:", sum(1 for i in need if i["image"]), "of", len(need))
+
 def fix_images(items):
     """একই ছবি ৩ বা বেশি খবরে থাকলে সেটি সাইটের সাধারণ ছবি, তাই বাদ। ছবিহীন খবরের পাতা আবার দেখা হয়।"""
     count = {}
@@ -594,7 +626,7 @@ def main():
                 links = listing_links(section_pages(site) + SITE_RULES.get(host, {}).get("extra_pages", []) + more_pages(site))
                 found = []
                 rule = SITE_RULES.get(host, {})
-                if rule.get("link_scope") and links:
+                if (rule.get("link_scope") or rule.get("link_selector")) and links:
                     scoped[host] = {norm_url(u) for u in links}
                 queued = set(links)
                 pool = ThreadPoolExecutor(max_workers=6)   # একসঙ্গে ৬টি খবরের পাতা পড়া
@@ -660,9 +692,11 @@ def main():
     # বিভাগ-পাতার নাম (যেমন "শোবিজ") খবর নয়; site_rules.json-এ সাইট অনুযায়ী লেখা থাকে
     items = [i for i in items
              if i["title"].strip() not in SITE_RULES.get(i["source"], {}).get("not_news_titles", [])]
+    keep_old_images(items, old_items)
     fix_images(items)
     for site in sites:
         add_images(items, site["url"] if isinstance(site, dict) else site)
+    add_images_by_title(items)
     items = dedupe(items)   # same story on 2 sites: only the earliest-published copy stays
     # Trending = matches a Google Trends (US) topic, OR the same story is covered by 2+ of our sites.
     for it in items:
