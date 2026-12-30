@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:58:11.870892+00:00",
+ "generated_at": "2026-12-30T02:48:11.661420+00:00",
  "date_bd": "2026-12-30",
  "per_site": {
   "risingbd.com": 15,
@@ -7,30 +7,75 @@
   "bd-pratidin.com": 19,
   "somoynews.com.bd": 18,
   "jamuna.tv": 2,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 10,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 8,
+  "dailyinqilab.com": 10,
   "sangbad.net": 8,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
   "bd-journal.com": 5,
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 4,
-  "khoborpatrabd.com": 3,
+  "khoborpatrabd.com": 0,
   "kalbela.com": 10,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 9,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 3,
-  "ajkerpatrika.com": 11,
+  "ajkerpatrika.com": 12,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে বিটিভির আয়োজন",
+   "url": "https://www.ajkerpatrika.com/entertainment/television/ajpvscwqufsfu",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/tarunner-cokhe-begum-zia-(2)-1b46d2.og-image-overlay-70c245.jpg",
+   "published": "2026-12-30T02:34:48.734772+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "বিয়ে প্রসঙ্গে ভাবনা–‘দর্শক চায় না আমি বিয়ে করি, তারা চায় আমি সিঙ্গেল থাকি’",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83U1hRdHA3UGI0b1NPdFcxeUlrS21HMWllUWRYdHNyVC1GMjVVWWJVVmY2c19rVEMxbEpSM0YzSTNzRVFHZWs5OFd5cHJoZXM2anlVbVpqaWZfM1puNXRRelZhUm15djA?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.7UTc14_byyNGvRbh8FO8Yg&pid=News",
+   "published": "2026-12-30T02:19:21+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিয়ে"
+   ]
+  },
+  {
+   "title": "‘কিং’-এর দৃশ্য নিয়ে ক্ষুব্ধ অভিজিৎ, বললেন–আমাকে মুম্বাই যেতে দাও, দেখব কে কত বড় কিং’",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfVjVfRGwtT1lWZ2w4bWg1OXhIdGN6QlpKdVltZnJzSDNaTkdLRW42OXJKQ0t0OVZ1ck5KZ1BvM1VuOUVETXQtMGVDMkdhZEhMVHcxSWtvNGRKMjZqM3JsNUxTcXNGdw?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.VCjYtg_HeG8pZqqcU8w9qg&pid=News",
+   "published": "2026-12-30T02:12:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "১৬ বছর বয়সে ঘর ছেড়ে মুম্বাই, হোটেলের চাকরিও পাননি নাসিরুদ্দিন শাহ",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SN291angxNE9sTWxvOGdFY2VlTVJfQWxBR01PWUhnaTd6OUFabjM2cV95cDQ5NXEyVllSdUdWZWJ1NzZ0T0Nnamo0amZLRDFFdFlteUVhLVF4Mjczb1Ffc2JsaU1OQnQwR1NxWk1B0gF7QVVfeXFMUExJYUE4OFJzZl9sQmxYS3hRMDkzX0RZYnQ5aGxZOVB1MnNsRVNZdnRTaFh5ZTA4WjQ3VnkyMEE2bkVINnozQUhrZW1SVjdUTUhxUmh5SDR5SGJSRU5FZFk2R2JJWUpMUTFsdU9lU19HUVJiYWxrTHJJLUc4?oc=5",
@@ -533,10 +578,12 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.ddfN3ka_V_5EIw0eaHj03A&pid=News",
    "published": "2026-12-29T09:28:32+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dailyinqilab.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -562,13 +609,14 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35555.webp",
    "published": "2026-12-29T15:17:18+06:00",
    "trending": true,
-   "trend_term": "4টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
+    "ajkerpatrika.com",
     "khoborpatrabd.com",
     "manobkantha.com.bd",
     "risingbd.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 5000,
    "mw": [
     "মৃত্যু"
    ]
@@ -1067,19 +1115,6 @@
    "mw": []
   },
   {
-   "title": "বিরতি চান জেন্ডায়া-টম হল্যান্ড",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRQ21pTlByZ1hTRGJWVUVtSTMzLXJJR2pVSExBSTBRU2dueGNmbHFDeVoxRXhxVjhmZk1sd1Rqb1pNNXFKRl9EdnRRakYyMmpLandNekhFWmRoVjd0cjJ1aVZnRnVqT0ZhREpuTUdQZXoxb2s?oc=5",
-   "source": "bd-pratidin.com",
-   "category": "অন্যান্য",
-   "image": null,
-   "published": "2026-12-28T18:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "শিল্পীর নামেই ছবি হিট",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfaHpqc0xEcl8xWGZLbUJHYkdKS3hCcV9JeFNGN3pYNDFmOVp6dWpYRDF1Z2Mxd0pPcjUzQ1AwWm4taENhOUZPeTNIN29xTGxvU3drZklFN3dtTlBRN2ZfclY0TkVjZDllWUlnQzlCeElPNzQ?oc=5",
    "source": "bd-pratidin.com",
@@ -1106,8 +1141,8 @@
    "mw": []
   },
   {
-   "title": "নাজনীন নিহার কবুল",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DOWt1TlFFN0xJRjdpRTV1bnp1RWxrSy0wdmtwX2xOYi1TeUhjT2NyLWJ2ZlhRZlF1M0ZtaUtEMzM2eFRBRFVuYzBDb3dReVBOMmt0Ulh1eHBpYVpaSklKdTBqMzRiMG5JQlZzTXF0TmZoWkE?oc=5",
+   "title": "বিরতি চান জেন্ডায়া-টম হল্যান্ড",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRQ21pTlByZ1hTRGJWVUVtSTMzLXJJR2pVSExBSTBRU2dueGNmbHFDeVoxRXhxVjhmZk1sd1Rqb1pNNXFKRl9EdnRRakYyMmpLandNekhFWmRoVjd0cjJ1aVZnRnVqT0ZhREpuTUdQZXoxb2s?oc=5",
    "source": "bd-pratidin.com",
    "category": "অন্যান্য",
    "image": null,
@@ -1119,15 +1154,14 @@
    "mw": []
   },
   {
-   "title": "সর্বকালের সেরা ৩৭টি ফ্যাসিবাদবিরোধী চলচ্চিত্র",
-   "url": "https://khoborpatrabd.com/news/21965",
-   "source": "khoborpatrabd.com",
-   "category": "ঢালিউড",
-   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-13.jpg",
-   "published": "2026-12-29T00:00:00+06:00",
+   "title": "নাজনীন নিহার কবুল",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DOWt1TlFFN0xJRjdpRTV1bnp1RWxrSy0wdmtwX2xOYi1TeUhjT2NyLWJ2ZlhRZlF1M0ZtaUtEMzM2eFRBRFVuYzBDb3dReVBOMmt0Ulh1eHBpYVpaSklKdTBqMzRiMG5JQlZzTXF0TmZoWkE?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-28T18:00:00+00:00",
    "trending": false,
    "trend_term": null,
-   "date_only": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1189,21 +1223,18 @@
    "mw": []
   },
   {
-   "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে বিটিভির বিশেষ আয়োজন",
-   "url": "https://khoborpatrabd.com/news/22005",
+   "title": "সর্বকালের সেরা ৩৭টি ফ্যাসিবাদবিরোধী চলচ্চিত্র",
+   "url": "https://khoborpatrabd.com/news/21965",
    "source": "khoborpatrabd.com",
-   "category": "অন্যান্য",
-   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-14.jpg",
+   "category": "ঢালিউড",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-13.jpg",
    "published": "2026-12-29T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
    "date_only": true,
-   "dup": true,
    "also": [],
    "trend_score": 0,
-   "mw": [
-    "মৃত্যু"
-   ]
+   "mw": []
   },
   {
    "title": "এইচবিওতে দর্শকসংখ্যার নতুন রেকর্ড গড়ল ‘হ্যারি পটার’",
@@ -1219,6 +1250,23 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে বিটিভির বিশেষ আয়োজন",
+   "url": "https://khoborpatrabd.com/news/22005",
+   "source": "khoborpatrabd.com",
+   "category": "অন্যান্য",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-14.jpg",
+   "published": "2026-12-29T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
   },
   {
    "title": "‘কিং’ সিনেমায় সুহানার কঠোর প্রশিক্ষণ, মেয়ের পরিশ্রমে গর্বিত শাহরুখ",
@@ -1479,7 +1527,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54eElnTVVHeTQ3QmI1bFpkRnRzN3JZaTJ5bE8wQTdFSVBmUHJ6VmthVWZuaENWeTNEV3BQMVJKUFJLMXBrYzNhTkhRT0tjZmpselU3QmxUV3FfdUI0LVY2b2dVQWZTcVU?oc=5",
    "source": "dailyinqilab.com",
    "category": "অন্যান্য",
-   "image": "https://www.bing.com/th?id=ONUT.VNfCGZqEi9gJTCIHDGNVdg&pid=News",
+   "image": null,
    "published": "2026-12-28T11:38:34+00:00",
    "trending": false,
    "trend_term": null,
@@ -2336,20 +2384,6 @@
    "mw": []
   },
   {
-   "title": "৬১ বছরেও কেন অবিবাহিত সালমান খান?",
-   "url": "https://khoborpatrabd.com/news/21841",
-   "source": "khoborpatrabd.com",
-   "category": "বলিউড",
-   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/bino-12.jpg",
-   "published": "2026-12-28T00:00:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "date_only": true,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "ঈদে আসছে তারকাবহুল ড্রামা সিরিজ ‘কবুল’",
    "url": "https://www.dainikbangla.com.bd/entertainment/92157",
    "source": "dainikbangla.com.bd",
@@ -2369,6 +2403,20 @@
    "source": "dainikbangla.com.bd",
    "category": "টেলিভিশন",
    "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_7_1.%5B19%5D.jpg",
+   "published": "2026-12-28T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৬১ বছরেও কেন অবিবাহিত সালমান খান?",
+   "url": "https://khoborpatrabd.com/news/21841",
+   "source": "khoborpatrabd.com",
+   "category": "বলিউড",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/bino-12.jpg",
    "published": "2026-12-28T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
