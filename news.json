@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T09:48:33.155131+00:00",
+ "generated_at": "2026-12-31T10:47:14.239219+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
-  "risingbd.com": 16,
+  "risingbd.com": 17,
   "prothomalo.com": 29,
   "bd-pratidin.com": 19,
   "somoynews.com.bd": 28,
@@ -27,10 +27,53 @@
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 6,
-  "ajkerpatrika.com": 13,
-  "dainikbangla.com.bd": 12
+  "ajkerpatrika.com": 16,
+  "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "আলোচিত",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajpsmck3cmk0k",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/TOP-LIST_ACTOR-b804dc.og-image-overlay-4d2e19.jpg",
+   "published": "2026-12-31T10:29:51.930642+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সিনেমার আলোচিত ঘটনা",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajphs6oecvwsw",
+   "source": "ajkerpatrika.com",
+   "category": "ঢালিউড",
+   "image": "https://images.ajkerpatrika.com/og-images/badhon-(2)-f2555f.og-image-overlay-8fa292.jpg",
+   "published": "2026-12-31T10:25:04.369270+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "যাঁদের হারিয়েছি",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajp68fj4nr1nt",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/REMEMBER_ATAUR-480d73.og-image-overlay-af311b.jpg",
+   "published": "2026-12-31T10:20:20.017385+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "অসুস্থতা"
+   ]
+  },
   {
    "title": "২০২৬ সালে যেসব কিংবদন্তিকে হারাল বিশ্ব",
    "url": "https://sangbad.net/news/27273/",
@@ -156,6 +199,21 @@
     "manobkantha.com.bd"
    ],
    "trend_score": 2000,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "বছর শেষ: শাহরুখের ‘কিং’ নিয়ে বিতর্ক, বক্স অফিসের হালহকিকত কী?",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQml1RUd3bjBwM3pvSUlJcEt2UEc2WHFpeW9oQ3pvYlNZUGJBNW8waGlRTkFaZjhMV0NZcUVKeHNFaHFMNHRyU3R6UDhObEhoMXNtZDlSYzZlY19vM3p30gFSQVVfeXFMTWlOX1YwX051Rko0ZE84UGM2U1JRUElpTWdUUUZRdWxKQ2RCYUtJb3E5N0kwZDFjd21LUjBiWlFBNFlVTXlUOUVNd3hNQWU1TzNvUQ?oc=5",
+   "source": "risingbd.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-31T07:43:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "আলোচিত"
    ]
@@ -546,10 +604,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-30T18:45:06+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -619,6 +679,20 @@
    "mw": []
   },
   {
+   "title": "৩০ বছরেই বিশ্বের সর্বোচ্চ আয় করা অভিনেতা টম হল্যান্ড",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92374",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_3_1.%5B36%5D.jpg",
+   "published": "2026-12-31T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "দেড় দশক পর ফের পাহাড়পুর বৌদ্ধবিহারের সেই ‘ইত্যাদি’",
    "url": "https://www.dainikbangla.com.bd/entertainment/92357",
    "source": "dainikbangla.com.bd",
@@ -633,11 +707,41 @@
    "mw": []
   },
   {
+   "title": "বিনা মূল্যে দেখানো হবে শাহরুখ খানের নতুন ছবি ‘কিং’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92373",
+   "source": "dainikbangla.com.bd",
+   "category": "বলিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_2_1.%5B38%5D.jpg",
+   "published": "2026-12-31T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মুক্তির আগেই বাজিমাত রাশমিকার ‘মাইসা’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92372",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_1_1.%5B42%5D.jpg",
+   "published": "2026-12-31T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "যুক্তরাষ্ট্রে চাকরি ছেড়ে সিনেমায়, প্রথম কাজেই সাত্বিকার বাজিমাত",
    "url": "https://www.dainikbangla.com.bd/entertainment/92362",
    "source": "dainikbangla.com.bd",
    "category": "ঢালিউড",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_10_1.%5B15%5D.jpg",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_10_1.%5B15%5D.jpg",
    "published": "2026-12-31T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
@@ -1111,12 +1215,13 @@
    "image": null,
    "published": "2026-12-30T07:59:46+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "bd-bulletin.com",
+    "dainikbangla.com.bd",
     "somoynews.com.bd"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
