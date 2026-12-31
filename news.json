@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T13:57:33.675542+00:00",
+ "generated_at": "2026-12-31T14:50:40.685195+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
   "risingbd.com": 23,
-  "prothomalo.com": 33,
+  "prothomalo.com": 34,
   "bd-pratidin.com": 19,
   "somoynews.com.bd": 31,
   "jamuna.tv": 1,
@@ -15,7 +15,7 @@
   "suprobhat.com": 0,
   "bd-journal.com": 4,
   "alokitobangladesh.com": 1,
-  "sorejominbarta.com": 5,
+  "sorejominbarta.com": 6,
   "khoborpatrabd.com": 3,
   "kalbela.com": 26,
   "sharebiz.net": 0,
@@ -31,6 +31,33 @@
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "৬৫ বছর বয়সে বিয়ে অভিনেতা দীপক তিজোরির, স্ত্রীর সঙ্গে বয়সের ব্যবধান ২৪",
+   "url": "https://sorejominbarta.com/entertainment/article/1007902",
+   "source": "sorejominbarta.com",
+   "category": "অন্যান্য",
+   "image": "https://sorejominbarta.com/news-share/1007902/4f670d461e0e1966.jpg",
+   "published": "2026-12-31T14:22:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ইউটিউবে ১২ কোটি ভিউ ছাড়িয়েছে ‘হ্যাপি নিউ ইয়ার’ ভিডিও",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05SnNqOGN3bHZqT0hvV1JyRTV4aDlJM2IzNDdxM2NKcFlpY0RiOWpVX1BYTDM4UUJwd1pnVHFZclVFM0lTNFVRNkpabjVZSml0SmpibnhlRjctXzFBa3U5cnBoLXM1OXPSAXRBVV95cUxOV3hJd1BybjlGcHNFNm9IeFdPS2IyUnc5bFkxXzJLMlpMVGx0amVJZnREUHRXUXJ4S0dMblFBaXdMSGFDMkF0bkhOVW5UX1RHclA4MUphR3RoTWNjVEYyLWtocFk4cm9OVlczRkRjN2ZWMXdkTQ?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T14:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "২০২৬ সালে শোবিজের তিন আলোচিত বিচ্ছেদ",
    "url": "https://sangbad.net/news/27317/",
@@ -111,10 +138,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-31T12:45:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "sorejominbarta.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
