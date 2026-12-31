@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:33:26.627042+00:00",
+ "generated_at": "2026-12-31T23:31:35.488396+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 19,
@@ -9,15 +9,15 @@
   "jamuna.tv": 1,
   "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 5,
-  "sangbad.net": 11,
+  "dailyinqilab.com": 8,
+  "sangbad.net": 12,
   "manobkantha.com.bd": 2,
   "suprobhat.com": 0,
   "bd-journal.com": 0,
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 18,
+  "kalbela.com": 0,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 8,
@@ -31,6 +31,21 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "আদালতের বারান্দায় তারকারা, বছরজুড়ে আইনি জটিলতা",
+   "url": "https://sangbad.net/news/27335/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17987380087062_social.jpg",
+   "published": "2027-01-01T05:22:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
   {
    "title": "ঈদে আসছে নুহাশের ‘মুভিং বাংলাদেশ’",
    "url": "https://www.ajkalerkhobor.net/news/211343",
