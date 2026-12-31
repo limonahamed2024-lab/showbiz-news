@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:35:21.885567+00:00",
+ "generated_at": "2026-12-31T21:33:17.173218+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 19,
@@ -7,7 +7,7 @@
   "bd-pratidin.com": 12,
   "somoynews.com.bd": 20,
   "jamuna.tv": 1,
-  "atnnewstv.com": 4,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 8,
   "sangbad.net": 11,
@@ -20,7 +20,7 @@
   "kalbela.com": 18,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 7,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -162,11 +162,11 @@
    "category": "ঢালিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/236522-1798730564.jpg",
    "published": "2026-12-31T15:24:02+00:00",
-   "trending": true,
-   "trend_term": "২০২৭",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -276,10 +276,10 @@
    "category": "অন্যান্য",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/236332232-1798723255.jpg",
    "published": "2026-12-31T13:22:56+00:00",
-   "trending": true,
-   "trend_term": "২০২৭",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -329,10 +329,10 @@
    "category": "অন্যান্য",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/23633-1798719805.jpg",
    "published": "2026-12-31T12:24:36+00:00",
-   "trending": true,
-   "trend_term": "২০২৭",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -410,10 +410,10 @@
    "category": "অন্যান্য",
    "image": "https://www.jamuna.tv/uploads/news_photos/2026/12/31/Mymensingh,-Joyita-6b3640b7ca8e6.jpg",
    "published": "2026-12-31T17:26:40+06:00",
-   "trending": true,
-   "trend_term": "২০২৭",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1398,10 +1398,10 @@
    "category": "বলিউড",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17986315126028_social.jpg",
    "published": "2026-12-30T17:51:00+06:00",
-   "trending": true,
-   "trend_term": "২০২৭",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1676,11 +1676,11 @@
    "category": "অন্যান্য",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17986187506766_social.jpg",
    "published": "2026-12-30T14:16:00+06:00",
-   "trending": true,
-   "trend_term": "২০২৭",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
