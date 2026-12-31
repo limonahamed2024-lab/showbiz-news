@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T18:41:50.125407+00:00",
+ "generated_at": "2026-12-31T19:41:07.160799+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 19,
   "prothomalo.com": 21,
-  "bd-pratidin.com": 11,
+  "bd-pratidin.com": 12,
   "somoynews.com.bd": 20,
   "jamuna.tv": 1,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 4,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 8,
   "sangbad.net": 11,
@@ -20,7 +20,7 @@
   "kalbela.com": 18,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 5,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,74 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "লিখিত কারণ ছাড়াই সার্টিফিকেশন বোর্ডে ‘নামঞ্জুর’ মাশরুর পারভেজের সিনেমা",
+   "url": "https://www.ajkalerkhobor.net/news/211339",
+   "source": "ajkalerkhobor.net",
+   "category": "ঢালিউড",
+   "image": "https://www.ajkalerkhobor.net/2026/12/31/ak_1798725341.jpg",
+   "published": "2026-12-31T19:48:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নির্মাতা সাঈদুর রহমান মানিক মারা গেছেন",
+   "url": "https://www.ajkalerkhobor.net/news/211338",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/31/ak_1798724870.jpg",
+   "published": "2026-12-31T19:44:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "চলচ্চিত্র পরিচালক সমিতির নতুন কমিটির শপথগ্রহণ",
+   "url": "https://www.ajkalerkhobor.net/news/211337",
+   "source": "ajkalerkhobor.net",
+   "category": "ঢালিউড",
+   "image": "https://www.ajkalerkhobor.net/2026/12/31/ak_1798724346.jpg",
+   "published": "2026-12-31T19:38:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "SATV বর্ষবরণ লাইভে আজম খানের ‘উচ্চারণ’",
+   "url": "https://www.ajkalerkhobor.net/news/211336",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/31/ak_1798724272.jpg",
+   "published": "2026-12-31T19:30:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কেরানীগঞ্জে ‘ননদ ভাবী উইন্টার কার্নিভাল’ উদ্বোধনে অপু বিশ্বাস",
+   "url": "https://www.ajkalerkhobor.net/news/211335",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/31/ak_1798723768.jpg",
+   "published": "2026-12-31T19:23:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "৭১ বছরের নায়কের সঙ্গে নেচে বিতর্কে, কে এই ফারিয়া",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3Uk9haVZyTFF1a0QxNndFNnZUR05jUHBUZGo0Vmhhc0xqTVdWQmFMTjNVZG1wZWhMZVhxQmV2bEN3cXdYZ2pJeEZneGFUVW9PSjhHX0pKVWNlbnBQN1M2N2tiSGV2RGxaQzd3cTJn0gF7QVVfeXFMT0gyekhBZkM3amJ0ZmpWSVdqOXZyckw3c3hNbF9XLWh5ajN6TGtKbFBCVXEyVDVIVERqUmtqbVhYWDFoNlR3VW84TVRqYWJtVEdlbm05VFdnWjNneTZzeHpzSDdYamRIdGVoYmpOMGdfZGFJX3FlT0xDTjh3?oc=5",
@@ -45,6 +113,19 @@
    "mw": [
     "আলোচিত"
    ]
+  },
+  {
+   "title": "নতুন বছরে তারকাদের রাশি",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xak14ZjI5RXB0d0NQbjdmLXIxQVVERzE5MVZOV2wyeFJDR0k5bm1EdW1wRGxBRXk0UGxGOTNLMlhLdFBjdnhkYWRXbTdwNHI2NTVHU1J6T1lJVk9Ga3ZPUV93Ql9hWDRrbEpfZXNxMkhHb28?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "থার্টি ফার্স্ট নাইটে আতশবাজি নয়, ছড়িয়ে পড়ুক ভালোবাসা: শাকিব খান",
@@ -498,11 +579,12 @@
    "image": "https://www.bing.com/th?id=ONUT.h4Q6MPTkrH7d2MZxO1V-uQ&pid=News",
    "published": "2026-12-31T09:01:35+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
+    "ajkalerkhobor.net",
     "risingbd.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "মৃত্যু"
    ]
