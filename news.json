@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T01:56:07.330471+00:00",
+ "generated_at": "2026-12-31T02:47:58.832624+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
   "risingbd.com": 16,
   "prothomalo.com": 23,
   "bd-pratidin.com": 16,
-  "somoynews.com.bd": 23,
+  "somoynews.com.bd": 24,
   "jamuna.tv": 0,
   "atnnewstv.com": 8,
   "arthoniteerkagoj.com": 0,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 2,
-  "kalbela.com": 18,
+  "kalbela.com": 19,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 0,
@@ -27,10 +27,51 @@
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 3,
-  "ajkerpatrika.com": 10,
+  "ajkerpatrika.com": 11,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "৪২ বছরের বয়সের ব্যবধানের অভিনেত্রীর সঙ্গে চিরঞ্জীবীর আইটেম গান ঘিরে বিতর্ক",
+   "url": "https://somoynews.com.bd/news/entertainment/7cc215fb1684",
+   "source": "somoynews.com.bd",
+   "category": "গান",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/88-1798684863.jpg",
+   "published": "2026-12-31T02:42:36+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "যায় দিন ভালো আসে দিন খারাপ",
+   "url": "https://www.ajkerpatrika.com/entertainment/television/ajpl8tk8px0my",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/STAGE_ANTIGONE-(1)-637331.og-image-overlay-16156f.jpg",
+   "published": "2026-12-31T02:41:14.310868+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শৈশবের নায়ককে নিয়ে হতাশ শবনম ফারিয়া, ‘অডিও’ শুনে চাইলেন ক্ষমা",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4OHNrWmJ6Mzh5dktpSG5vNmFHMkpFSGRnUWI5cmJJeElLbjFlRkFhS3pmTzN4Y3JRUl94NUxvV1ZSOXl5QU9KTElDLUFHeFhnbURUVVFwS2RuNWdsQVN5Yw?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.uiFhXPM6Gbu0oKJwTNClsg&pid=News",
+   "published": "2026-12-31T02:19:01+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "দুই রণবীরের রাজত্ব, বন্দুকের আতঙ্কে বলিউড",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOVzY4SVNSNlltZjlRckVJSUw1NUtoT09QdlQ4aDZWaFJzWjNpR1EtV2NIcjBFejExd2s4dEZnWWh2aUFjeG1XRHN0SXl2Z05SeWI1aTk4ckFwWE5XMHBzLThmV19va3dYbXdvdDdB0gF7QVVfeXFMTWRjS0V0dC1sQ0R5UDZfYTMzVXI3bUpvOGlDYVlIVGQyZExWbDAwZm9oRDNQUHBYQVVPNzdCZDdUQjN0WW55aS1MX0VYSmdBSTFhRGdQVEtIREpib1Y1aHNSTXllemVtQzNGVEZIX2xlUkhFcmlmN1prVFp3?oc=5",
@@ -211,10 +252,10 @@
    "category": "অন্যান্য",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/69-1798635421.jpg",
    "published": "2026-12-30T12:59:46+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "প্রধানমন্ত্রী",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": [
     "বিয়ে"
    ]
@@ -930,11 +971,11 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/tarunner-cokhe-begum-zia-(2)-1b46d2.og-image-overlay-70c245.jpg",
    "published": "2026-12-30T02:34:48.734772+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "প্রধানমন্ত্রী",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": [
     "মৃত্যু"
    ]
@@ -1130,11 +1171,11 @@
    "category": "অন্যান্য",
    "image": "https://file.manobkantha.com/assets/img/202612/og_1798561040_85f181ac838d2feb1025.jpg",
    "published": "2026-12-29T22:11:00+06:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "প্রধানমন্ত্রী",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": [
     "মৃত্যু"
    ]
@@ -1575,14 +1616,14 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35555.webp",
    "published": "2026-12-29T15:17:18+06:00",
    "trending": true,
-   "trend_term": "5টি সাইটে",
+   "trend_term": "প্রধানমন্ত্রী · 5টি সাইটে",
    "also": [
     "ajkerpatrika.com",
     "khoborpatrabd.com",
     "manobkantha.com.bd",
     "risingbd.com"
    ],
-   "trend_score": 5000,
+   "trend_score": 7000,
    "mw": [
     "মৃত্যু"
    ]
