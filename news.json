@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-31T10:47:14.239219+00:00",
+ "generated_at": "2026-12-31T11:42:55.645196+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
-  "risingbd.com": 17,
-  "prothomalo.com": 29,
+  "risingbd.com": 21,
+  "prothomalo.com": 31,
   "bd-pratidin.com": 19,
   "somoynews.com.bd": 28,
-  "jamuna.tv": 0,
+  "jamuna.tv": 1,
   "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 12,
+  "dailyinqilab.com": 7,
   "sangbad.net": 11,
   "manobkantha.com.bd": 4,
   "suprobhat.com": 0,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 3,
-  "kalbela.com": 25,
+  "kalbela.com": 26,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 0,
@@ -31,6 +31,45 @@
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "হিমেশ রেশমিয়ার সঙ্গে ফিরছেন শ্রেয়া, ২ জানুয়ারি শুরু ‘ইন্ডিয়ান আইডল ১৭’",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Mb1FNVkJYUUd3Qkc2SDF6VGpPOHJOLUpVc041Q1RsOFRCd1AtQmljVGFLQnREZnJBa3hZcmV6UTdjcFRkS0VfQ3IyWTNmRmlueUUzRFRWQXRGbF8yYlE?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.9gAsvM73eB7axHbqljV7tw&pid=News",
+   "published": "2026-12-31T11:31:53+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালে ঢালিউডের এক সিনেমার আয় ২৫ কোটি, আলোচিত ৫ সিনেমার আয় কত",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MTNURWExclJUcGZsY0dZVUFXUGY2SmphTFhkQV9HelRMLWhzdGx1aExTVTZVb1dFQl85d0xkWWZJWGhsMWpicjZGLVExb1pySnBNVkFzOHd5TFkyQkdLQUdDdWlwX1Nqa09CbG9LZ9IBfEFVX3lxTE5yT25VQ3BWaV9VakNJcHpncms3UmdoTUt3WW5LRjh1bTdEdlA2akRoNldSWEIwN3FwN0ZrRWlFYWttN3lqNjBDOWFTdG9aR0g2cTFmMXlaWkJxQ3VvSll0OWowVFFSS0hBTDlZZ0szelNfSlZxN3FndEdyYnE?oc=5",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": "https://www.bing.com/th?id=ONUT.oS_KkY37-jeOfNSdCNlWfw&pid=News",
+   "published": "2026-12-31T11:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "জিঙ্গা থেকে জেমস, চট্টগ্রামে বাংলা রকের বেড়ে ওঠা",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdWFTMVN0c29Odk5lejNqbkZRRkpDR3B0VkV4aEFZWXNHQXZVQ3NScTlCUFZtNXo3Z2NaMVJXVWFUN0FUdnFob1JKbnRkbWFpV2VvMUNCeHFTQW5iX0p4WU1OSTRFYWvSAXRBVV95cUxQYUxKckt3SF9MSUtKVXlpdXVPVDBtM1djcUJ0UGRycTRtd09nNERCbTd5RDFELXNqcHU1STQ5aVJOa3lFdlZsQUpTTndydTQ1dUY0NVZvckd6NHdFZXFMTF9kUVZRSUJUcHBHaWJnemx2VDFTZA?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.CD59fWJR6PPIwU6fp9K3yg&pid=News",
+   "published": "2026-12-31T10:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "আলোচিত",
    "url": "https://www.ajkerpatrika.com/entertainment/ajpsmck3cmk0k",
@@ -75,6 +114,22 @@
    ]
   },
   {
+   "title": "চলচ্চিত্র পরিচালক-প্রযোজক সাঈদুর রহমান মানিক মারা গেছেন",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55Nk5jRHY2NmM5MVJjbVVWUUQtamkxd3NhcW5xNXpoQ0JNelFPZ1ZKNXZVYldBQWJvYWhFRXItYkgzdjZHdnBSb1poLXc5NUtIS2VvSTFrckFZMVhXNGVN0gFSQVVfeXFMUFZmY20yRkR6RUJ1N25lVTN2Q2dndHZFWHZqbGZkcVhjdk9aUHpVaHd2SXhCZ0lpTE5TTzdNZUE4aGdWNVFRVG9oRmk0Zlo3Tm1VZw?oc=5",
+   "source": "risingbd.com",
+   "category": "ঢালিউড",
+   "image": "https://www.bing.com/th?id=ONUT.LXCerIymCtY98FhgwvVO_A&pid=News",
+   "published": "2026-12-31T09:55:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
    "title": "২০২৬ সালে যেসব কিংবদন্তিকে হারাল বিশ্ব",
    "url": "https://sangbad.net/news/27273/",
    "source": "sangbad.net",
@@ -84,6 +139,19 @@
    "trending": false,
    "trend_term": null,
    "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মাশরাফির অডিও শুনে কষ্টের উপলব্ধি জানালেন ফারিয়া",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zRTBjUUpHRC1CVU9mQWlzUmtHbGtsVXRSTFptd3F2YzhzcnFYVGxSWWdRb1hvQUw1aHZwcUVnc0hjU3YxaW1KaTdMSGVtR3UtRFB1aGZTS3JOZ3FYbGJ30gFSQVVfeXFMTXh2WjFtb1MwVjF5ZGxiSVFjekZXNTdDYTFaTWdEazN2bUMzVUdrc0Iyc1dRME93WTNkOGJoQVNfY21BWkhjNjJybTAzVWFiRXh4dw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T09:38:00+00:00",
+   "trending": false,
+   "trend_term": null,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -137,10 +205,12 @@
    "category": "গান",
    "image": "https://www.bing.com/th?id=ONUT.h4Q6MPTkrH7d2MZxO1V-uQ&pid=News",
    "published": "2026-12-31T09:01:35+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "risingbd.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "মৃত্যু"
    ]
@@ -246,6 +316,19 @@
    "mw": []
   },
   {
+   "title": "কখনো কেঁদেছি, কখনো ভেঙে পড়েছি, তবে হাল ছাড়িনি: ফারিণ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlekViNXBHZHRiYV8tT1BPUTJsMDloeGFZcDZKamZZMWhTUmN1MDBwTF95OG4wbklnTVdaXzRVRVdmenI3Y0FjLVM3UkxaR2dQRVJpZXBIdFdLYlBCYU1F0gFSQVVfeXFMUExtWGxhN05LUHdjWHVKWkVjMWEzMWJBN2ZxX2ZSLV9oSGoteUpIZVp2NzVQN3hvT2VadTV2N0VNa0ozVjQ4SzNWZWRielNqYlNldw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T06:52:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "করণকে ‘ক্লাউন’ বললেন কঙ্গনা",
    "url": "https://sangbad.net/news/27254/",
    "source": "sangbad.net",
@@ -275,6 +358,21 @@
    "mw": []
   },
   {
+   "title": "বিচ্ছেদের ঘোষণা দিয়ে বছরের ইতি টানলেন অভিনেত্রী",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03LUFIbWVQLVBZQ0toc0hjYzNKU0lqY3l5TEpNYVJfVWp3OE9ldGtFbWFnNm91ZWdxemlpeXNZakQzeDBzQUZXeUI5R1RPRjJEWVdoYVdiMC1yVFpXVEZN0gFSQVVfeXFMT3dwSkZZT2Y3MG9iRWZEMlVqOVJxa3g5OE9nZVo4V0d2YWhVM0VDcWlKblRSSWtMd0hXU1RfQkhqZ3pWclVGN0xqRy1ybXFCUGJCdw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T05:58:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিচ্ছেদ"
+   ]
+  },
+  {
    "title": "মুখ ঢেকে কান্না, কারণ জানালেন তাসনিয়া ফারিণ",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQY0N0S2tBZGN0b1h3Vk4xTS00S04tcFdUVEZaV0JOZkFmVngyY0duREJPZHpaVFBhREpMMDhaLWhLV3RhVDM5YXZMbnhSenU1ZTJDRVplNEQxcGh2LVJwTXlPUWhJWWpiWUFlRw?oc=5",
    "source": "bd-pratidin.com",
@@ -301,7 +399,7 @@
    "mw": []
   },
   {
-   "title": "‘নিজের সঙ্গেই প্রতিযোগিতা’: বছরশেষে আত্মোপলব্ধির বার্তা তৌসিফ মাহবুবের",
+   "title": "‘নিজের সঙ্গেই প্রতিযোগিতা’: বছর শেষে আত্মোপলব্ধির বার্তা তৌসিফ মাহবুবের",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjWDFlMlJNcTJLVHNLY0JfWEFDRWhjOWN4Mmt5T0RBckVwVjZlb1dja0RXTHR3VXM0YnFKYWRmNmFSV3piZjktWjJqQUFhNkxEdV9kbkdveWU3Z0hROVVJ?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
@@ -2289,7 +2387,7 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ycHo3SnBFcmNDY0lCaElFVzcwbUdna1V4QjJ2d01pVHVlanhJeFY0c1BDS3pnemhSd2tlb3pRY1lldUNvRWl2MTRRc2I4MDNyRUFsdUJtM3FZRWNpdjh4RUwyYkx6cFRfcXFHTi1yc9IBfEFVX3lxTFBqemhXd0FOcm1XaWNYQjRSWW43aml5aGQ4TFg3VHhnbUhKMzdGLWZEZGtBeTZtS2N6dVNZZHJCZm5pb0Nlb0g4ZkJvbDZxNFBBaXpvVXZ6RnFmSVhrV3V2WmUyaXViMFZwVVVqNnJaUXF6ZjdDU0lLVzF2SkI?oc=5",
    "source": "prothomalo.com",
    "category": "ঢালিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.oS_KkY37-jeOfNSdCNlWfw&pid=News",
    "published": "2026-12-29T08:30:14+00:00",
    "trending": false,
    "trend_term": null,
