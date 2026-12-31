@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T02:47:58.832624+00:00",
+ "generated_at": "2026-12-31T03:48:18.366334+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
   "risingbd.com": 16,
-  "prothomalo.com": 23,
+  "prothomalo.com": 24,
   "bd-pratidin.com": 16,
-  "somoynews.com.bd": 24,
+  "somoynews.com.bd": 26,
   "jamuna.tv": 0,
   "atnnewstv.com": 8,
   "arthoniteerkagoj.com": 0,
@@ -32,6 +32,36 @@
  },
  "items": [
   {
+   "title": "বছরের শেষ দিন একই মঞ্চে প্রীতম-রাফা",
+   "url": "https://somoynews.com.bd/news/entertainment/ac3300cd5443",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/552-1798688366.jpg",
+   "published": "2026-12-31T03:41:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এবার বিনা মূল্যে দেখানো হবে শাহরুখের ‘কিং’",
+   "url": "https://somoynews.com.bd/news/entertainment/2085f68a15c7",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/55-1798685200.jpg",
+   "published": "2026-12-31T02:48:21+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
    "title": "৪২ বছরের বয়সের ব্যবধানের অভিনেত্রীর সঙ্গে চিরঞ্জীবীর আইটেম গান ঘিরে বিতর্ক",
    "url": "https://somoynews.com.bd/news/entertainment/7cc215fb1684",
    "source": "somoynews.com.bd",
@@ -53,6 +83,19 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/STAGE_ANTIGONE-(1)-637331.og-image-overlay-16156f.jpg",
    "published": "2026-12-31T02:41:14.310868+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "কনসার্টে জনসমুদ্র, নাটকে শতকোটি ভিউ, সিনেমার কী হাল",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXaS1YbTlPLUZMS2hzaDh6Z1V2MVNqbnp3TDlDVFd3TGx6S213UXo2R2tneEV6bV8xMTRoYUFrbkJNdlJGLW9FUzNVMFA2TWZDaUZ3UHBZYUNFbUJaYmNJSdIBbkFVX3lxTE5maHFmVEpheGxVNVdaMEZFekl6ZjVmbDJHMWM2NWdibXk4cmFDZk5LUlhlRWNadmF5WVVRWnRYMDFoczQ3bE1KUWlDWGhRV1RZeHpKX0h4UGdtRlF0QS1EZGdJUFpZaHNsbWJxRFBn?oc=5",
+   "source": "prothomalo.com",
+   "category": "টেলিভিশন",
+   "image": null,
+   "published": "2026-12-31T02:30:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -570,7 +613,7 @@
    "trend_term": "কর্মকর্তা",
    "dup": true,
    "also": [],
-   "trend_score": 500,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -606,10 +649,12 @@
    "category": "বলিউড",
    "image": null,
    "published": "2026-12-30T07:59:46+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -623,7 +668,7 @@
    "trend_term": "কর্মকর্তা",
    "dup": true,
    "also": [],
-   "trend_score": 500,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -694,7 +739,7 @@
     "dainikbangla.com.bd",
     "sangbad.net"
    ],
-   "trend_score": 5500,
+   "trend_score": 6000,
    "mw": []
   },
   {
@@ -958,10 +1003,12 @@
    "category": "অন্যান্য",
    "image": "https://sorejominbarta.com/news-share/1007161/7adef1dd761d8bcc.jpg",
    "published": "2026-12-30T02:53:42+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
