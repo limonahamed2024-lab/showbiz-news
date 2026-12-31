@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-31T08:56:16.969450+00:00",
+ "generated_at": "2026-12-31T09:48:33.155131+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
   "risingbd.com": 16,
-  "prothomalo.com": 27,
+  "prothomalo.com": 29,
   "bd-pratidin.com": 19,
-  "somoynews.com.bd": 27,
-  "jamuna.tv": 1,
+  "somoynews.com.bd": 28,
+  "jamuna.tv": 0,
   "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 12,
-  "sangbad.net": 10,
-  "manobkantha.com.bd": 3,
+  "sangbad.net": 11,
+  "manobkantha.com.bd": 4,
   "suprobhat.com": 0,
   "bd-journal.com": 4,
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 4,
-  "khoborpatrabd.com": 2,
-  "kalbela.com": 24,
+  "khoborpatrabd.com": 3,
+  "kalbela.com": 25,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 0,
@@ -31,6 +31,91 @@
   "dainikbangla.com.bd": 12
  },
  "items": [
+  {
+   "title": "২০২৬ সালে যেসব কিংবদন্তিকে হারাল বিশ্ব",
+   "url": "https://sangbad.net/news/27273/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17987103777651_social.jpg",
+   "published": "2026-12-31T15:44:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘টাইটানিক’কে পেছনে ফেলে শীর্ষ দশে ‘অ্যাভেঞ্জার্স: ডুমসডে’: Daily Manobkantha",
+   "url": "https://manobkantha.com.bd/news/entertainment/679726",
+   "source": "manobkantha.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://file.manobkantha.com/assets/img/202612/og_1798709519_326000a7e7746e434983.png",
+   "published": "2026-12-31T15:29:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "৫৪ বছরে ভয় দেখিয়ে অস্কার, ৮৩ বছরে কাঁদিয়ে অস্কার",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nSnRDV2JzYXFJbE5ZOUJCYkFrV2Y3c0g1Wmd3SGpLTTlXX0tyNXFIWmVOZGZORzFzUFpITFZRYTJlczRJc2EzdXlmNDgydmh0STd6aUxEYWt4alV5TTg3UFpncU5uYmxSbFBkRDBn?oc=5",
+   "source": "prothomalo.com",
+   "category": "হলিউড",
+   "image": null,
+   "published": "2026-12-31T09:15:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘সম্মান থাকতে অবসর নিন’, চিরঞ্জীবীকে নেটিজেনদের পরামর্শ",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GeXJLVkw0X0UyV3FGQzFhc0wzWDNzcXNLbUl6Y2JVcTBMMW5ub0x1NzNVQ2hNbUFzR3F6c194Umg5cTRkYmNmeXF6ZFNSYl9aMUtYLURVcWI1ZHJPSFJ6U2ZYRHM?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.Seg-Ds6RpQi4soAIcyMJDQ&pid=News",
+   "published": "2026-12-31T09:02:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মারা গেছেন সংগীতশিল্পী দোলা ও অদিতের বাবা চলচ্চিত্র নির্মাতা সাঈদুর রহমান",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90UkJfVEY5TllhaUxFTFZRSW9sTjd2enhHblJiWnBxdGFxNkZYaWV6dUtQY1hILUtqNmVNaG5IYmZsZHFKN1dQZGpfRDlrY05IdlNoR2p2RUItb2tXZWVYMtIBbkFVX3lxTE1nVVZxUG15TUY4Z1FPaFRfUU1tRmg3M2pVa1Q3Z1c5Tk54dzNlcXNEUjB0WkpMOXAwOHd5U0VhY1dnNWlxRlNfMktzZ3k5eUpORDNoZzBfLWp2UXIyNEpBcWVfRmRaY180RjctT2l3?oc=5",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": "https://www.bing.com/th?id=ONUT.h4Q6MPTkrH7d2MZxO1V-uQ&pid=News",
+   "published": "2026-12-31T09:01:35+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "মৃত্যু"
+   ]
+  },
+  {
+   "title": "ঠিক সময়ে কনসার্টে পৌঁছাতে ব্যতিক্রমী যাত্রায় অরিজিৎ, ভিডিও ভাইরাল",
+   "url": "https://somoynews.com.bd/news/entertainment/4710901097ba",
+   "source": "somoynews.com.bd",
+   "category": "গান",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/236333-1798707337.jpg",
+   "published": "2026-12-31T08:57:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "থার্টি ফার্স্ট নাইটে আতশবাজি নয়, ভালোবাসা ছড়ানোর আহ্বান শাকিব খানের",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SHRsT0xPUEExSTNKVEdZNjhqQkNWT28zT3BzSDUxODNvaDFJY29NUXY4SUFQQ01zQU5sa1haV09XMzhHcU5IQ1pxdVJTZGE1MXg5VWpCVTJBaGpkQkJuR2ZSYXRMdw?oc=5",
@@ -65,10 +150,12 @@
    "category": "অন্যান্য",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17987052824858_social.jpg",
    "published": "2026-12-31T14:17:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "manobkantha.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
@@ -183,7 +270,7 @@
    "mw": []
   },
   {
-   "title": "কতবার যে কেঁদেছি, ভেঙে পড়েছি, সব ছেড়ে দিতে চেয়েছি: ফারিণ",
+   "title": "‘ভেঙে পড়েছি, সব ছেড়ে দিতে চেয়েছি!’ কান্নার ভিডিও দিয়ে ফারিণ",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90enFEcy10d0VGSkZncFJWbTExYlVLNFJoN050dDdnZDR4bzM5QUl5ODFpX25BRkFfYUppMXBKS2tHTlpUTXV1TEViOTlIblVRbHVLU29ydncyeWVQYW4xb0JpYThKd9IBc0FVX3lxTE1BRk9ZdGhWSGtNa211SXJTeGloSkxjUU5MVHVoQThKUWd2bkVBcUNxa2FoYzFGSEotc2I4RVUyUHloRVNieXBTRFkxeG1scTBpY3JpN0lNTEZzUTA3Wmd3eHU1R3lGUFFNeDkxeFNFcllUSTA?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
@@ -513,6 +600,20 @@
    "published": "2026-12-30T18:00:00+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘দার-এ-নিজাত’-এর সেই আবু বকরের দুলাভাই বাংলাদেশি",
+   "url": "https://khoborpatrabd.com/news/22126",
+   "source": "khoborpatrabd.com",
+   "category": "অন্যান্য",
+   "image": "https://khoborpatrabd.com/wp-content/uploads/2026/12/Bino-15.jpg",
+   "published": "2026-12-31T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -894,11 +995,12 @@
    "image": null,
    "published": "2026-12-30T09:07:10+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
-    "alokitobangladesh.com"
+    "alokitobangladesh.com",
+    "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -1122,10 +1224,12 @@
    "category": "অন্যান্য",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/23621232-1798612932.jpg",
    "published": "2026-12-30T06:44:09+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "sangbad.net"
+   ],
+   "trend_score": 2000,
    "mw": [
     "আলোচিত"
    ]
