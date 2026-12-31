@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-30T23:32:58.435131+00:00",
+ "generated_at": "2026-12-31T00:45:39.579407+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
   "risingbd.com": 16,
   "prothomalo.com": 22,
-  "bd-pratidin.com": 16,
+  "bd-pratidin.com": 0,
   "somoynews.com.bd": 23,
   "jamuna.tv": 0,
   "atnnewstv.com": 8,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 5,
+  "dailyinqilab.com": 11,
   "sangbad.net": 8,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
@@ -58,6 +58,19 @@
    "mw": []
   },
   {
+   "title": "বড় দিনের ছুটি একসঙ্গে কাটালেন ম্যাডোনা ও তার প্রেমিক",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5meFBaMHdMSGgzVlhkcEg3WDF5ZF84T0hOTzZTU3dmazFOVlhjZ05VR1hyVVlmLU80eVo1bmo3eTZMdHYwWkhKaEtQSkxxWUV1cTJzMm82VkxqY3hPODJ0Q0V0VTl3dw?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-30T18:01:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "মুক্তির পর দর্শকসংখ্যায় হ্যারিপটার সিরিজের রেকর্ড",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90SGQ3c3BjeFNlbzVCOS1oaktIdDVNUnFoWkdNZkQyZkNkNW13N3ZhXzBUY3hCY2VSQUtCeUJveXI3M3B4cmpGdmpZRG8teWt5VWpKR0o4d2ZLZGVhZ09ncjhyalFpQQ?oc=5",
    "source": "dailyinqilab.com",
@@ -89,7 +102,7 @@
    "source": "dailyinqilab.com",
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.shpqqN1jd02ymJ6uvgUtIg&pid=News",
-   "published": "2026-12-30T17:14:43+00:00",
+   "published": "2026-12-30T17:15:22+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -499,11 +512,11 @@
    "category": "অন্যান্য",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17986187506766_social.jpg",
    "published": "2026-12-30T14:16:00+06:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "কর্মকর্তা",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -552,11 +565,11 @@
    "category": "অন্যান্য",
    "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/30/resize-600x315x1x0-image-18934-1798617017.webp",
    "published": "2026-12-30T13:50:00+06:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "কর্মকর্তা",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -620,14 +633,14 @@
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/41-1798614691.jpg",
    "published": "2026-12-30T07:14:21+00:00",
    "trending": true,
-   "trend_term": "5টি সাইটে",
+   "trend_term": "কর্মকর্তা · 5টি সাইটে",
    "also": [
     "bd-bulletin.com",
     "bd-pratidin.com",
     "dainikbangla.com.bd",
     "sangbad.net"
    ],
-   "trend_score": 5000,
+   "trend_score": 5100,
    "mw": []
   },
   {
