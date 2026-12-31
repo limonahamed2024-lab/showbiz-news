@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T03:48:18.366334+00:00",
+ "generated_at": "2026-12-31T04:52:55.968736+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
   "risingbd.com": 16,
-  "prothomalo.com": 24,
+  "prothomalo.com": 25,
   "bd-pratidin.com": 16,
-  "somoynews.com.bd": 26,
+  "somoynews.com.bd": 27,
   "jamuna.tv": 0,
-  "atnnewstv.com": 8,
+  "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 11,
   "sangbad.net": 8,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 0,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 2,
-  "kalbela.com": 19,
+  "kalbela.com": 21,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 0,
@@ -26,11 +26,104 @@
   "gonokantho.com": 0,
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
-  "bd-bulletin.com": 3,
-  "ajkerpatrika.com": 11,
+  "bd-bulletin.com": 4,
+  "ajkerpatrika.com": 12,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "‘নতুন কিছু নিয়ে ফিরব’—বছর শেষে আচমকা বিরতির ঘোষণা ইধিকা পালের",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaZE50eXRnWVNGZkt3eUdXeXJ3REZzeVFxUU1yVDFPbGg1cC1RM2dkUjZybkd1bFU1OHFhTllHR3JZc1RUTXdFMVVaSDBFT3hlM3RBWi1FZk91Y1lkT3FVWmM5MWc?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T04:46:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "তাসনিয়া ফারিণের কান্নার ছবি ঘিরে আলোচনা, কঠিন সময়ের গল্প জানালেন অভিনেত্রী",
+   "url": "https://www.atnnewstv.com/details/34995",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35620.webp",
+   "published": "2026-12-31T10:44:28+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আজ ফরিদা পারভীনের জন্মবার্ষিকী, লালনের গানে অমর ‘লালনকন্যা’",
+   "url": "https://somoynews.com.bd/news/entertainment/32a7c7820ece",
+   "source": "somoynews.com.bd",
+   "category": "গান",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/41-1798691958.jpg",
+   "published": "2026-12-31T04:40:53+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৩ বছরের মাথায় ঘর ভাঙছে কৃষ্ণার",
+   "url": "https://www.bd-bulletin.com/entertainment/19042",
+   "source": "bd-bulletin.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/31/resize-600x315x1x0-image-19042-1798690656.webp",
+   "published": "2026-12-31T10:17:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৭১ বছরের চিরঞ্জীবীর সঙ্গে ২৯ বছরের ফারিয়ার রোমান্স নিয়ে বিতর্ক দক্ষিণে",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLTXdCdFJVSTI4WkdtdnJGNEYwS0c4RDdLdTIyTHE2QWxvTkpfT3NjblJKcTBnMGlMNUZFdXROeEpYT2FBaTladVFkRjd0RlN3RVJ0Sl83MXBGSDBVZEVWeTI5NUhnb296MjFnUlBR0gF7QVVfeXFMT2lfU28teEpIa05ubm1MZm1pMl9Gbk1lMU45aUhRb1BERlhSN2xscHF0SjFPZFRSWjJhVTdHR2NrQnEwSS1PZDIzMzRXMy1hckhQQVNhOGh4eFItQjVPbTkyb0UxUXI0ejFQQ1JSQk90VjdwSTdQaUZzZ1ZN?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T04:02:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "‘কিং’ সিনেমায় সুহানা খানকে নবাগত বলায় আপত্তি প্রিয়াঙ্কার বোন মীরা চোপড়ার",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYTGtSaGhXdUd1ZjJUTU1JVUFXemY5TVJTU3N3anZLbXZZaFpNd2gyRDA4SmJBejY0cTBramZOdEFURU50N0NiemJHRTY3RFhPVkxyN3dQRGE2TFhVbUlwQUhjOGY?oc=5",
+   "source": "kalbela.com",
+   "category": "ঢালিউড",
+   "image": "https://www.bing.com/th?id=ONUT.Seg-Ds6RpQi4soAIcyMJDQ&pid=News",
+   "published": "2026-12-31T04:01:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সমন্বয়হীনতার বৃত্তে বন্দী ঢাকাই সিনেমা",
+   "url": "https://www.ajkerpatrika.com/entertainment/cinema/ajpgehe73lqnb",
+   "source": "ajkerpatrika.com",
+   "category": "ঢালিউড",
+   "image": "https://images.ajkerpatrika.com/og-images/LEAD-FINAL-1-ae6d72.og-image-overlay-05ce5a.jpg",
+   "published": "2026-12-31T04:00:56.248071+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "বছরের শেষ দিন একই মঞ্চে প্রীতম-রাফা",
    "url": "https://somoynews.com.bd/news/entertainment/ac3300cd5443",
@@ -295,10 +388,10 @@
    "category": "অন্যান্য",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/69-1798635421.jpg",
    "published": "2026-12-30T12:59:46+00:00",
-   "trending": true,
-   "trend_term": "প্রধানমন্ত্রী",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": [
     "বিয়ে"
    ]
@@ -609,11 +702,11 @@
    "category": "অন্যান্য",
    "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17986187506766_social.jpg",
    "published": "2026-12-30T14:16:00+06:00",
-   "trending": true,
-   "trend_term": "কর্মকর্তা",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -664,11 +757,11 @@
    "category": "অন্যান্য",
    "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/30/resize-600x315x1x0-image-18934-1798617017.webp",
    "published": "2026-12-30T13:50:00+06:00",
-   "trending": true,
-   "trend_term": "কর্মকর্তা",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -732,14 +825,14 @@
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/41-1798614691.jpg",
    "published": "2026-12-30T07:14:21+00:00",
    "trending": true,
-   "trend_term": "কর্মকর্তা · 5টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
     "bd-bulletin.com",
     "bd-pratidin.com",
     "dainikbangla.com.bd",
     "sangbad.net"
    ],
-   "trend_score": 6000,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -1018,11 +1111,11 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/tarunner-cokhe-begum-zia-(2)-1b46d2.og-image-overlay-70c245.jpg",
    "published": "2026-12-30T02:34:48.734772+00:00",
-   "trending": true,
-   "trend_term": "প্রধানমন্ত্রী",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": [
     "মৃত্যু"
    ]
@@ -1218,11 +1311,11 @@
    "category": "অন্যান্য",
    "image": "https://file.manobkantha.com/assets/img/202612/og_1798561040_85f181ac838d2feb1025.jpg",
    "published": "2026-12-29T22:11:00+06:00",
-   "trending": true,
-   "trend_term": "প্রধানমন্ত্রী",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": [
     "মৃত্যু"
    ]
@@ -1663,14 +1756,14 @@
    "image": "https://www.atnnewstv.com/assets/img/news/35555.webp",
    "published": "2026-12-29T15:17:18+06:00",
    "trending": true,
-   "trend_term": "প্রধানমন্ত্রী · 5টি সাইটে",
+   "trend_term": "5টি সাইটে",
    "also": [
     "ajkerpatrika.com",
     "khoborpatrabd.com",
     "manobkantha.com.bd",
     "risingbd.com"
    ],
-   "trend_score": 7000,
+   "trend_score": 5000,
    "mw": [
     "মৃত্যু"
    ]
