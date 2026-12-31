@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:33:17.173218+00:00",
+ "generated_at": "2026-12-31T22:33:26.627042+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 19,
@@ -9,7 +9,7 @@
   "jamuna.tv": 1,
   "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 8,
+  "dailyinqilab.com": 5,
   "sangbad.net": 11,
   "manobkantha.com.bd": 2,
   "suprobhat.com": 0,
@@ -20,7 +20,7 @@
   "kalbela.com": 18,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 8,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,20 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "ঈদে আসছে নুহাশের ‘মুভিং বাংলাদেশ’",
+   "url": "https://www.ajkalerkhobor.net/news/211343",
+   "source": "ajkalerkhobor.net",
+   "category": "অন্যান্য",
+   "image": "https://www.ajkalerkhobor.net/2026/12/31/ak_1798731683.jpg",
+   "published": "2026-12-31T21:38:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "৯৯-এ থেমে গেলেন ‘মার্লবোরো ম্যান’খ্যাত পিটার ওয়াকার",
    "url": "https://www.ajkalerkhobor.net/news/211342",
@@ -189,11 +203,11 @@
    "category": "অন্যান্য",
    "image": "https://sorejominbarta.com/news-share/1007902/4f670d461e0e1966.jpg",
    "published": "2026-12-31T14:22:26+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "দীপক তিজোরি",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -216,10 +230,12 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-31T13:57:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "ajkalerkhobor.net"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -302,11 +318,11 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-31T12:45:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "দীপক তিজোরি",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -395,12 +411,12 @@
    "image": null,
    "published": "2026-12-31T11:29:00+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "দীপক তিজোরি · 3টি সাইটে",
    "also": [
     "prothomalo.com",
     "sorejominbarta.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 3100,
    "mw": []
   },
   {
