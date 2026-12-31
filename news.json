@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T00:45:39.579407+00:00",
+ "generated_at": "2026-12-31T01:56:07.330471+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
   "risingbd.com": 16,
-  "prothomalo.com": 22,
-  "bd-pratidin.com": 0,
+  "prothomalo.com": 23,
+  "bd-pratidin.com": 16,
   "somoynews.com.bd": 23,
   "jamuna.tv": 0,
   "atnnewstv.com": 8,
@@ -31,6 +31,19 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "দুই রণবীরের রাজত্ব, বন্দুকের আতঙ্কে বলিউড",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOVzY4SVNSNlltZjlRckVJSUw1NUtoT09QdlQ4aDZWaFJzWjNpR1EtV2NIcjBFejExd2s4dEZnWWh2aUFjeG1XRHN0SXl2Z05SeWI1aTk4ckFwWE5XMHBzLThmV19va3dYbXdvdDdB0gF7QVVfeXFMTWRjS0V0dC1sQ0R5UDZfYTMzVXI3bUpvOGlDYVlIVGQyZExWbDAwZm9oRDNQUHBYQVVPNzdCZDdUQjN0WW55aS1MX0VYSmdBSTFhRGdQVEtIREpib1Y1aHNSTXllemVtQzNGVEZIX2xlUkhFcmlmN1prVFp3?oc=5",
+   "source": "prothomalo.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT.MM4czityUN_wo3Tl0oL_pg&pid=News",
+   "published": "2026-12-31T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "মুক্তির আগেই বাজিমাত রাশমিকার ‘মাইসা’",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xVHNxUEdRb2lHdnd0ckxBb1BBaVJFek0zbUNrSVVPVmxydTE3bEk2dTBMZ01GaC1JaXNxNjZHOWFnZFdNYTZaRnF4R01ZSm9oWDI5LWhmU1N1T1B1Z3pJQlIwV2FJSlF1VGlUMQ?oc=5",
@@ -516,7 +529,7 @@
    "trend_term": "কর্মকর্তা",
    "dup": true,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -569,7 +582,7 @@
    "trend_term": "কর্মকর্তা",
    "dup": true,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -640,7 +653,7 @@
     "dainikbangla.com.bd",
     "sangbad.net"
    ],
-   "trend_score": 5100,
+   "trend_score": 5500,
    "mw": []
   },
   {
