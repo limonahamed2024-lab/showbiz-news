@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T14:50:40.685195+00:00",
+ "generated_at": "2026-12-31T15:44:37.743633+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
-  "risingbd.com": 23,
+  "risingbd.com": 24,
   "prothomalo.com": 34,
   "bd-pratidin.com": 19,
-  "somoynews.com.bd": 31,
+  "somoynews.com.bd": 32,
   "jamuna.tv": 1,
-  "atnnewstv.com": 9,
+  "atnnewstv.com": 10,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 13,
   "sangbad.net": 14,
@@ -31,6 +31,33 @@
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "থার্টি ফার্স্ট নাইটে আতশবাজি নয়, ছড়িয়ে পড়ুক ভালোবাসা: শাকিব খান",
+   "url": "https://somoynews.com.bd/news/entertainment/545a786b1224",
+   "source": "somoynews.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/236522-1798730564.jpg",
+   "published": "2026-12-31T15:24:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সাফল্যে ভরা বছর কাটল তৌসিফের",
+   "url": "https://www.atnnewstv.com/details/35027",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35653.webp",
+   "published": "2026-12-31T20:52:42+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "৬৫ বছর বয়সে বিয়ে অভিনেতা দীপক তিজোরির, স্ত্রীর সঙ্গে বয়সের ব্যবধান ২৪",
    "url": "https://sorejominbarta.com/entertainment/article/1007902",
@@ -138,12 +165,11 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-31T12:45:00+00:00",
-   "trending": true,
-   "trend_term": "2টি সাইটে",
-   "also": [
-    "sorejominbarta.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -222,6 +248,22 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৬৫ বছর বয়সে বিয়ে করলেন অভিনেতা",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZOFBmNlNuREZ6N2kzeDBvLWJRMWtvbEp3bmxoWlhyV2NRYXBLSXpxZnp1VkxtTkhWd1dET3N1aU5FMzFpU3I0VUtYX05ZUDYwclAxUlFkRG5rck9TRkJR0gFSQVVfeXFMTXhLMC1OSWlJcmJOb2NlTXdPRExMejZNYkxZSUFjRXg3NUR3Q0lpbGQ0NVVOWlV0R003UERWdkNFY0p4azVRbmx6NHJrTy1wZElWQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T11:29:00+00:00",
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "prothomalo.com",
+    "sorejominbarta.com"
+   ],
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -459,11 +501,12 @@
    "image": "https://www.bing.com/th?id=ONUT.ZvXkrF2EEtK2u3C5g-avnQ&pid=News",
    "published": "2026-12-31T08:41:11+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
-    "risingbd.com"
+    "risingbd.com",
+    "somoynews.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
