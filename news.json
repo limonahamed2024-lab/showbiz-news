@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-31T05:50:36.492987+00:00",
+ "generated_at": "2026-12-31T07:00:27.645863+00:00",
  "date_bd": "2026-12-31",
  "per_site": {
   "risingbd.com": 17,
-  "prothomalo.com": 25,
-  "bd-pratidin.com": 17,
+  "prothomalo.com": 26,
+  "bd-pratidin.com": 19,
   "somoynews.com.bd": 27,
   "jamuna.tv": 0,
   "atnnewstv.com": 9,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 12,
-  "sangbad.net": 8,
+  "sangbad.net": 9,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
   "bd-journal.com": 4,
@@ -28,9 +28,51 @@
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 5,
   "ajkerpatrika.com": 13,
-  "dainikbangla.com.bd": 10
+  "dainikbangla.com.bd": 11
  },
  "items": [
+  {
+   "title": "করণকে ‘ক্লাউন’ বললেন কঙ্গনা",
+   "url": "https://sangbad.net/news/27254/",
+   "source": "sangbad.net",
+   "category": "অন্যান্য",
+   "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17986990972922_social.jpg",
+   "published": "2026-12-31T12:34:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
+  },
+  {
+   "title": "মাত্র ২৫ বছরেই ‘সবচেয়ে বড় নারী সুপারস্টার’ তকমা পেলেন মামিথা",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdkZXNVYyRERDcmV4WVVkaDExWkhvb1NkYWFlc2Rid3ZvZWE2bXJxOWZkVnRFWDRJSmhrLUd3R2hWd2lXYUhERjNpZ1p5WFQ5cXBjdGVqTFBXTmxzcm9YN3JfVGViemgzQklBRw?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T06:02:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মুখ ঢেকে কান্না, কারণ জানালেন তাসনিয়া ফারিণ",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQY0N0S2tBZGN0b1h3Vk4xTS00S04tcFdUVEZaV0JOZkFmVngyY0duREJPZHpaVFBhREpMMDhaLWhLV3RhVDM5YXZMbnhSenU1ZTJDRVplNEQxcGh2LVJwTXlPUWhJWWpiWUFlRw?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T05:50:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "মাহিয়া মাহির পক্ষে অবস্থান নিলেন পরীমনি",
    "url": "https://www.bd-bulletin.com/entertainment/19062",
@@ -67,6 +109,19 @@
    "trending": false,
    "trend_term": null,
    "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘ভেঙে পড়েছি, সব ছেড়ে দিতে চেয়েছি!’ কান্নার ভিডিও দিয়ে ফারিণ",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90enFEcy10d0VGSkZncFJWbTExYlVLNFJoN050dDdnZDR4bzM5QUl5ODFpX25BRkFfYUppMXBKS2tHTlpUTXV1TEViOTlIblVRbHVLU29ydncyeWVQYW4xb0JpYThKd9IBc0FVX3lxTE1BRk9ZdGhWSGtNa211SXJTeGloSkxjUU5MVHVoQThKUWd2bkVBcUNxa2FoYzFGSEotc2I4RVUyUHloRVNieXBTRFkxeG1scTBpY3JpN0lNTEZzUTA3Wmd3eHU1R3lGUFFNeDkxeFNFcllUSTA?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2026-12-31T05:33:48+00:00",
+   "trending": false,
+   "trend_term": null,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -381,6 +436,20 @@
    "mw": []
   },
   {
+   "title": "দেড় দশক পর ফের পাহাড়পুর বৌদ্ধবিহারের সেই ‘ইত্যাদি’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92357",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_5_1.%5B34%5D.jpg",
+   "published": "2026-12-31T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "সানা খানের সঙ্গে বিচ্ছেদের গুঞ্জন: যা বললেন মুফতি আনাস",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LR2FLcldhZ0VHVjJSWldFcXdfSV9sNUdnS1NUa0ROTUlLVHNvMDRjalUwYnZBd2xfZDlaR0lKZ2dtdGJSVEJTdlFORHlodnNRd0p0bkxpN2lxMXdwQ0J1VVM3MjFHQQ?oc=5",
    "source": "dailyinqilab.com",
@@ -685,10 +754,12 @@
    "category": "অন্যান্য",
    "image": "https://manobkantha.com.bd/_next/image?url=https%3A%2F%2Ffile.manobkantha.com%2Fassets%2Fimg%2F202612%2F1798624775_8c208c50c26de432c45a.gif&w=3840&q=75",
    "published": "2026-12-30T15:46:00+06:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-pratidin.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1276,7 +1347,7 @@
    "url": "https://www.dainikbangla.com.bd/entertainment/92313",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_4_1.%5B31%5D.jpg",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_4_1.%5B31%5D.jpg",
    "published": "2026-12-30T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
