@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:52:57.500207+00:00",
+ "generated_at": "2027-01-01T04:56:44.555664+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 20,
@@ -7,7 +7,7 @@
   "bd-pratidin.com": 11,
   "somoynews.com.bd": 20,
   "jamuna.tv": 1,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 4,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 8,
   "sangbad.net": 12,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 20,
+  "kalbela.com": 22,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 8,
@@ -31,6 +31,19 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "আট দিনে বিশ্বজুড়ে ৪৩২ কোটি রুপি ছাড়াল শাহরুখ-সুহানার ‘কিং’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OUFhHX3o4NXBCQXFRV05YcWlTaUlkOF9DMW14VlN2X3lhMnFTa3FtZVVRdGtfc2lHdDNybU5ZcWpHR0RyVXMtR1l1ZWs5dU0yNlJoS1FzZVI4SHM3TXgwQXZ0eXo?oc=5",
+   "source": "kalbela.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT.N2D3FDoGS_9npXm5pWIHAg&pid=News",
+   "published": "2027-01-01T04:51:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "২০২৭ সালে বক্স অফিস কাঁপাতে আসছে যে ১০ ভারতীয় সিনেমা",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRlpOY2F3cHhDdnk3U244ZDZZVnRvUFRXd01OSHU3UGtuYVplU0RjTjhhbnZMVUR0Nms4SUJfRDlsTDhveFVCOVZoVmh1QUF1c01BelpEYklwNE5Scm9ybWJ0X2E?oc=5",
@@ -138,8 +151,8 @@
    "mw": []
   },
   {
-   "title": "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STDdLcU1TTzdlcGl4QkZyV01ENG43NDFGcnc4Qlg5eWtfSmJUNTQxSWZOR2xZSFlZcXdZUG4wOWVFUG80YkFmOXlDSDR0Nk95amlPeTl3Y2JoQmpodTFKcw?oc=5",
+   "title": "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STDdLcU1TTzdlcGl4QkZyV01ENG43NDFGcnc4Qlg5eWtfSmJUNTQxSWZOR2xZSFlZcXdZUG4wOWVFUG80YkFmOXlDSDR0Nk95amlPeTl3Y2JoQmpodTFKc9IBbkFVX3lxTFAxblktZlFZZzRrdU1HMjNDTTBrRnNoeHNDcW9VWkdleVJfTDc5OEFLLXIwcEdWcTlySzFlaEVIZElGdVpTdFFJSEhkZVBkdzhPZkpNdjRUWkVHR1hzeHpUX0dGSGRtS2otcWpPUGV3?oc=5",
    "source": "prothomalo.com",
    "category": "গান",
    "image": null,
@@ -151,8 +164,8 @@
    "mw": []
   },
   {
-   "title": "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STDdLcU1TTzdlcGl4QkZyV01ENG43NDFGcnc4Qlg5eWtfSmJUNTQxSWZOR2xZSFlZcXdZUG4wOWVFUG80YkFmOXlDSDR0Nk95amlPeTl3Y2JoQmpodTFKc9IBbkFVX3lxTFAxblktZlFZZzRrdU1HMjNDTTBrRnNoeHNDcW9VWkdleVJfTDc5OEFLLXIwcEdWcTlySzFlaEVIZElGdVpTdFFJSEhkZVBkdzhPZkpNdjRUWkVHR1hzeHpUX0dGSGRtS2otcWpPUGV3?oc=5",
+   "title": "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STDdLcU1TTzdlcGl4QkZyV01ENG43NDFGcnc4Qlg5eWtfSmJUNTQxSWZOR2xZSFlZcXdZUG4wOWVFUG80YkFmOXlDSDR0Nk95amlPeTl3Y2JoQmpodTFKcw?oc=5",
    "source": "prothomalo.com",
    "category": "গান",
    "image": null,
@@ -1871,6 +1884,21 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "২৩ বছরের ছোট মনদীপকে বিয়ে করলেন ৬৫ বছরের দীপক তিজোরি",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rWV9mclFLcW1sNXZDbG5QQlNITlhCWHdWWGlRQVUtbmFZQkpYTUM5YjB4cEt5NFpLd0pVX0RpX080N3BySnJXRjlkNi10Y3BGcVFadGpIcDVwZG5IMlNJMXd0MG8?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.Gkha4uhnPBWZMXpPRb71ig&pid=News",
+   "published": "2026-12-30T08:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিয়ে"
+   ]
   },
   {
    "title": "বিনা মূল্যে দেখানো হবে শাহরুখের 'কিং'",
