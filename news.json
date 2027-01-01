@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T07:01:53.394236+00:00",
+ "generated_at": "2027-01-01T08:10:31.864842+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
-  "risingbd.com": 20,
+  "risingbd.com": 21,
   "prothomalo.com": 25,
-  "bd-pratidin.com": 11,
+  "bd-pratidin.com": 12,
   "somoynews.com.bd": 20,
   "jamuna.tv": 1,
   "atnnewstv.com": 4,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 24,
+  "kalbela.com": 25,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 8,
@@ -31,6 +31,32 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "নতুন বছরের প্রথম দিনে ঢাকায় যত আয়োজন",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CWklyUEhoTW5ZdXVJZEE5Yk1BaHY3VGJvc1U1ZU54MnA1U2R0MWpnME93MThwQ1dDNC1JWXZXQ0FqRVc2UUJwMmttMER0MFMyeW92dk5mRW5XaVJ4XzFLdmJfN3Z4cUxyREljRQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T07:59:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "অতীত পেছনে ফেলে ‘নতুন অধ্যায়, নতুন শুরু’র বার্তা অপু বিশ্বাসের",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHaG1VZ1h2QlNZcmlNai1YRnlOR1ZMTG9falVOTlB6NGp1NFg4N2xEcGlqdC15UkdmUkZSQ0c5ZHNFek85WmRKS0ZDTDhFWkkxT3lOU3BFY1pkYWV2bWV5N096VWJGdw?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T07:02:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘মানুষের প্রাণ কোথায় থাকে?’—‘প্রাণভোমরা’ নিয়ে প্রশ্ন রাখলেন তৌসিফ মাহবুব",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZODg1UUJRY1VqWEN1VXhqZEdFOVFIT1dXXzBTREVhS2VnVjJpQVhMd1FvbS0ybkdLZUlveTlQOEZaUS1OMklwd0dhVFVRUHlieHQxLTQ3Rl9wRXRN?oc=5",
@@ -64,6 +90,19 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/thumb-32146b.og-image-overlay-9253f8.jpg",
    "published": "2027-01-01T06:00:39.942511+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "হেটার্সদের যে বার্তা দিলেন নুসরাত ফারিয়া",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjZ3ZpVkgwdlk3dnJManpsRkpWWXRDNUIyS0h0VmJrd2xfd0Q4R3NLM0xDdEtNakdMX3BNcGIxNmxhc2xSMC1MNUg3ajBQOW41UzZKU1RpMVU4LUhCS0V30gFSQVVfeXFMTmhiSDY2T0RRUkY5cTRrWEZpSVN6SmxhcDJoUDJya3lldFVLR3UyaUsxdUlOUHByQ3ZrT1hPUXpISjBLXzlkeUpOaEEtSDFzUnNEZw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.4DMphamXBOywf57Sg0s8Bg&pid=News",
+   "published": "2027-01-01T05:53:30+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -183,10 +222,10 @@
    "category": "বলিউড",
    "image": "https://www.bing.com/th?id=ONUT.U8F6EQuYXX8YdX4AOCTtgQ&pid=News",
    "published": "2027-01-01T03:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "পরীক্ষা",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -429,11 +468,11 @@
    "category": "ঢালিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2026December/236522-1798730564.jpg",
    "published": "2026-12-31T15:24:02+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "শাকিব খান",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -558,10 +597,10 @@
    "category": "ঢালিউড",
    "image": null,
    "published": "2026-12-31T13:08:52+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "শাকিব খান",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -692,11 +731,11 @@
    "category": "ঢালিউড",
    "image": "https://www.bing.com/th?id=ONUT.8E6hRhFHLV5gPNUX0YXFDA&pid=News",
    "published": "2026-12-31T11:22:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "শাকিব খান",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -747,10 +786,10 @@
    "category": "ঢালিউড",
    "image": "https://images.ajkerpatrika.com/og-images/badhon-(2)-f2555f.og-image-overlay-8fa292.jpg",
    "published": "2026-12-31T10:25:04.369270+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "শাকিব খান",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "আলোচিত"
    ]
@@ -2303,10 +2342,10 @@
    "category": "গান",
    "image": "https://images.ajkerpatrika.com/og-images/patar-bashori-(2)-111-72643b.og-image-overlay-287a28.jpg",
    "published": "2026-12-30T03:07:50.328761+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "পরীক্ষা",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
