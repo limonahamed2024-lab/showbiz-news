@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T02:50:18.826828+00:00",
+ "generated_at": "2027-01-01T03:52:57.500207+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
-  "risingbd.com": 19,
-  "prothomalo.com": 23,
-  "bd-pratidin.com": 12,
+  "risingbd.com": 20,
+  "prothomalo.com": 24,
+  "bd-pratidin.com": 11,
   "somoynews.com.bd": 20,
   "jamuna.tv": 1,
   "atnnewstv.com": 0,
@@ -17,20 +17,87 @@
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 18,
+  "kalbela.com": 20,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 8,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 5,
-  "ajkerpatrika.com": 13,
+  "ajkerpatrika.com": 14,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "২০২৭ সালে বক্স অফিস কাঁপাতে আসছে যে ১০ ভারতীয় সিনেমা",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRlpOY2F3cHhDdnk3U244ZDZZVnRvUFRXd01OSHU3UGtuYVplU0RjTjhhbnZMVUR0Nms4SUJfRDlsTDhveFVCOVZoVmh1QUF1c01BelpEYklwNE5Scm9ybWJ0X2E?oc=5",
+   "source": "kalbela.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2027-01-01T03:21:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বছরের শেষ রাতে এক ঘণ্টার পরিবেশনায় ২৪ কোটি টাকা নিয়েছিলেন তিনি",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMlR2SDFLRzltOTdpcnFWWVA0SGdUZkFvV1cxLUUtb0wtREluSDVsNUVXbHIyYlBNUFROVVRRWWdsYnMzY1hObEpVZWVvT3AwRGoxbTF5Wm03VHo5emd5dHZhdXB6TjDSAXRBVV95cUxOTGNfelZHTDlwTGY4Z0ctblB2WnE2TE01WC1idHg1ZktybXRyS296SGNILUp4M2JNS21PMkEyZTNqU25lcWpyRU1DbWhxbTl0cHRTWERQYTVLVFlwZG9PcmlteVU5SzltZVJialA4Njh1ekRQTA?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T03:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "জ্যাক স্প্যারোর জাহাজের নতুন কান্ডারি মার্গো রবি",
+   "url": "https://www.ajkerpatrika.com/entertainment/hollywood/ajp76aw3jxj8i",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/Johnny-Depp-7e89d2.og-image-overlay-df1eed.jpg",
+   "published": "2027-01-01T03:00:12.285944+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নতুন বছরে বলিউডে ভাগ্য পরীক্ষা করবেন যারা",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50WjBKbXRBMlhEN1kxdVhRNnJ6TnMxS3dJemFteGUtaWxmVXZYbnBvendad1V2cHYyWkJra0VpT3JlV0FST01RaHFicW5GYjYzM1FKMHoySGgwYVE4X1VV0gFSQVVfeXFMTWZVTEFGUDBTSEVQYXpaR2NTQlpoMmp3M2ExSE5rOEszMG4yTVZWTjhfWEpmZE04NFktMXI4RVhUQ3Z0dVJ6Ui10MWxtLUxIcGpNQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT.U8F6EQuYXX8YdX4AOCTtgQ&pid=News",
+   "published": "2027-01-01T03:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বিচ্ছেদ ও গুঞ্জনের মাঝে আত্মোপলব্ধির বার্তা দেবলীনা নন্দীর",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qVG9CSEVlR0ZOSmF3N2FZQndpRFFyaWM3cXZ0OUY4aGFEdno4R2VpTlREUHIzU1ZybnRBRS1lVDVicmtucjA1RmoxSUF2ZFlOTVhFMjdqbWRnVXA4WDlEaWljVWxRUQ?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.JuATF7hKsP-Jk0gQLCWh4Q&pid=News",
+   "published": "2027-01-01T02:51:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিচ্ছেদ"
+   ]
+  },
   {
    "title": "মুক্তির তালিকায় থাকা নির্বাচিত সিনেমা ও সিরিজ",
    "url": "https://www.ajkerpatrika.com/entertainment/ajp0cvf2hlvk8",
@@ -283,11 +350,11 @@
    "category": "অন্যান্য",
    "image": "https://sorejominbarta.com/news-share/1007902/4f670d461e0e1966.jpg",
    "published": "2026-12-31T14:22:26+00:00",
-   "trending": true,
-   "trend_term": "দীপক তিজোরি",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -398,11 +465,11 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-31T12:45:00+00:00",
-   "trending": true,
-   "trend_term": "দীপক তিজোরি",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -491,12 +558,12 @@
    "image": null,
    "published": "2026-12-31T11:29:00+00:00",
    "trending": true,
-   "trend_term": "দীপক তিজোরি · 3টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
     "prothomalo.com",
     "sorejominbarta.com"
    ],
-   "trend_score": 3200,
+   "trend_score": 3000,
    "mw": []
   },
   {
