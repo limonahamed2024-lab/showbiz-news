@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T15:45:47.431700+00:00",
+ "generated_at": "2027-01-01T16:42:54.574064+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 26,
   "prothomalo.com": 31,
   "bd-pratidin.com": 18,
-  "somoynews.com.bd": 25,
+  "somoynews.com.bd": 26,
   "jamuna.tv": 1,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 5,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 12,
@@ -20,7 +20,7 @@
   "kalbela.com": 28,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 8,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,19 @@
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "বছরের শুরুতে প্রেমিকার ছবি পোস্ট করে কীসের ইঙ্গিত দিলেন সালমান খান?",
+   "url": "https://somoynews.com.bd/news/entertainment/e07c27a463cd",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2027January/32522-1798819309.jpg",
+   "published": "2027-01-01T16:03:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "রহস্যময় পোস্ট: তবে কী দোকলা হচ্ছেন সালমান?",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPbUV2WVBkSzh6WDJMM3h6NVc3TUlIbFppeDRkTWdTSXVnWEEzWThDUWRrWXFXQURMN1BzYlVRdHI5T2FESkdZcVhVWDNSWjQ4cWc2Unh5STQ2a1Nnd1Z4Zlk5Y0tEV0RWVldxcA?oc=5",
