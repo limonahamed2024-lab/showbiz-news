@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-01T10:45:16.943443+00:00",
+ "generated_at": "2027-01-01T11:43:20.162397+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 23,
-  "prothomalo.com": 28,
-  "bd-pratidin.com": 14,
-  "somoynews.com.bd": 22,
+  "prothomalo.com": 29,
+  "bd-pratidin.com": 15,
+  "somoynews.com.bd": 23,
   "jamuna.tv": 1,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 4,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
-  "sangbad.net": 12,
+  "sangbad.net": 0,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
   "bd-journal.com": 0,
@@ -20,7 +20,7 @@
   "kalbela.com": 28,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 8,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -28,9 +28,48 @@
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 5,
   "ajkerpatrika.com": 16,
-  "dainikbangla.com.bd": 10
+  "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "নতুন পোস্টারে রুক্ষ মেজাজে হাজির হলেন মাম্মুট্টি",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMVh5UWp4QTBuX2NkRTdsLXVtdG1KaHVUMDJLTGZqM0EySjVpOXhCVlZIQ0dMVHpQMVZKNHhmQmZQUnNEa2kwZFBqQi0tRENDVXJMVE52WmdLSnZMSG45TWZfZHRXVDJySGNWZQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T11:28:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আহমেদ ইমিতিয়াজ বুলবুলের জন্মবার্ষিকী আজ",
+   "url": "https://somoynews.com.bd/news/entertainment/454ad5077ad3",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2027January/25000-1798802634.jpg",
+   "published": "2027-01-01T11:25:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সমুদ্রসৈকতে অন্য রকম অপু, রইল নতুন ছবি",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rNzJtLV9tZnZPNFRZNHFueTJ2OHlmeDVXaVl2YUZHYWd2UTViazdxVVd6aHdTcDhrdEpKekhOanVTTDhYNUYzTW56U3JVVjhuSnY3WWg0VFpCMmh6REJCbEtTLWNwX1pxLVp5Q05Ga9IBfEFVX3lxTFBsT2dqVG9DTTBGbHRfQ0pScEZ2YzU1WjZ1LVd1ZDdDaE5BaGFxMVBkaEh6N0tLdzAzQ1lra1J4Tm15MVh6di1sd1JRaGExVWMwTVBhRUtZLTBuRkdGWHY1RDBZb1MyMktHdXJQeF93LWFEMmtFU3BHLTlqQVU?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T11:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "অবশেষে সিনেমা বানাচ্ছেন অমি, নতুন বছরের প্রথম দিনেই ঘোষণা",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsY0ktcmtYRFg0Z25rbjdjd3gzLWVXMERBdTJhaWcxLUUzQ3NQTjYzWjhyVVlmbndJZHlRYlVhYmV2UFVDYUREejF6RXFlUEp1Nk1PT2Y1M2NpZHh5SEY3Qg?oc=5",
@@ -52,10 +91,12 @@
    "category": "ঢালিউড",
    "image": null,
    "published": "2027-01-01T10:15:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "dainikbangla.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -316,19 +357,6 @@
    "mw": []
   },
   {
-   "title": "আট দিনে বিশ্বজুড়ে ৪৩২ কোটি রুপি ছাড়াল শাহরুখ-সুহানার ‘কিং’",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OUFhHX3o4NXBCQXFRV05YcWlTaUlkOF9DMW14VlN2X3lhMnFTa3FtZVVRdGtfc2lHdDNybU5ZcWpHR0RyVXMtR1l1ZWs5dU0yNlJoS1FzZVI4SHM3TXgwQXZ0eXo?oc=5",
-   "source": "kalbela.com",
-   "category": "বলিউড",
-   "image": "https://www.bing.com/th?id=ONUT.N2D3FDoGS_9npXm5pWIHAg&pid=News",
-   "published": "2027-01-01T04:51:50+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
    "title": "২০২৭ সালে বক্স অফিস কাঁপাতে আসছে যে ১০ ভারতীয় সিনেমা",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRlpOY2F3cHhDdnk3U244ZDZZVnRvUFRXd01OSHU3UGtuYVplU0RjTjhhbnZMVUR0Nms4SUJfRDlsTDhveFVCOVZoVmh1QUF1c01BelpEYklwNE5Scm9ybWJ0X2E?oc=5",
    "source": "kalbela.com",
@@ -486,7 +514,7 @@
    "trend_term": "বাংলাদেশ",
    "dup": true,
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -614,6 +642,77 @@
    "mw": []
   },
   {
+   "title": "ঈদুল ফিতরে বড় পর্দায় খলনায়ক রূপে আসছেন আফরান নিশো",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92445",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_20_1.jpg",
+   "published": "2027-01-01T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘বোহেমিয়ান ঘোড়া ২’-এ নতুন চমক তমা মির্জা",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92444",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_19_1.jpg",
+   "published": "2027-01-01T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাকিব খানের কাছে ‘নতুন বছর মানে নতুন স্বপ্ন’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92442",
+   "source": "dainikbangla.com.bd",
+   "category": "ঢালিউড",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_15_1.%5B3%5D.jpg",
+   "published": "2027-01-01T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "এক দশক পর ফিরছে 'পাইরেটস অব দ্য ক্যারিবিয়ান', নতুন চমক মার্গো রবি",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92441",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_14_1.%5B5%5D.jpg",
+   "published": "2027-01-01T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ওটিটিতে 'অ্যালেন স্বপন'-এর নতুন মৌসুম, বড় পর্দায় তিন সিনেমা",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92443",
+   "source": "dainikbangla.com.bd",
+   "category": "ওটিটি",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_18.jpg",
+   "published": "2027-01-01T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "থার্টি ফার্স্ট নাইটে আতশবাজি নয়, ছড়িয়ে পড়ুক ভালোবাসা: শাকিব খান",
    "url": "https://somoynews.com.bd/news/entertainment/545a786b1224",
    "source": "somoynews.com.bd",
@@ -679,7 +778,7 @@
    "also": [
     "ajkalerkhobor.net"
    ],
-   "trend_score": 4000,
+   "trend_score": 7000,
    "mw": []
   },
   {
@@ -1341,7 +1440,7 @@
    "trend_term": "বাংলাদেশ",
    "dup": true,
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -1646,7 +1745,7 @@
    "url": "https://www.dainikbangla.com.bd/entertainment/92374",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_3_1.%5B36%5D.jpg",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_3_1.%5B36%5D.jpg",
    "published": "2026-12-31T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
@@ -1805,7 +1904,7 @@
    "trend_term": "বাংলাদেশ",
    "dup": true,
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -1890,7 +1989,7 @@
     "ajkerpatrika.com",
     "bd-pratidin.com"
    ],
-   "trend_score": 5000,
+   "trend_score": 8000,
    "mw": []
   },
   {
@@ -1917,7 +2016,7 @@
    "trend_term": "বাংলাদেশ",
    "dup": true,
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -2175,6 +2274,19 @@
    "source": "risingbd.com",
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.4DMphamXBOywf57Sg0s8Bg&pid=News",
+   "published": "2026-12-30T08:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "আট দিনে বিশ্বজুড়ে প্রায় ৫৮০ কোটি টাকা আয় করল শাহরুখ খানের ‘কিং’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OUFhHX3o4NXBCQXFRV05YcWlTaUlkOF9DMW14VlN2X3lhMnFTa3FtZVVRdGtfc2lHdDNybU5ZcWpHR0RyVXMtR1l1ZWs5dU0yNlJoS1FzZVI4SHM3TXgwQXZ0eXo?oc=5",
+   "source": "kalbela.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT.N2D3FDoGS_9npXm5pWIHAg&pid=News",
    "published": "2026-12-30T08:00:00+00:00",
    "trending": false,
    "trend_term": null,
