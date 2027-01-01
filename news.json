@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:43:20.162397+00:00",
+ "generated_at": "2027-01-01T12:47:22.526551+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 23,
@@ -7,10 +7,10 @@
   "bd-pratidin.com": 15,
   "somoynews.com.bd": 23,
   "jamuna.tv": 1,
-  "atnnewstv.com": 4,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
-  "sangbad.net": 0,
+  "sangbad.net": 12,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
   "bd-journal.com": 0,
@@ -20,7 +20,7 @@
   "kalbela.com": 28,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 8,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -244,10 +244,10 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2027-01-01T07:02:47+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "অপু বিশ্বাস",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -296,29 +296,14 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/thumb-32146b.og-image-overlay-9253f8.jpg",
    "published": "2027-01-01T06:00:39.942511+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "সাবিলা নূর",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
-   "title": "হাঁটুর বয়সী মেয়েকে বিয়ে করলেন বলিউড অভিনেতা",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85U3BIR1pzeVRacC01VllUNjd4WVp5QVJDeFJPNVBBWlVad1V6VnFNRDBsbFc4cHNLS0hhWC1xQ0c3VVM1SjlXSjJVZUVaNU5yZW1OZHZPQXVTM21lMGZuRlJSdUtTdw?oc=5",
-   "source": "dailyinqilab.com",
-   "category": "বলিউড",
-   "image": "https://www.bing.com/th?id=ONUT.RWXX8XZOZ88UPB69XIdrMA&pid=News",
-   "published": "2027-01-01T05:51:52+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "বিয়ে"
-   ]
-  },
-  {
-   "title": "‘প্রাণ সখিয়া’ ইউটিউব ফিল্মের ‘প্রেম কাহিনি’ নিয়ে পর্দায় জোভান-ফারিন",
+   "title": "‘প্রাণ সখিয়া’ ইউটিউব ফিল্মের ‘প্রেম কাহিনি’ নিয়ে পর্দায় জোভান-ফারিণ",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Pbi1ydDBUbGFPYWJfYk1hOEtHcGhJWFRGcTNnT1cySjVVYnJwNVVvU1dYdE01Tm9nNURZdEJFNjhmdW84UnZKY25sdlhYeHpuVDl6UVBFNmY2NWFKcWc?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
@@ -514,7 +499,7 @@
    "trend_term": "বাংলাদেশ",
    "dup": true,
    "also": [],
-   "trend_score": 5000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -607,10 +592,10 @@
    "category": "অন্যান্য",
    "image": "https://www.ajkalerkhobor.net/2026/12/31/ak_1798723768.jpg",
    "published": "2026-12-31T19:23:50+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "অপু বিশ্বাস",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -774,11 +759,11 @@
    "image": null,
    "published": "2026-12-31T13:57:00+00:00",
    "trending": true,
-   "trend_term": "বাংলাদেশ · 2টি সাইটে",
+   "trend_term": "2টি সাইটে",
    "also": [
     "ajkalerkhobor.net"
    ],
-   "trend_score": 7000,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1436,11 +1421,11 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/dar-e-nijaat-(2)-a05f78.og-image-overlay-38f900.jpg",
    "published": "2026-12-31T04:59:46.342871+00:00",
-   "trending": true,
-   "trend_term": "বাংলাদেশ",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 5000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1900,11 +1885,11 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-30T13:09:32+00:00",
-   "trending": true,
-   "trend_term": "বাংলাদেশ",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 5000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1984,12 +1969,12 @@
    "image": "https://www.bing.com/th?id=ONUT.AHSWG_J993vzfmNIPInd-w&pid=News",
    "published": "2026-12-30T11:11:04+00:00",
    "trending": true,
-   "trend_term": "বাংলাদেশ · 3টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
     "ajkerpatrika.com",
     "bd-pratidin.com"
    ],
-   "trend_score": 8000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -2012,11 +1997,11 @@
    "category": "ঢালিউড",
    "image": "https://www.bing.com/th?id=ONUT.I46KCHa8mZLOzxOKNZshfw&pid=News",
    "published": "2026-12-30T11:04:00+00:00",
-   "trending": true,
-   "trend_term": "বাংলাদেশ",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 5000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2280,6 +2265,21 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "হাঁটুর বয়সী মেয়েকে বিয়ে করলেন বলিউড অভিনেতা",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85U3BIR1pzeVRacC01VllUNjd4WVp5QVJDeFJPNVBBWlVad1V6VnFNRDBsbFc4cHNLS0hhWC1xQ0c3VVM1SjlXSjJVZUVaNU5yZW1OZHZPQXVTM21lMGZuRlJSdUtTdw?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT.RWXX8XZOZ88UPB69XIdrMA&pid=News",
+   "published": "2026-12-30T08:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিয়ে"
+   ]
   },
   {
    "title": "আট দিনে বিশ্বজুড়ে প্রায় ৫৮০ কোটি টাকা আয় করল শাহরুখ খানের ‘কিং’",
