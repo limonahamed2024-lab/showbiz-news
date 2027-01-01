@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:54:48.243300+00:00",
+ "generated_at": "2027-01-01T07:01:53.394236+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 20,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 23,
+  "kalbela.com": 24,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 8,
@@ -27,16 +27,55 @@
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 5,
-  "ajkerpatrika.com": 15,
+  "ajkerpatrika.com": 16,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "‘মানুষের প্রাণ কোথায় থাকে?’—‘প্রাণভোমরা’ নিয়ে প্রশ্ন রাখলেন তৌসিফ মাহবুব",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZODg1UUJRY1VqWEN1VXhqZEdFOVFIT1dXXzBTREVhS2VnVjJpQVhMd1FvbS0ybkdLZUlveTlQOEZaUS1OMklwd0dhVFVRUHlieHQxLTQ3Rl9wRXRN?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.YEPPmy5AHjPBiZt4wM74YA&pid=News",
+   "published": "2027-01-01T06:51:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালের পাকিস্তানি নাটক: নারী বিদ্রোহের আড়ালে কি পুরোনো পিতৃতান্ত্রিক ছকই ফিরছে",
+   "url": "https://www.ajkerpatrika.com/entertainment/serial/ajpxpnrplb90q",
+   "source": "ajkerpatrika.com",
+   "category": "টেলিভিশন",
+   "image": "https://images.ajkerpatrika.com/og-images/pakistan-drama-59ecff.og-image-overlay-81b820.jpg",
+   "published": "2027-01-01T06:02:45.392352+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ভালো কাটুক নতুন বছর",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajpt2cvc1yc8u",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/thumb-32146b.og-image-overlay-9253f8.jpg",
+   "published": "2027-01-01T06:00:39.942511+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "হাঁটুর বয়সী মেয়েকে বিয়ে করলেন বলিউড অভিনেতা",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85U3BIR1pzeVRacC01VllUNjd4WVp5QVJDeFJPNVBBWlVad1V6VnFNRDBsbFc4cHNLS0hhWC1xQ0c3VVM1SjlXSjJVZUVaNU5yZW1OZHZPQXVTM21lMGZuRlJSdUtTdw?oc=5",
    "source": "dailyinqilab.com",
    "category": "বলিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.RWXX8XZOZ88UPB69XIdrMA&pid=News",
    "published": "2027-01-01T05:51:52+00:00",
    "trending": false,
    "trend_term": null,
