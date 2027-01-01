@@ -1,15 +1,15 @@
 {
- "generated_at": "2027-01-01T04:56:44.555664+00:00",
+ "generated_at": "2027-01-01T05:54:48.243300+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 20,
-  "prothomalo.com": 24,
+  "prothomalo.com": 25,
   "bd-pratidin.com": 11,
   "somoynews.com.bd": 20,
   "jamuna.tv": 1,
   "atnnewstv.com": 4,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 8,
+  "dailyinqilab.com": 9,
   "sangbad.net": 12,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 22,
+  "kalbela.com": 23,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 8,
@@ -27,10 +27,64 @@
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 5,
-  "ajkerpatrika.com": 14,
+  "ajkerpatrika.com": 15,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "হাঁটুর বয়সী মেয়েকে বিয়ে করলেন বলিউড অভিনেতা",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85U3BIR1pzeVRacC01VllUNjd4WVp5QVJDeFJPNVBBWlVad1V6VnFNRDBsbFc4cHNLS0hhWC1xQ0c3VVM1SjlXSjJVZUVaNU5yZW1OZHZPQXVTM21lMGZuRlJSdUtTdw?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2027-01-01T05:51:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিয়ে"
+   ]
+  },
+  {
+   "title": "‘প্রাণ সখিয়া’ ইউটিউব ফিল্মের ‘প্রেম কাহিনি’ নিয়ে পর্দায় জোভান-ফারিন",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Pbi1ydDBUbGFPYWJfYk1hOEtHcGhJWFRGcTNnT1cySjVVYnJwNVVvU1dYdE01Tm9nNURZdEJFNjhmdW84UnZKY25sdlhYeHpuVDl6UVBFNmY2NWFKcWc?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.CWMiPjr93qLrauW-bsWfcw&pid=News",
+   "published": "2027-01-01T05:43:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "মা–বাবার মাঝখানে ছোট্ট জিবরান, নজর কাড়ল জেমসের পারিবারিক ছবি",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YSm8wS295Z2VtMFh4aUNlV0hncTRFOUsyQ0dXa1NveThaTlMtcjlGUFNKQTVNR1IyaDRHandLajhON1M1dnFXYmx5eW5YaFV2Nk5nR2dYWm1VbEFmRkw2RzBZSjlnRG_SAXRBVV95cUxOTFU1SUNuYXlkaGhpcm45Znk4VGZPY1d5NjJzWkFxb2lDMVYtNDhheDYzYnRtTWhyXzAwcGFYaUVodWJQMHItUy1YWmVqNUJvVmZtUEhrSHlUenNQS0NaOFFnemxsN1FoOGhmYmZNbzdDRV94VQ?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T05:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রতিবাদী তরুণীর গল্পে ‘বিজলি রবিনহুড’",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajp931jvshk7q",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/Bizli-Robinhood-Episode-01-7fde38.og-image-overlay-3920ad.jpg",
+   "published": "2027-01-01T05:00:28.053876+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "আট দিনে বিশ্বজুড়ে ৪৩২ কোটি রুপি ছাড়াল শাহরুখ-সুহানার ‘কিং’",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OUFhHX3o4NXBCQXFRV05YcWlTaUlkOF9DMW14VlN2X3lhMnFTa3FtZVVRdGtfc2lHdDNybU5ZcWpHR0RyVXMtR1l1ZWs5dU0yNlJoS1FzZVI4SHM3TXgwQXZ0eXo?oc=5",
