@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T00:50:35.751377+00:00",
+ "generated_at": "2027-01-01T02:01:57.332881+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 19,
-  "prothomalo.com": 21,
+  "prothomalo.com": 22,
   "bd-pratidin.com": 12,
   "somoynews.com.bd": 20,
   "jamuna.tv": 1,
@@ -11,7 +11,7 @@
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 8,
   "sangbad.net": 12,
-  "manobkantha.com.bd": 2,
+  "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
   "bd-journal.com": 0,
   "alokitobangladesh.com": 1,
@@ -20,7 +20,7 @@
   "kalbela.com": 18,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 8,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,32 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "পল্লীকবির ১২৪তম জন্মবার্ষিকী আজ, ফরিদপুরে দিনব্যাপী নানা আয়োজন: Daily Manobkantha",
+   "url": "https://manobkantha.com.bd/news/entertainment/679821",
+   "source": "manobkantha.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://manobkantha.com.bd/_next/image?url=https%3A%2F%2Ffile.manobkantha.com%2Fassets%2Fimg%2F202701%2F1798766874_d285b027ad02a0221de3.gif&w=3840&q=75",
+   "published": "2027-01-01T07:20:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STDdLcU1TTzdlcGl4QkZyV01ENG43NDFGcnc4Qlg5eWtfSmJUNTQxSWZOR2xZSFlZcXdZUG4wOWVFUG80YkFmOXlDSDR0Nk95amlPeTl3Y2JoQmpodTFKc9IBbkFVX3lxTFAxblktZlFZZzRrdU1HMjNDTTBrRnNoeHNDcW9VWkdleVJfTDc5OEFLLXIwcEdWcTlySzFlaEVIZElGdVpTdFFJSEhkZVBkdzhPZkpNdjRUWkVHR1hzeHpUX0dGSGRtS2otcWpPUGV3?oc=5",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": null,
+   "published": "2027-01-01T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "আদালতের বারান্দায় তারকারা, বছরজুড়ে আইনি জটিলতা",
    "url": "https://sangbad.net/news/27335/",
@@ -218,11 +244,11 @@
    "category": "অন্যান্য",
    "image": "https://sorejominbarta.com/news-share/1007902/4f670d461e0e1966.jpg",
    "published": "2026-12-31T14:22:26+00:00",
-   "trending": true,
-   "trend_term": "দীপক তিজোরি",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -333,11 +359,11 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-31T12:45:00+00:00",
-   "trending": true,
-   "trend_term": "দীপক তিজোরি",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -426,12 +452,12 @@
    "image": null,
    "published": "2026-12-31T11:29:00+00:00",
    "trending": true,
-   "trend_term": "দীপক তিজোরি · 3টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
     "prothomalo.com",
     "sorejominbarta.com"
    ],
-   "trend_score": 3200,
+   "trend_score": 3000,
    "mw": []
   },
   {
