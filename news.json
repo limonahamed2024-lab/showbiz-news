@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T02:01:57.332881+00:00",
+ "generated_at": "2027-01-01T02:50:18.826828+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 19,
-  "prothomalo.com": 22,
+  "prothomalo.com": 23,
   "bd-pratidin.com": 12,
   "somoynews.com.bd": 20,
   "jamuna.tv": 1,
@@ -27,10 +27,36 @@
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 5,
-  "ajkerpatrika.com": 12,
+  "ajkerpatrika.com": 13,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "মুক্তির তালিকায় থাকা নির্বাচিত সিনেমা ও সিরিজ",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajp0cvf2hlvk8",
+   "source": "ajkerpatrika.com",
+   "category": "ঢালিউড",
+   "image": "https://images.ajkerpatrika.com/og-images/DIGGER-5470e5.og-image-overlay-637807.jpg",
+   "published": "2027-01-01T02:08:59.384143+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XTnl1TlBTQTFLTFg0bklOUTV3ZTAwVkE1bDJDTHhzcEVlVVd2Y3loU184d2JPdzNINWpmQ2Z0djBQZTAwMFdFWjY4YWhuWi01SGtLRXlMb01aa2JPMGxzR2RUUUR0dnZzb0JZZlhlSdIBfEFVX3lxTE9VZGJpSkNKRHhhV29NbEtPdlRHaXpTb0xHU0NNLUJNUmdIN2dYM3NveHdwQi0zZjVoMWNEZjB2YkxZU292eWowUVNfdHppM3FwVVU4ODlrOGNQb3NRTThqT3hnanJQSzNaN0k3amtNeUo5OEdSZ0ZLYjNqblQ?oc=5",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2027-01-01T02:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "পল্লীকবির ১২৪তম জন্মবার্ষিকী আজ, ফরিদপুরে দিনব্যাপী নানা আয়োজন: Daily Manobkantha",
    "url": "https://manobkantha.com.bd/news/entertainment/679821",
@@ -38,6 +64,19 @@
    "category": "অন্যান্য",
    "image": "https://manobkantha.com.bd/_next/image?url=https%3A%2F%2Ffile.manobkantha.com%2Fassets%2Fimg%2F202701%2F1798766874_d285b027ad02a0221de3.gif&w=3840&q=75",
    "published": "2027-01-01T07:20:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STDdLcU1TTzdlcGl4QkZyV01ENG43NDFGcnc4Qlg5eWtfSmJUNTQxSWZOR2xZSFlZcXdZUG4wOWVFUG80YkFmOXlDSDR0Nk95amlPeTl3Y2JoQmpodTFKcw?oc=5",
+   "source": "prothomalo.com",
+   "category": "গান",
+   "image": null,
+   "published": "2027-01-01T01:00:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -244,11 +283,11 @@
    "category": "অন্যান্য",
    "image": "https://sorejominbarta.com/news-share/1007902/4f670d461e0e1966.jpg",
    "published": "2026-12-31T14:22:26+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "দীপক তিজোরি",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -359,11 +398,11 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2026-12-31T12:45:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "দীপক তিজোরি",
    "dup": true,
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -452,12 +491,12 @@
    "image": null,
    "published": "2026-12-31T11:29:00+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "দীপক তিজোরি · 3টি সাইটে",
    "also": [
     "prothomalo.com",
     "sorejominbarta.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 3200,
    "mw": []
   },
   {
