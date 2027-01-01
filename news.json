@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T12:47:22.526551+00:00",
+ "generated_at": "2027-01-01T13:54:12.681587+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
-  "risingbd.com": 23,
-  "prothomalo.com": 29,
+  "risingbd.com": 24,
+  "prothomalo.com": 30,
   "bd-pratidin.com": 15,
-  "somoynews.com.bd": 23,
+  "somoynews.com.bd": 24,
   "jamuna.tv": 1,
-  "atnnewstv.com": 0,
+  "atnnewstv.com": 5,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 12,
@@ -20,7 +20,7 @@
   "kalbela.com": 28,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 0,
+  "ajkalerkhobor.net": 8,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,46 @@
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "কনকচাঁপাকে খুঁজে বের করে বুলবুল বলেছিলেন, ‘কখনো পেছনে তাকাতে হবে না’",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53Tm5CcUZVeFI2SlJuNFpaUW5BTUg3R3Rlbk5Sa3EwN1BTNjRKMTNRX1JpbnpZemtlYXk1N0VsQ2dwWjNwXzBCbGhpdFpwVjdyTUlEOW9SZ1dHX0pKd2xMZDRITlBHeVHSAXRBVV95cUxPSER4SC1Fa2ljTlFoeXRia2V3c2dtM1FfV3paTFZCZmxRc2RmVk9NUEJTaFVaaS1XR0x4eUZKdldIUGJEa3RBQ09MRXY2VkMzUEc3SXBOZ2ExazNwNWN3NUxrRUl4UVVaMmRGaUczQVJxblN5Ng?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T13:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বাংলাদেশের মানস-কবি জসীম উদ্‌দীন",
+   "url": "https://somoynews.com.bd/news/entertainment/ef3aefd27d4f",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2027January/10020345622-1798808938.jpg",
+   "published": "2027-01-01T13:15:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "থার্টি ফার্স্ট নাইটে নতুন লুকে অপু বিশ্বাস",
+   "url": "https://www.atnnewstv.com/details/35052",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35678.webp",
+   "published": "2027-01-01T17:40:36+06:00",
+   "trending": true,
+   "trend_term": "অপু বিশ্বাস",
+   "dup": true,
+   "also": [],
+   "trend_score": 1000,
+   "mw": []
+  },
   {
    "title": "নতুন পোস্টারে রুক্ষ মেজাজে হাজির হলেন মাম্মুট্টি",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMVh5UWp4QTBuX2NkRTdsLXVtdG1KaHVUMDJLTGZqM0EySjVpOXhCVlZIQ0dMVHpQMVZKNHhmQmZQUnNEa2kwZFBqQi0tRENDVXJMVE52WmdLSnZMSG45TWZfZHRXVDJySGNWZQ?oc=5",
@@ -71,11 +111,24 @@
    "mw": []
   },
   {
+   "title": "৯৩ দিন ধরে শয্যাশয়ী নুসরাত কেমন আছেন?",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42NEhZcnE3VmFvdThiSC1VMTc2Nzcxal9LYTgtUTYySW12X1NQTVFVOXNDN0JWTUhwTkh0bTk2SlZ0Z2tYQmYtMDZkaEJGSld4WVFoRVU2dWdhQlNlNy000gFSQVVfeXFMTXFXdFpOcDMzT3VvWTNiMkFac0lReEg5NjlNVnY0bXVBM0c2WG1qVF9zNlVyS1lDai0wWElDbmozX3BRdG90c29lNVBjcWJXRlVSQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T10:57:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "অবশেষে সিনেমা বানাচ্ছেন অমি, নতুন বছরের প্রথম দিনেই ঘোষণা",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsY0ktcmtYRFg0Z25rbjdjd3gzLWVXMERBdTJhaWcxLUUzQ3NQTjYzWjhyVVlmbndJZHlRYlVhYmV2UFVDYUREejF6RXFlUEp1Nk1PT2Y1M2NpZHh5SEY3Qg?oc=5",
    "source": "kalbela.com",
    "category": "ঢালিউড",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.U_qbwssvjhbipHPm6Wg1Jg&pid=News",
    "published": "2027-01-01T10:34:31+00:00",
    "trending": false,
    "trend_term": null,
@@ -247,7 +300,7 @@
    "trending": true,
    "trend_term": "অপু বিশ্বাস",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -296,10 +349,10 @@
    "category": "অন্যান্য",
    "image": "https://images.ajkerpatrika.com/og-images/thumb-32146b.og-image-overlay-9253f8.jpg",
    "published": "2027-01-01T06:00:39.942511+00:00",
-   "trending": true,
-   "trend_term": "সাবিলা নূর",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -495,8 +548,8 @@
    "category": "অন্যান্য",
    "image": "https://www.ajkalerkhobor.net/2026/12/31/ak_1798731683.jpg",
    "published": "2026-12-31T21:38:33+00:00",
-   "trending": true,
-   "trend_term": "বাংলাদেশ",
+   "trending": false,
+   "trend_term": null,
    "dup": true,
    "also": [],
    "trend_score": 0,
@@ -595,7 +648,7 @@
    "trending": true,
    "trend_term": "অপু বিশ্বাস",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -1183,12 +1236,13 @@
    "image": "https://www.bing.com/th?id=ONUT.ZvXkrF2EEtK2u3C5g-avnQ&pid=News",
    "published": "2026-12-31T08:41:11+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
+    "atnnewstv.com",
     "risingbd.com",
     "somoynews.com.bd"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
