@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:31:35.488396+00:00",
+ "generated_at": "2027-01-01T00:50:35.751377+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
   "risingbd.com": 19,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 0,
+  "kalbela.com": 18,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 8,
@@ -222,7 +222,7 @@
    "trend_term": "দীপক তিজোরি",
    "dup": true,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -337,7 +337,7 @@
    "trend_term": "দীপক তিজোরি",
    "dup": true,
    "also": [],
-   "trend_score": 100,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -431,7 +431,7 @@
     "prothomalo.com",
     "sorejominbarta.com"
    ],
-   "trend_score": 3100,
+   "trend_score": 3200,
    "mw": []
   },
   {
