@@ -1,15 +1,15 @@
 {
- "generated_at": "2027-01-01T09:47:27.745464+00:00",
+ "generated_at": "2027-01-01T10:45:16.943443+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
-  "risingbd.com": 22,
-  "prothomalo.com": 27,
+  "risingbd.com": 23,
+  "prothomalo.com": 28,
   "bd-pratidin.com": 14,
   "somoynews.com.bd": 22,
   "jamuna.tv": 1,
-  "atnnewstv.com": 4,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 5,
+  "dailyinqilab.com": 9,
   "sangbad.net": 12,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
@@ -17,10 +17,10 @@
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 5,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 27,
+  "kalbela.com": 28,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 8,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,33 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "অবশেষে সিনেমা বানাচ্ছেন অমি, নতুন বছরের প্রথম দিনেই ঘোষণা",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsY0ktcmtYRFg0Z25rbjdjd3gzLWVXMERBdTJhaWcxLUUzQ3NQTjYzWjhyVVlmbndJZHlRYlVhYmV2UFVDYUREejF6RXFlUEp1Nk1PT2Y1M2NpZHh5SEY3Qg?oc=5",
+   "source": "kalbela.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2027-01-01T10:34:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ফিরছে অ্যালেন স্বপন ও ‘ঊনলৌকিক’, সঙ্গে তিন সিনেমা",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wS3psV3AwOXlMMU5CVXlpY1kwYTQ4azJIbE1pN1JOVlVRb1BJNThTcHdxSFh3WFIzYjM1S3NPLWFhUWhqSjh5TGlXMXJfTW5FOXVlclR3ZVAzaUNFZ254UVBhYmlXQdIBc0FVX3lxTE9IbXB1SDg4a2Q3d3hJMXZyVVFUVGhsZUFkZWtpbVFGOFh1cGFRRHBiN0hDaTRzTURMZ3NsdHhIdTA2T1B2VzZ3dUhJNU53T2laX1FzMDVtZ0dDMnZDTjFoY1NkcHBLM29TdlJBaXJxZjZBTjQ?oc=5",
+   "source": "prothomalo.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2027-01-01T10:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "২০ বছরের কর্মজীবন শেষে নিউইয়র্কে নতুন অধ্যায়ে মিথিলা",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VNHo4RDVfMHJObU5acEl5R0M3el9teXkyd0FMc3VXMEVGQklIS290VVY2SklPX2wxSXdTYUNjZWpVRWxYalp2Q2hDdEJjZVlxdlZQeVkwMU1FSU9Td3JJYXB2Um5LVmNTTVc3WQ?oc=5",
@@ -45,7 +72,21 @@
    "mw": []
   },
   {
-   "title": "নতুন বছরে নতুন অধ্যায়, পারস–অরুনিকার বাগ্দান",
+   "title": "সিনেমা নির্মাণের ঘোষণা দিলেন অমি",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hUlhTQUc4UHQ5eDBaOVVZOWp5aFVQWDQyQ3BSanFIRHBQbVZzTy1QTTk2bDVjbGEzR3pPbDh3VWRhOG95U3d1NXFZZjhZVGVlOXJwc3YteV9TZzc5WVV30gFSQVVfeXFMTWhRdThkQWNaTzhyZVF2bU9NazhvRHk4UXM4U25ibnRoWFNmSlhPQzBhY2xQY2ZoN1d1VC1NTlZyYXdqXy1TS2tuT0NaT1gwWlA1QQ?oc=5",
+   "source": "risingbd.com",
+   "category": "ঢালিউড",
+   "image": "https://www.bing.com/th?id=ONUT.4-OSHofq24lWI-BFSSpYzg&pid=News",
+   "published": "2027-01-01T09:32:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নতুন বছরে নতুন অধ্যায়, পারস–অরুণিকার বাগ্‌দান",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LZHo5RmhhWXBuQlJrY1hWUjFKdWg3TlRZUXNZRDlpYzlkSFFGY2stWnNBZ1A2UkNQMDZvcFFoTk5EZm1UMWNlM0dJRWphV0ZsMTJDVTBIUTF2RXZuRjNfSG1rQzDSAXJBVV95cUxQUzk5LXVFakFnSjBHMnk0STVfVTZCc1F4c3FVWEtDOU5SSXc3eFFxUUF6dXR1WEZZYmgzN2EwajQ5TzlWNG41QWVXMDg4SXNmN0VCbkdMQzZuM202S014RVl2TEtLRDdzek5HaTFEUmo2Vmc?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
@@ -64,10 +105,13 @@
    "category": "ঢালিউড",
    "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2027January/36522331233-1798794921.jpg",
    "published": "2027-01-01T09:16:08+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "3টি সাইটে",
+   "also": [
+    "kalbela.com",
+    "risingbd.com"
+   ],
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -442,7 +486,7 @@
    "trend_term": "বাংলাদেশ",
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -635,7 +679,7 @@
    "also": [
     "ajkalerkhobor.net"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -1297,7 +1341,7 @@
    "trend_term": "বাংলাদেশ",
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1761,7 +1805,7 @@
    "trend_term": "বাংলাদেশ",
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1846,7 +1890,7 @@
     "ajkerpatrika.com",
     "bd-pratidin.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -1873,7 +1917,7 @@
    "trend_term": "বাংলাদেশ",
    "dup": true,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 2000,
    "mw": []
   },
   {
