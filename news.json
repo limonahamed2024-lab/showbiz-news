@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T14:47:30.268431+00:00",
+ "generated_at": "2027-01-01T15:45:47.431700+00:00",
  "date_bd": "2027-01-01",
  "per_site": {
-  "risingbd.com": 25,
-  "prothomalo.com": 30,
-  "bd-pratidin.com": 17,
-  "somoynews.com.bd": 24,
+  "risingbd.com": 26,
+  "prothomalo.com": 31,
+  "bd-pratidin.com": 18,
+  "somoynews.com.bd": 25,
   "jamuna.tv": 1,
-  "atnnewstv.com": 5,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 12,
@@ -20,7 +20,7 @@
   "kalbela.com": 28,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 8,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,48 @@
   "dainikbangla.com.bd": 15
  },
  "items": [
+  {
+   "title": "রহস্যময় পোস্ট: তবে কী দোকলা হচ্ছেন সালমান?",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPbUV2WVBkSzh6WDJMM3h6NVc3TUlIbFppeDRkTWdTSXVnWEEzWThDUWRrWXFXQURMN1BzYlVRdHI5T2FESkdZcVhVWDNSWjQ4cWc2Unh5STQ2a1Nnd1Z4Zlk5Y0tEV0RWVldxcA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T15:33:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নতুন বছরে বলিউড তারকাদের চমক!",
+   "url": "https://somoynews.com.bd/news/entertainment/e85e4ba1bc7f",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2027January/1236251-1798815554.jpg",
+   "published": "2027-01-01T15:00:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "বালিতে দুর্ঘটনার পর ৯৩ দিন বিছানায়, কেমন আছেন নুসরাত",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRcTZ5UU9YclJ0elJYZVZDSUR5R2kzamlVYVNBalMxNlJ5c0k5SkxqY09PcldnUkZtZzFDSWJDeGNQNVdLLXVJekpTNjlnTm5uTDVvSlV3eW1BRVltOEI2YmZNNHVOYzNCd0hHSzJ30gF7QVVfeXFMUE9xNEJFdkRLZEo0bko2aUdxeXJicURQdW9CYUpwbHV1WTJucUUzR2xkOHcwdFVSdDN3d1pVX3NPaWhfRzNHTTAxNFpjc0d1NkZqRUhkWC1IMFlRdEtUTEFrSXowdXNreC02bHgwU0cyc28zTXkzYk01TFRF?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T14:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "দুর্ঘটনা"
+   ]
+  },
   {
    "title": "‘প্রথম লাইভ’ অনুষ্ঠানে কাজীর চোখে পানি",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJZnFtOE1aUXJhNDV4Mzd2NVZ6WW5GRlJxYUttU2ZDSUNycTJmMnpNV2JBNWRrZkRYbUpTMUVENjh3MUtkWVNMa0xOeGdXTTMtTUFQZ1JidEptZEozeTJCVjVVQWhZeGg1OEZoLQ?oc=5",
@@ -51,6 +93,19 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2027-01-01T14:02:29+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সেদিন বাবার চোখে জল দেখেছিলাম: হিয়া",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyTHVBQm10YnNSbk5nOVd4MmtjcXA0a3BoMFVoUWVDQllLOHV2N1ltaHZfWVdGSVEtQktvcEJQdU9INzRDOGZ1V0VjNXR1NzdqOC1wcjlhUjNXOVZiUnA00gFSQVVfeXFMT0M5VnVrUmh4Y0ZOUkZDY3hZNFN2M2h6elBTVFRwZF9vV3cxRVJNc0NQVU1WN25zS0doenFNbjllQkExcm9hOTB0RkFERnFES2c3Zw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.qQKqr1k2oZIsPYIWV_m44Q&pid=News",
+   "published": "2027-01-01T13:47:55+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -156,10 +211,12 @@
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.uwWdVsF6T5oW_oO67xxBVQ&pid=News",
    "published": "2027-01-01T10:57:52+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "prothomalo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
