@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02T08:40:34.384524+00:00",
+ "generated_at": "2027-01-02T09:33:22.125046+00:00",
  "date_bd": "2027-01-02",
  "per_site": {
   "risingbd.com": 17,
-  "prothomalo.com": 32,
-  "bd-pratidin.com": 17,
+  "prothomalo.com": 33,
+  "bd-pratidin.com": 19,
   "somoynews.com.bd": 18,
   "jamuna.tv": 1,
-  "atnnewstv.com": 4,
+  "atnnewstv.com": 5,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 7,
@@ -31,6 +31,58 @@
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "শেহতাজ-জেফারের সঙ্গে একই ফ্রেমে রাফসান, নেটিজেনদের নানা মন্তব্য",
+   "url": "https://www.atnnewstv.com/details/35083",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35708.webp",
+   "published": "2027-01-02T15:10:55+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "পৌরাণিক চলচ্চিত্রে ফিরতে চলেছেন আল্লু অর্জুন",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTQ0Z1RVBMR0JVbUtSV0dlQmotWmlyNE5jOVdOYVVUT1k3eXI3Nl9TQkxKWEkwX1QxaVlIQ1A0ZW42VktKVG1oWHVoZ2dfUXRnUE9qdkJQSldiQklGVjB3NnBtSnRuNElhZ3NDdA?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "ঢালিউড",
+   "image": null,
+   "published": "2027-01-02T09:04:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘কিং’ ছবির অ্যাকশনে সুহানার প্রশংসা করলেন হৃতিক",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mM3lyRENuVWZaS2ZZZGJSbXAxTDZtNVVzR0VPRnE5YmFHLXlBaVJtOG5ZTVBLNGJtdlU5Q3pLZlZ3NXlhbGxyX1VuMm1jbGdxVTM0YVlsZnpWSVI5TkVIVXZxWHZlY3g1ZDhmWQ?oc=5",
+   "source": "bd-pratidin.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-02T08:49:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৬ সালে নিজেকে ভেঙে অপু বিশ্বাস কী পেলেন",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zclZ2U0c1akt4NERCMmVhNWtiUmZ1UnQ0NjZnc1Rhc1lLTnVGWGVtelNJMHJOckgtOU9hN2k0QzJOOFM0cEptaTMxSUxjZjJST2ZMVEpYRzVnU0IyV2FNZzNoeGI5c1p1akc5S0ppWdIBfEFVX3lxTE44VC13bzdUSVRGUi0wamZ4YXBHb0Z3RzI3ZlQzVG02VHlUYjQ2Um15TlBTdndrN3FmS3MtUklsRGhoaXNKSzRYa2lEVXF3S2MwZENTbmdJeDVyZXd0eHJNUXc4V1VxMlo3QTZlRnZ4RUxuQndadngxcHhtU0M?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-02T08:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "শোভন-সোহিনীর ছেলের সঙ্গে দেখা করার ইচ্ছা স্বস্তিকা দত্তের",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtcGdhd0x0MFdrdmJYZTdaVm1HeGtsQjlhTXZybGF6ekRqdU1ZY2xTWDl5Nk9Gb3hDMGlVbTMwV1lFemdENTQ3MTQ2MzFfcXR6bGhCZEJlbkY3UWFzcXk3X2JDNzU?oc=5",
@@ -85,11 +137,24 @@
   },
   {
    "title": "এ কী অবস্থা সালমানের! বছরের শুরুতেই শঙ্কা ভক্তদের",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95UDkwWkJGbTRYWWlPR2h5UEZGdTh2eGd2S3VBUTFtSkxpa1pvOU5EVjZnbVNhRDFLTmlKamdiS2xiYjVQanVwbjZRSGNfcVNweWpUU1J0RlZZOUhrWlVSc3pvUVdJM2ZJZDllT0RB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95UDkwWkJGbTRYWWlPR2h5UEZGdTh2eGd2S3VBUTFtSkxpa1pvOU5EVjZnbVNhRDFLTmlKamdiS2xiYjVQanVwbjZRSGNfcVNweWpUU1J0RlZZOUhrWlVSc3pvUVdJM2ZJZDllT0RB0gF7QVVfeXFMT1I3TDhPWUt3ODJ0dkhtbmRORzFvU19oMm9wd21JRGNBYTFuazVjemhjMzh0NWVYVVNhWkU0dURRVURMYjVfamsyZWcyR0o1RHhKd01hSGlpYk9aaW1rOWg5QVhVcXVNWUhTSnR3UFVVeEFhTDZXUW94MEdF?oc=5",
    "source": "prothomalo.com",
    "category": "অন্যান্য",
    "image": null,
    "published": "2027-01-02T07:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "১৩ এফআইআর নিয়ে মুখ খুললেন ফারাহ খান",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLR0NsYVpybWxLWmEtNmR2RmtMMFBCTGlrMmFOMjdhWnF6ZUdLZFE0cWJnYlE0SzdnVEhSMy1sTkxKcDdDVC1aTk05S1lEOFluN21BYkRFbXg2b2FKdzdj0gFSQVVfeXFMT0tOQzhLRGpEaGswX2tLX1ZuaVJFV3A4LTRTX01XSHZrck9sYnJ2TndSdTlfR1MtbEdlZmhMdEtTRUFaQjBaZVJLLXF0ZkxKWWtpZw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.gxRTdbut5_U9JhSnxnJ4fg&pid=News",
+   "published": "2027-01-02T07:39:44+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -261,7 +326,7 @@
    "mw": []
   },
   {
-   "title": "সুখী সমাপ্তিতে শেষ হলো ‘দার-ই-নিজাত’, তবে শেষ পর্বে থেকে গেল কিছু প্রশ্ন",
+   "title": "‘দার-ই-নিজাত’-এর সুখময় সমাপ্তি, তবে শেষ পর্বে থেকে গেল কিছু প্রশ্ন",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpLXhueU4zdXFTREhxT1Y2R2pkZURldXF0cVF5X2tpYmt3cWZyNDF5NVo3Q3F1WUhpaXFmdzJiV2Q1UjBaWFJlcWdEMjZROW1Ebi02V3lzZE9NZkZjNFFr?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
@@ -1136,8 +1201,8 @@
    "mw": []
   },
   {
-   "title": "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XTnl1TlBTQTFLTFg0bklOUTV3ZTAwVkE1bDJDTHhzcEVlVVd2Y3loU184d2JPdzNINWpmQ2Z0djBQZTAwMFdFWjY4YWhuWi01SGtLRXlMb01aa2JPMGxzR2RUUUR0dnZzb0JZZlhlSQ?oc=5",
+   "title": "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XTnl1TlBTQTFLTFg0bklOUTV3ZTAwVkE1bDJDTHhzcEVlVVd2Y3loU184d2JPdzNINWpmQ2Z0djBQZTAwMFdFWjY4YWhuWi01SGtLRXlMb01aa2JPMGxzR2RUUUR0dnZzb0JZZlhlSdIBfEFVX3lxTE9VZGJpSkNKRHhhV29NbEtPdlRHaXpTb0xHU0NNLUJNUmdIN2dYM3NveHdwQi0zZjVoMWNEZjB2YkxZU292eWowUVNfdHppM3FwVVU4ODlrOGNQb3NRTThqT3hnanJQSzNaN0k3amtNeUo5OEdSZ0ZLYjNqblQ?oc=5",
    "source": "prothomalo.com",
    "category": "ঢালিউড",
    "image": null,
@@ -1149,8 +1214,8 @@
    "mw": []
   },
   {
-   "title": "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XTnl1TlBTQTFLTFg0bklOUTV3ZTAwVkE1bDJDTHhzcEVlVVd2Y3loU184d2JPdzNINWpmQ2Z0djBQZTAwMFdFWjY4YWhuWi01SGtLRXlMb01aa2JPMGxzR2RUUUR0dnZzb0JZZlhlSdIBfEFVX3lxTE9VZGJpSkNKRHhhV29NbEtPdlRHaXpTb0xHU0NNLUJNUmdIN2dYM3NveHdwQi0zZjVoMWNEZjB2YkxZU292eWowUVNfdHppM3FwVVU4ODlrOGNQb3NRTThqT3hnanJQSzNaN0k3amtNeUo5OEdSZ0ZLYjNqblQ?oc=5",
+   "title": "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XTnl1TlBTQTFLTFg0bklOUTV3ZTAwVkE1bDJDTHhzcEVlVVd2Y3loU184d2JPdzNINWpmQ2Z0djBQZTAwMFdFWjY4YWhuWi01SGtLRXlMb01aa2JPMGxzR2RUUUR0dnZzb0JZZlhlSQ?oc=5",
    "source": "prothomalo.com",
    "category": "ঢালিউড",
    "image": null,
