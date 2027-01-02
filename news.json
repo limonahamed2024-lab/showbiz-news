@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T10:31:29.895100+00:00",
+ "generated_at": "2027-01-02T11:29:36.276590+00:00",
  "date_bd": "2027-01-02",
  "per_site": {
-  "risingbd.com": 18,
-  "prothomalo.com": 35,
-  "bd-pratidin.com": 19,
-  "somoynews.com.bd": 19,
+  "risingbd.com": 19,
+  "prothomalo.com": 36,
+  "bd-pratidin.com": 18,
+  "somoynews.com.bd": 21,
   "jamuna.tv": 1,
   "atnnewstv.com": 6,
   "arthoniteerkagoj.com": 0,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 2,
   "sorejominbarta.com": 4,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 25,
+  "kalbela.com": 26,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 8,
@@ -28,9 +28,61 @@
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 4,
   "ajkerpatrika.com": 15,
-  "dainikbangla.com.bd": 11
+  "dainikbangla.com.bd": 13
  },
  "items": [
+  {
+   "title": "পাঞ্জাবে আর পারিশ্রমিক নেবেন না দিলজিৎ, কৃষি বিশ্ববিদ্যালয়ে ২ কোটি রুপি অনুদান",
+   "url": "https://somoynews.com.bd/news/entertainment/9cfa10cc383c",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2027January/33-1798887555.jpg",
+   "published": "2027-01-02T11:00:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "২০২৭ সালে প্রতীক্ষিত ২৭ সিরিজের তালিকা",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEdjhYNkNETjRwNWZKR0piU2cwSG9Ic05rZXU5bU02YWVGOXBlNkxZTWhLWldPekN2N05mbjBqd1gzU0lZTlVwbFVOZC13RktHSEtBa0ZYWW44dklHLWQ2Z0djcWbSAXJBVV95cUxOYkpWczYtalQ5bUNWLTM1Vm10eDY1TG42emdoeFlOdzJjRzJjSzRBQy1GeVlKR1lkajVmWU5ocTNmT25IX0hia1Vxa25STXJYQnV1RnJrbnZXc0RzRVEyNE1UMW9GdHdtOVdJRFNuYzVZbnc?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-02T11:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নুহাশ হুমায়ূনের ‘মুভিং বাংলাদেশ’-এর টিজার প্রকাশ",
+   "url": "https://somoynews.com.bd/news/entertainment/2e4b66da2ae2",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2027January/22-1798886693.jpg",
+   "published": "2027-01-02T10:46:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "স্বল্প বাজেটেই দেশ-বিদেশে সাড়া, আন্তর্জাতিক পুরস্কার জিতল ‘পা বাড়াও’",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZVR6UXVhdG1ZT1VjRjNtYlVzQmVvRG5YdnJSbFZvaURqQmlHM0VWbVljR2dpaGJBNVdWU2hmQVpHZXRYaW9sYzFuVkJhTnAwSG9aMGQ4ZTloNTVMZXhldw?oc=5",
+   "source": "kalbela.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.saMCAh5uDWU7vYuOUtv7Cg&pid=News",
+   "published": "2027-01-02T10:33:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "এবার আর পারলেন না রাশমিকা...",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00WTdaRUt5bDdzVWhObURIZEVUMUtyNTFLQzNiMFVNTUtpUm5CQ0FibUZrUTljOTBJQ1VLOUlVcGtBckZxWWk3UUpzcUdJcG1pNDJZX0VlVHQ2dllqbVplM2ExWGdHU3FQOTV1QXdB0gF7QVVfeXFMUFBnaWVLUzRxZ0lNM2VMc0hFN1VrYTBfZXZGLXlpSk9wOUlVRjVTSWliWkRfTlhyNGhIbWNoMkx1QlZoZ0F3NmFMTlJqWW1VekYzR2NVMDlhTXdtNGNxeE52NmRETEJQVXNrMVduUk9pX1BrZWtkWHRXeXEw?oc=5",
@@ -111,6 +163,19 @@
    "mw": []
   },
   {
+   "title": "নতুন বছরে ভালো সিনেমায় ফিরতে চান অপু বিশ্বাস",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CQmQtaDRUaXlhUG12dVpZMzJraHl5YnZBbUNEajBmd1FiQkswczdNZUpCNkVVTWtyTWZmTXl5Ti1JSVBZUW9lVkJHZ2JNekYzZzNieURNV2RVUk1qVlNz0gFSQVVfeXFMTUR0d216MzVTdS03bUhFdkpGUktMT0pGMVhVWk9nNmQ4Qlh1WnBudGY0WjhTSldsOU1mTTMzeU51eTNsTGZ6bmhYQVJRSTNYT2JuQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "ঢালিউড",
+   "image": "https://www.bing.com/th?id=ONUT.2cRuS-aM-6BRYsY1GixaGg&pid=News",
+   "published": "2027-01-02T09:03:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "‘কিং’ ছবির অ্যাকশনে সুহানার প্রশংসা করলেন হৃতিক",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mM3lyRENuVWZaS2ZZZGJSbXAxTDZtNVVzR0VPRnE5YmFHLXlBaVJtOG5ZTVBLNGJtdlU5Q3pLZlZ3NXlhbGxyX1VuMm1jbGdxVTM0YVlsZnpWSVI5TkVIVXZxWHZlY3g1ZDhmWQ?oc=5",
    "source": "bd-pratidin.com",
@@ -167,7 +232,7 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oN3VZYUtMNjBrUEY4bmp0SXZrNDViZXF5MVh2XzBNSUxJbmIxUjZ5YVB6bzRJelA5bHBTRllsaGE0SUlweGZaOWxyMHNLbWt6enJtb1ZxZnYzUlFlRDJ3?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
-   "image": null,
+   "image": "https://www.bing.com/th?id=ONUT.H9zkG6wx7pO_WNntVGY9Hg&pid=News",
    "published": "2027-01-02T08:16:10+00:00",
    "trending": false,
    "trend_term": null,
@@ -648,15 +713,44 @@
    "mw": []
   },
   {
-   "title": "৩২ বছর পর বিলবোর্ডের চার্টে নির্ভানার ‘এমটিভি আনপ্লাগড’",
-   "url": "https://www.dainikbangla.com.bd/entertainment/92494",
+   "title": "শিশু-কিশোরদের প্রতিভা অন্বেষণে শুরু হলো বিটিভির ‘নতুন কুঁড়ি-২০২৬’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92496",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/db/2027/01/02/_Image__39.jpg",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2027/01/02/_Image__45.jpg",
    "published": "2027-01-02T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
    "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "৩২ বছর পর বিলবোর্ডের চার্টে নির্ভানার ‘এমটিভি আনপ্লাগড’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92494",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2027/01/02/_Image__39.jpg",
+   "published": "2027-01-02T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ঈদে আসছে নুহাশ হুমায়ূনের ‘মুভিং বাংলাদেশ’, টিজার প্রকাশ",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92499",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/db/2027/01/02/_Image__47.jpg",
+   "published": "2027-01-02T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -1635,11 +1729,12 @@
    "image": null,
    "published": "2026-12-31T13:57:00+00:00",
    "trending": true,
-   "trend_term": "2টি সাইটে",
+   "trend_term": "3টি সাইটে",
    "also": [
-    "ajkalerkhobor.net"
+    "ajkalerkhobor.net",
+    "dainikbangla.com.bd"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
