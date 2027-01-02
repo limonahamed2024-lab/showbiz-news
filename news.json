@@ -1,26 +1,26 @@
 {
- "generated_at": "2027-01-02T11:29:36.276590+00:00",
+ "generated_at": "2027-01-02T12:40:33.676752+00:00",
  "date_bd": "2027-01-02",
  "per_site": {
   "risingbd.com": 19,
-  "prothomalo.com": 36,
+  "prothomalo.com": 37,
   "bd-pratidin.com": 18,
-  "somoynews.com.bd": 21,
+  "somoynews.com.bd": 22,
   "jamuna.tv": 1,
-  "atnnewstv.com": 6,
+  "atnnewstv.com": 0,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 7,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
-  "bd-journal.com": 0,
+  "bd-journal.com": 2,
   "alokitobangladesh.com": 2,
-  "sorejominbarta.com": 4,
+  "sorejominbarta.com": 5,
   "khoborpatrabd.com": 1,
   "kalbela.com": 26,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
-  "ajkalerkhobor.net": 8,
+  "ajkalerkhobor.net": 0,
   "sangbadkonika.com": 0,
   "kholakagojbd.com": 0,
   "gonokantho.com": 0,
@@ -31,6 +31,74 @@
   "dainikbangla.com.bd": 13
  },
  "items": [
+  {
+   "title": "দীর্ঘ বিরতি ভেঙে নতুনভাবে গানে ফিরছেন তৌসিফ",
+   "url": "https://sorejominbarta.com/entertainment/article/1008617",
+   "source": "sorejominbarta.com",
+   "category": "গান",
+   "image": "https://sorejominbarta.com/news-share/1008617/e485bd6beb45ed32.jpg",
+   "published": "2027-01-02T12:01:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "অসুস্থতা"
+   ]
+  },
+  {
+   "title": "ছয় মাস আয়নায় মুখ দেখেননি বিদ্যা",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pYnRlT2VFMGhNNS1hMEZ4cjd6RE9ZMnpTWERrQzBZcmhPS3lwN09zLXFMZXFFdFZIc1hLZUltVFZXTXVibll2U0NLbmNETXlYSkJxN3VybFI1ZXdCNkdQMXIzUGg0Y1dWc19Hcnd30gF7QVVfeXFMT1RNLVNJSXhCVlZadVJuVGlsT2xLQUdlWWt3UElWQkFPQ18wczZPMS1PMV8yS3pFbERkX29icHBhWjlzOEtEZWpSZHRaZVpzSXQ0MHRiQkdadkNmX1lRQXpqckdQN2J6aDlKUElDVDFXR0d6TUl4WUpQdVdV?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-02T11:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘বাজেভাবে প্রেমের চোট’ জানালেন সালমানের ম্যানেজার, সিলমোহর ইউলিয়ার বান্ধবীরও!",
+   "url": "https://somoynews.com.bd/news/entertainment/352bfc070b96",
+   "source": "somoynews.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2027January/325222-1798890186.jpg",
+   "published": "2027-01-02T11:44:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নতুন বছরের শুরুতেই সালমানের চোখে কালশিটে, ভক্তদের মনে নানা প্রশ্ন",
+   "url": "https://news.google.com/rss/articles/CBMi_AVBVV95cUxONWRwWDBZRk9DUWVVLU9fRTlqN3dpNWt6SlpaRXR3dXJxSkY2UHFnRk8yRXdvbW5UZDNiR0JLZ0FtVnlPQmhaa01SS0s2Skdubl9qbFg4eWx6cHpBdURONzFXbFRGbHkwcTFmbnEtVVFKWW1ONEZ0dTJWLUsweThkMnlWM0pvdWRUZHpRUXBNeXNZVkVnSERPV3NYV1hBcnpSY1ZyeVVCUFFBQzJFWlJ4Q3N3T1ZPTnBOc2dRa050ZHVyQmVYXzI2UjQ0VnFCRVhlb3lMWHVnQllIZ29hUkRSVkhwYkh0dTRQRDJhNDFGLWhCcGhKX2VYeWJ2M2tPTEdMOHgza0FBMllaR09LTE9sQ0VwQktnZmppdDc2MmRpT09SbEJGNHZTaE1nYkVLZ01rSnU4ekxZUHhtbUlMTUpXTjBodG9YWUMxZkRxX2RjWHVlUWRRekV4LWlqc2dmcVRDWncyblRtcFZmY05ueXZ4MGVKWkJraG1CODBnb2Q3UF84SHNpUWZjQWk3WXlQN0ptUjV6TE5yUkZEUlc0T3hpSW5kS19OUXNVRnoxQTNOQjRfT3czWjYwbjVHR1N0aGJQX3VGV09Xal9uX3RNRUF4bGhYOTZ5UXRVV1NLNUpqS1FhbHhrdTFuckR2TWNiLWF6M0lTOGprM0Z6TTEyeGo4YnJIenJvZ3g4R0VUZDhmb0gwVkI3aFU3T1U0RFVUblZPTXlXclFWc2hFM1RSaVpNMDFWSjg0OGtRbWFxQmdURV9zUXl1WHRXbVk2OHBkdW9zUURGazRtZ1EwSWZOWWNCQy1XbFA0SjExUTNKWnZNZm9jUEdYT1hWdl9reTRQQS1HREZHQnNhTW5ZUFZEd0tiMkpRa3VwZ3F3Zk5LS29UZk04TmxVa09rOTdoX3hEV1MtN21CVldheU5HaHVPU2g4bWRpODlkNDR6Um1qN081SmpmalJCalhHQUstM3JzdjBGZUpLMkcxRWplZERKa1l6UTdIeVRyNl9oSWpSXw?oc=5",
+   "source": "bd-journal.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.TuD9wnQv60TGg0NKgo8Q5w&pid=News",
+   "published": "2027-01-02T11:38:29+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শাহরুখের নতুন বছরের ছবিতে মেয়ে সুহানা",
+   "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxPQlAtS0hTMW1JVTZOTThRN2NrdHdsT3pHUWlfanlrWXhoa3ZVZ3pJU3NlVXRtZHJNbHJFenA1ekg2N2x1dlg3Y3VjaXh2d1JtUnNiRnc1NnBiUU9LRmttS3JTYThWMGZRa2VqMnNUekdqa0lYQkUyTHBmWU5mVmRQSjdCcTlKZThKeGN2YjRpaGd3UllpT3RiZ01paUxvUjlObU9RbmVHY1Q2REJ0MjhpeFkzMUE5UDhYWDBSMHFrV1JsQTZrRlk5S2lPd3dZNGVwWWs0NzdPd3lTNnZQdS14cTBLYUNIRmh0a1FKSFU2MmVkbXJKRlJidVVtSXk0dmRzUnlaSmRUMnpXT2VQdlFXejJ6M3hOVVFrLWdlNXMxQlpucGs5WldhRXdUdE5VaWxRa3dydWVIY1gwRjVTanBMWmJaOExzZDl6cVRGbzY3WkhNQlE3X01JaVFJQXhjVGNRY2c3d25pSW1MeDdqeHpaZzFPaWcycHVpUTFxOWJ6SG5GbFF1ZFMxS0YtQVR0QTRaV0F2ODVYNjNQbll6YnF4YUJ2MmhBMVJRVlhsOGpxZWpnbHVmTFc0RXB3UENzdmd6M3NqUDFwLW1QVkpnck5IOHpwTHNHRHprVVRpbG1FakR0d0k?oc=5",
+   "source": "bd-journal.com",
+   "category": "বলিউড",
+   "image": "https://www.bing.com/th?id=ONUT.FdioTimxGZi03joBo5dimA&pid=News",
+   "published": "2027-01-02T11:32:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "পাঞ্জাবে আর পারিশ্রমিক নেবেন না দিলজিৎ, কৃষি বিশ্ববিদ্যালয়ে ২ কোটি রুপি অনুদান",
    "url": "https://somoynews.com.bd/news/entertainment/9cfa10cc383c",
@@ -274,14 +342,16 @@
    "category": "অন্যান্য",
    "image": null,
    "published": "2027-01-02T07:45:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "bd-journal.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
-   "title": "১৩ এফআইআর নিয়ে মুখ খুললেন ফারাহ খান",
+   "title": "১৩ মামলা নিয়ে মুখ খুললেন ফারাহ খান",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLR0NsYVpybWxLWmEtNmR2RmtMMFBCTGlrMmFOMjdhWnF6ZUdLZFE0cWJnYlE0SzdnVEhSMy1sTkxKcDdDVC1aTk05S1lEOFluN21BYkRFbXg2b2FKdzdj0gFSQVVfeXFMT0tOQzhLRGpEaGswX2tLX1ZuaVJFV3A4LTRTX01XSHZrck9sYnJ2TndSdTlfR1MtbEdlZmhMdEtTRUFaQjBaZVJLLXF0ZkxKWWtpZw?oc=5",
    "source": "risingbd.com",
    "category": "অন্যান্য",
@@ -291,7 +361,9 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
-   "mw": []
+   "mw": [
+    "আলোচিত"
+   ]
   },
   {
    "title": "খালেদা জিয়াকে উৎসর্গ করে ‘মা’ গাইল ‘শিরোনামহীন’",
