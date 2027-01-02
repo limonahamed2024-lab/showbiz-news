@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-02T01:53:24.856040+00:00",
+ "generated_at": "2027-01-02T02:44:09.263216+00:00",
  "date_bd": "2027-01-02",
  "per_site": {
   "risingbd.com": 16,
-  "prothomalo.com": 27,
+  "prothomalo.com": 28,
   "bd-pratidin.com": 17,
   "somoynews.com.bd": 15,
   "jamuna.tv": 1,
@@ -27,10 +27,36 @@
   "deshrupantor.com": 0,
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 3,
-  "ajkerpatrika.com": 13,
+  "ajkerpatrika.com": 14,
   "dainikbangla.com.bd": 10
  },
  "items": [
+  {
+   "title": "রাশমিকার পর মামিথা, দক্ষিণে নতুন তারকার উত্থান",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fM19GSVZoLVFna200Rk40dnZ2cXphRGJyQ1Y1cG51Uk5yWGRHcnNyRHdIOV9qRk1HdmlJNVNnZjh6NzZkakF4WXBKLUZzQlk0VncwYTB3SEhaaGZWRVBxcXFwNkdaNkJ6OWs1VVR30gF7QVVfeXFMT2RScU5zVU9qcjFGd1ptbHpUT0NqbWNmamhMREppekl0dExpcW5WeUw1aVI0Q0tTWFJUZVVFbS04dUdodnYtQnEyN0RuUGVrUXBOeldZdjgyNnBoYmVQSFpTcmRMenpTWnNWMXVKM3Q5TnpqTDkxdUU4UmVB?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-02T02:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "শুরু হচ্ছে নতুন কুঁড়ি প্রতিযোগিতার আঞ্চলিক বাছাই",
+   "url": "https://www.ajkerpatrika.com/entertainment/ajpf2512teo50",
+   "source": "ajkerpatrika.com",
+   "category": "অন্যান্য",
+   "image": "https://images.ajkerpatrika.com/og-images/natun-kuri-(1)-2ea02f.og-image-overlay-9f9745.jpg",
+   "published": "2027-01-02T01:53:50.104341+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "গ্র্যামির সঞ্চালনায় ফিরছেন অ্যালিসিয়া কিস",
    "url": "https://www.ajkerpatrika.com/entertainment/ajpt05xbo4j87",
