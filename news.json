@@ -1,15 +1,15 @@
 {
- "generated_at": "2027-01-02T03:43:02.969229+00:00",
+ "generated_at": "2027-01-02T04:43:50.350353+00:00",
  "date_bd": "2027-01-02",
  "per_site": {
-  "risingbd.com": 16,
-  "prothomalo.com": 28,
+  "risingbd.com": 17,
+  "prothomalo.com": 29,
   "bd-pratidin.com": 17,
   "somoynews.com.bd": 15,
   "jamuna.tv": 1,
   "atnnewstv.com": 3,
   "arthoniteerkagoj.com": 0,
-  "dailyinqilab.com": 8,
+  "dailyinqilab.com": 9,
   "sangbad.net": 7,
   "manobkantha.com.bd": 3,
   "suprobhat.com": 0,
@@ -17,7 +17,7 @@
   "alokitobangladesh.com": 1,
   "sorejominbarta.com": 3,
   "khoborpatrabd.com": 1,
-  "kalbela.com": 17,
+  "kalbela.com": 18,
   "sharebiz.net": 0,
   "dailybartoman.com": 0,
   "ajkalerkhobor.net": 8,
@@ -32,12 +32,53 @@
  },
  "items": [
   {
-   "title": "প্রধানমন্ত্রীর সঙ্গে হাসিমুখে ন্যানসি, ছবির ক্যাপশনে মুগ্ধতা",
+   "title": "সঙ্গীর প্রতারণা, জীবনদর্শনের অমিলসহ কী কারণে এই তারকাদের বিচ্ছেদ ঘোষণা",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0aWtGb0FOaDA4bThDMHNjSnVKdzVQR0NRTkJ2bFlpNEE1bDRQc1ZqSXYyMTZOVlVQUjdmVFRaSzZnRFItOFhkam05UjVUbEF4a2R2YjNpTG9YWDRNYUY1V9IBbkFVX3lxTE5YV3g3SmpBTEtkeTE5QXRON2NKMU1QRmJudTVjMVVSSzBwMXBiNlZNSy0zSkd0bm1FZlRkWVlaYnRRZ2JkYkxQWkNuZzl3NHFmNUVsQzdWenh0RXFWX1dDUUhNdlpKbVF2NUdEZi1B?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.EYb7ggXof1w2kFbUU3gbew&pid=News",
+   "published": "2027-01-02T04:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "বিচ্ছেদ"
+   ]
+  },
+  {
+   "title": "ঈদে মুক্তি পাচ্ছে নিশোর ‘খলনায়ক’, প্রকাশ্যে রহস্যময় পোস্টার",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uaVJiUk9MUzlfS1l2akNHbzZNYm1sYTBTTVpKZ2RUdkcteGl6R1ZhOGV0eHZ1VzBTOEV3MnBhaldnYzFtSDFPMTU2YU96aThWSUZsX0JfX2dGS0szckl5bU1YbXo0NjA?oc=5",
+   "source": "dailyinqilab.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.B6_5ne17X1xbPORL6X4NBw&pid=News",
+   "published": "2027-01-02T03:53:08+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "প্রধানমন্ত্রীর সঙ্গে সেলফিতে ন্যানসি, ছবির ক্যাপশনে মুগ্ধতা",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oUThaOU5rS2tvd2tHLXhleEFHQlVyVFNibE0tODhrb0dhRWFtOFhfdXJfMGxtY3NJZXRqVThTekFaeHVZc2pzZDZ1b2xGaDUxQWpCNEJYa3NGRzF0TW1wcQ?oc=5",
    "source": "kalbela.com",
    "category": "অন্যান্য",
    "image": "https://www.bing.com/th?id=ONUT.w_ZapZuuZLGiuB_9O2TFMw&pid=News",
    "published": "2027-01-02T03:33:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "সাতাশে ফুটতে পারে তাদের বিয়ের ফুল",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GajJhZ2tZXzRPTU5tdl9qNUVhWGZzYS1IWWVEQldiNWNoSnNoVUMyYTBfc0Y2a0VOX3JSUmMtM2hsY0xsNHBhM3d5OVBXYXYzU3U0bGdNYWVxV0pkUXFR0gFSQVVfeXFMTWxUck1FUFQ1RjhEcjk0N2pvbFFEVndydFNHT05mQ1ZhQWpfODNRTjA4T0oyTHhHbG1ad0NwN1VsdFI3Yk94VmJBSzF1bmxuMHhCZw?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-02T03:00:50+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -606,6 +647,21 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "‘কিং’ বিতর্কে মুখ খুললেন অভিনেত্রী, ‘দেয়ালের মাছি হতেও আপত্তি ছিল না’",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5scUF0WUtGUTBFN2pzbmZ5MVVRcGdnRnpJdl85YzZ3aW0xdGt6bjVSX2xBZHQxY29EUnFob21OejZiYUtzZkk2TWVxTVQ0ck5NaUVodmwyU2QyOGR4U2lnWnpxdm8ybW93bVVwSmhB?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-01T08:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "আলোচিত"
+   ]
   },
   {
    "title": "‘কিং’ বিতর্কে মুখ খুললেন অভিনেত্রী, ‘দেয়ালের মাছি হতেও আপত্তি ছিল না’",
@@ -1645,6 +1701,21 @@
    "trend_score": 2000,
    "mw": [
     "আলোচিত"
+   ]
+  },
+  {
+   "title": "ইউলিয়ার পোস্টে বাবা হওয়ার জল্পনা, পরক্ষণেই আহত মুখে সালমান খান",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xOVAzYW00SC1hYmhXMTF4cVhsWjJyb1V2SHdoTmpQTWpSbmhNS0N4dGY5djQ1bk5tSHE3YmUxN3cxbkxaYlFObm9hNWVCR1lZTEdVUWdYWDdkSnJiWGNBV3M1LXk?oc=5",
+   "source": "kalbela.com",
+   "category": "বলিউড",
+   "image": null,
+   "published": "2026-12-31T08:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "দুর্ঘটনা"
    ]
   },
   {
