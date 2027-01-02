@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02T09:33:22.125046+00:00",
+ "generated_at": "2027-01-02T10:31:29.895100+00:00",
  "date_bd": "2027-01-02",
  "per_site": {
-  "risingbd.com": 17,
-  "prothomalo.com": 33,
+  "risingbd.com": 18,
+  "prothomalo.com": 35,
   "bd-pratidin.com": 19,
-  "somoynews.com.bd": 18,
+  "somoynews.com.bd": 19,
   "jamuna.tv": 1,
-  "atnnewstv.com": 5,
+  "atnnewstv.com": 6,
   "arthoniteerkagoj.com": 0,
   "dailyinqilab.com": 9,
   "sangbad.net": 7,
@@ -28,9 +28,62 @@
   "bangladesherkhabor.net": 0,
   "bd-bulletin.com": 4,
   "ajkerpatrika.com": 15,
-  "dainikbangla.com.bd": 10
+  "dainikbangla.com.bd": 11
  },
  "items": [
+  {
+   "title": "এবার আর পারলেন না রাশমিকা...",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00WTdaRUt5bDdzVWhObURIZEVUMUtyNTFLQzNiMFVNTUtpUm5CQ0FibUZrUTljOTBJQ1VLOUlVcGtBckZxWWk3UUpzcUdJcG1pNDJZX0VlVHQ2dllqbVplM2ExWGdHU3FQOTV1QXdB0gF7QVVfeXFMUFBnaWVLUzRxZ0lNM2VMc0hFN1VrYTBfZXZGLXlpSk9wOUlVRjVTSWliWkRfTlhyNGhIbWNoMkx1QlZoZ0F3NmFMTlJqWW1VekYzR2NVMDlhTXdtNGNxeE52NmRETEJQVXNrMVduUk9pX1BrZWtkWHRXeXEw?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-02T10:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "নতুন বছরে সাবিলার প্রত্যাশা",
+   "url": "https://www.atnnewstv.com/details/35089",
+   "source": "atnnewstv.com",
+   "category": "অন্যান্য",
+   "image": "https://www.atnnewstv.com/assets/img/news/35714.webp",
+   "published": "2027-01-02T16:12:55+06:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ক্যালেন্ডার বদলালেও মন যেন না বদলায়: শাহরুখ খান",
+   "url": "https://somoynews.com.bd/news/entertainment/d2422cdef0e8",
+   "source": "somoynews.com.bd",
+   "category": "বলিউড",
+   "image": "https://somoytv.sgp1.cdn.digitaloceanspaces.com/media/bangla/imgAll/2027January/01-1798882807.jpg",
+   "published": "2027-01-02T09:41:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "চার বছরের ছোট সহকর্মীর সঙ্গে প্রেম, গুঞ্জন হলো সত্যি",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVnhheUt4aEV2TUs0MVJUcUxVeEE0NzFaRFFHbVlwVW1SeElfLTZvYnB2dExHd0hXRUUxLWhlTXJhVndnVUhBQUlHN0pGSTlNU2RaSHR6c2hvTjdpUjd1aWREQWV3VFdOM0ZXMlhlbE9hZ9IBf0FVX3lxTFBPR253MzJncG9HSHBCZVhXRjNXVVVRXzE0SXFtV0F2ZV8wS1B6dUxZdlpSdXN3SzVSTDNTazdQdGp6WjVUMEJ2YUJBTjhPVVRGaHQ5Y1VUd3lkY2taV0wwV3ZZaVJiTld5NjRtQ3Uzb1AxRnZVc3FKdms3SFBlZDQ?oc=5",
+   "source": "prothomalo.com",
+   "category": "অন্যান্য",
+   "image": null,
+   "published": "2027-01-02T09:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "শেহতাজ-জেফারের সঙ্গে একই ফ্রেমে রাফসান, নেটিজেনদের নানা মন্তব্য",
    "url": "https://www.atnnewstv.com/details/35083",
@@ -118,6 +171,20 @@
    "published": "2027-01-02T08:16:10+00:00",
    "trending": false,
    "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "খালেদা জিয়াকে উৎসর্গ করে ‘মা’ গাইল শিরোনামহীন, আবেগাপ্লুত তারেক রহমান",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VY0NLYXJIbmNKaHU4WmJwa0dLWG9nblY5OUJaaTFlZVFLZWpaMUlESlpMTHVDa0dLZUhQVVFUeVVycnlPTE9WRXN1bHJaMXFDZXdDNHhoVVdPcXBXRURv0gFSQVVfeXFMTlQ0NmhaY25pOExDUjhHYk1HcVFYWlI3T2d5ejk0blo4N1RuTWdkTk9mMjM3c0FacE5OdkNySnBjc2Z5em13Z2ZJZVBvajlVNktnQQ?oc=5",
+   "source": "risingbd.com",
+   "category": "অন্যান্য",
+   "image": "https://www.bing.com/th?id=ONUT.DNuKZNrOZhZvkOa5fOQUpg&pid=News",
+   "published": "2027-01-02T08:11:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "dup": true,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -253,10 +320,12 @@
    "category": "বলিউড",
    "image": null,
    "published": "2027-01-02T06:12:20+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "2টি সাইটে",
+   "also": [
+    "somoynews.com.bd"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -579,6 +648,20 @@
    "mw": []
   },
   {
+   "title": "৩২ বছর পর বিলবোর্ডের চার্টে নির্ভানার ‘এমটিভি আনপ্লাগড’",
+   "url": "https://www.dainikbangla.com.bd/entertainment/92494",
+   "source": "dainikbangla.com.bd",
+   "category": "অন্যান্য",
+   "image": "https://www.dainikbangla.com.bd/images/db/2027/01/02/_Image__39.jpg",
+   "published": "2027-01-02T00:00:00+06:00",
+   "trending": false,
+   "trend_term": null,
+   "date_only": true,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "নতুন বছরে প্রেমিকার ছবি প্রকাশ করলেন ভাইজান!",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKdURRMUp3MDY4V0VqMmUzRzRxQk5sSFRhcE9TVFlJc2dtdzdqSUVtQzQzNFJOa3B4TlptX1EyRW03MDROVVYyWkpqRTFMM1RycjNWN2U1N3o3aV9YWEY4a3gyN093Zw?oc=5",
    "source": "dailyinqilab.com",
@@ -599,12 +682,13 @@
    "image": null,
    "published": "2027-01-01T17:00:15+00:00",
    "trending": true,
-   "trend_term": "3টি সাইটে",
+   "trend_term": "4টি সাইটে",
    "also": [
     "alokitobangladesh.com",
-    "atnnewstv.com"
+    "atnnewstv.com",
+    "risingbd.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -1423,7 +1507,7 @@
    "url": "https://www.dainikbangla.com.bd/entertainment/92445",
    "source": "dainikbangla.com.bd",
    "category": "অন্যান্য",
-   "image": "https://www.dainikbangla.com.bd/images/db/2026/12/06/Portal_Image_DB_20_1.jpg",
+   "image": "https://www.dainikbangla.com.bd/images/thumbs/2026/12/06/Portal_Image_DB_20_1.jpg",
    "published": "2027-01-01T00:00:00+06:00",
    "trending": false,
    "trend_term": null,
